@@ -1,0 +1,1087 @@
+{
+  "cards": {
+    "home-pact-impl": {
+      "target": [
+        {
+          "v": "12 Jun 2026",
+          "t": "The ten acts of the 2024 Pact became applicable on this date, two years after adoption. The gap gave national administrations time to hire staff, build reception capacity and adapt IT systems."
+        },
+        {
+          "v": "7 days / 3 days",
+          "t": "Screening of an irregular arrival must end within 7 days at the external border, or within 3 days for people found inside the territory. Short deadlines send people quickly to the right track: asylum, border procedure or return."
+        },
+        {
+          "v": "21,000",
+          "t": "For 2026, Member States agreed to relocate 21,000 asylum applicants from countries under pressure to other Member States (Council, December 2025). Relocation is one form of solidarity; paying money is another."
+        },
+        {
+          "v": "€420 m",
+          "t": "Member States that do not take in applicants can pay into the pool instead. For 2026 these financial contributions total €420 million, used to support the countries under pressure."
+        },
+        {
+          "v": "30,000 / €600 m",
+          "t": "The Asylum and Migration Management Regulation sets yearly reference levels of at least 30,000 relocations and €600 million for the pool. The 2026 pool stays below them. These two figures come from press reports, not from the Regulation text."
+        },
+        {
+          "v": "+€3 bn",
+          "t": "The EU added about €3 billion for national authorities that must apply the Pact. It helps cover the staff, facilities and IT that the new procedures require."
+        }
+      ],
+      "background": [
+        "The Pact on Migration and Asylum is a 2024 package of ten laws that reforms the Common European Asylum System (CEAS). It applies since 12 June 2026. The Commission's task now is delivery. Each Member State had to prepare a national implementation plan.",
+        "The Pact builds a chain of steps at the external border. First comes screening: identity, health and security checks for every irregular arrival. Fingerprints and data go into Eurodac, the EU asylum fingerprint database. The upgraded Eurodac also helps trace people who move on to another Member State.",
+        "After screening, people with low chances of protection go through a fast border procedure. So do people who pose a security risk or mislead the authorities. The idea is to decide quickly at the border, and to return those rejected, instead of letting cases drag on for years.",
+        "The core political trade-off is responsibility versus solidarity. Under the old Dublin rules, the country of first entry stayed responsible, which overloaded Italy, Greece, Spain and Cyprus. The Asylum and Migration Management Regulation (AMMR) keeps that principle but adds mandatory solidarity. Each year the Council sets a Solidarity Pool: other countries relocate people, pay money or fund alternative measures."
+      ],
+      "lettura": "The Pact is the EU's answer to a decade of conflict over who handles asylum seekers. If delivery fails, pressure for internal border controls can return and weaken Schengen.",
+      "verifica_add": "Why the 2026 pool could be set below the AMMR reference levels is not explained in the sources; check the AMMR text and the Council implementing act."
+    },
+    "home-return": {
+      "target": [
+        {
+          "v": "28%",
+          "t": "Only 28% of people ordered to leave the EU actually left in 2025. The Commission uses this as its baseline to show that the old system does not work."
+        },
+        {
+          "v": "12 → 24 months",
+          "t": "People awaiting removal can be detained for up to 12 months, extendable to 24. Further periods of at most 6 months in total are possible under conditions. The old Directive capped detention at 18 months; longer detention aims to stop people absconding before removal."
+        },
+        {
+          "v": "≤ 30 days",
+          "t": "A return decision gives the person at most 30 days to leave on their own, or orders immediate departure. A short window limits the risk that people disappear before removal."
+        },
+        {
+          "v": "10 / 20 years",
+          "t": "An entry ban forbids coming back to the EU for a maximum of 10 or 20 years, depending on the case. It can be longer, or indefinite, for people who are a security risk. The ban stops people from simply re-entering after removal."
+        },
+        {
+          "v": "17 Oct 2027",
+          "t": "Most rules apply from this date, when the 2008 Return Directive is repealed. The provisions on return agreements with third countries and on return liaison officers already apply since October 2026."
+        }
+      ],
+      "background": [
+        "A return decision orders a non-EU national with no right to stay to leave the EU. Until now, the 2008 Return Directive set common minimum rules. Each Member State transposed them in its own way, and a decision taken in one country was not enforced in another. People could move on and the process restarted.",
+        "The Return Regulation replaces the Directive with rules that apply directly, without national transposition. Its key tool is the European Return Order. With it, one Member State can enforce another's return decision; lawyers call this mutual recognition. Forced return becomes mandatory if the person does not cooperate, absconds or is a security risk.",
+        "The most debated novelty is the 'return hub'. A Member State may transfer a person to a non-EU country that has signed an agreement and respects non-refoulement. Non-refoulement means nobody may be sent where they face persecution or serious harm. Unaccompanied minors cannot be sent to hubs; families with children can.",
+        "Returns also depend on countries of origin taking their nationals back. That is why the Regulation is linked to EU migration diplomacy, which uses visas, trade and aid as leverage."
+      ],
+      "lettura": "Low returns undermine trust in the whole asylum system: if rejected applicants stay anyway, the rules lose credibility. The Regulation tests whether the EU can enforce removals while respecting fundamental rights.",
+      "verifica_add": "The card does not say which cases carry the 10-year and which the 20-year maximum entry ban; check Regulation (EU) 2026/2280."
+    },
+    "home-safe": {
+      "target": [
+        {
+          "v": "7",
+          "t": "The first EU list names seven safe countries of origin: Bangladesh, Colombia, Egypt, India, Kosovo, Morocco and Tunisia. Their nationals' claims go through a faster procedure. Each applicant can still show that the country is not safe for him or her."
+        },
+        {
+          "v": "20%",
+          "t": "If less than 20% of a country's nationals get protection across the EU, its applicants can be sent to the accelerated border procedure. A candidate country above that rate is not presumed safe. Past recognition rates serve as a proxy for the likely outcome of a claim."
+        },
+        {
+          "v": "3",
+          "t": "A claim can be declared inadmissible if the person could get protection in a 'safe third country'. Now any one of three links is enough: a connection with that country, transit through it, or an agreement with it."
+        },
+        {
+          "v": "408–184–60",
+          "t": "Parliament approved the EU list of safe countries of origin by 408 votes to 184, with 60 abstentions. A centre-right majority backed faster procedures against the left groups."
+        }
+      ],
+      "background": [
+        "Two different concepts are at stake. A 'safe country of origin' is the applicant's own country, presumed generally free of persecution. A 'safe third country' is another country where the applicant could have sought protection. The first leads to a faster examination; the second can lead to no examination at all, because the claim is inadmissible.",
+        "Before, each Member State kept its own list of safe countries. People of the same nationality could be treated differently depending on where they applied. The new regulation creates a common EU list. National lists remain possible. The Commission monitors listed countries and can suspend or remove them if the situation worsens.",
+        "The safe third country change is more contested. Before, a real connection with the country was required, such as family or past residence. Now transit or an agreement can be enough, so an applicant could be sent to a country he only crossed. Agreements cannot cover unaccompanied minors."
+      ],
+      "lettura": "These lists decide how many claims go through fast procedures, on which the Pact's border model depends. They also shape relations with the listed countries, which may resent or welcome the label.",
+      "verifica_add": ""
+    },
+    "home-mig-strategy": {
+      "target": [
+        {
+          "v": "5",
+          "t": "The strategy has five priorities: migration diplomacy, borders, asylum, return and talent. Together they cover the whole cycle, from deals with countries of origin to legal routes for workers."
+        },
+        {
+          "v": "≈ 1 in 4",
+          "t": "Roughly one in four people ordered to leave the EU actually returns. This low rate is the main argument for the new return rules and for using migration diplomacy."
+        },
+        {
+          "v": "≥ €81 bn",
+          "t": "The Commission proposes at least €81 billion for home affairs in the 2028-2034 Multiannual Financial Framework. It is a proposal, still to be negotiated with the Council and Parliament."
+        },
+        {
+          "v": "+€3 bn",
+          "t": "An extra €3 billion supports national authorities in applying the Pact. It helps pay for staff, reception and IT that the new procedures need."
+        }
+      ],
+      "background": [
+        "The Asylum and Migration Management Regulation (AMMR) obliges the Commission to adopt a long-term European strategy. This is the first, covering five years. It frames the annual cycle: each year the Commission assesses migratory pressure and proposes the size of the Solidarity Pool.",
+        "The strategy links internal rules with external action. Migration diplomacy means using visas, trade preferences and aid as leverage on partner countries. For example, the EU can make visas harder to get for a country that refuses to take back its nationals. A new EU sanctions regime targets smugglers.",
+        "The 'whole-of-route' approach means working with countries of origin, transit and destination along each route. The talent strand offers legal pathways in return. Talent Partnerships match workers' skills in partner countries with labour shortages in the EU."
+      ],
+      "lettura": "The strategy is the political roadmap that ties the Pact, the Return Regulation and external deals together. It shows how far migration now drives EU foreign and development policy.",
+      "verifica_add": ""
+    },
+    "home-protecteu": {
+      "target": [
+        {
+          "v": "5",
+          "t": "The strategy has five strands: threat assessments, capabilities, resilience, fighting crime and terrorism, and partnerships. They move from understanding threats to acting on them with partners."
+        },
+        {
+          "v": "2026",
+          "t": "The strategy set 2026 for a proposal to reinforce Europol's mandate; the Commission delivered it in June 2026. The timing comes from general knowledge and is not confirmed in the strategy text."
+        }
+      ],
+      "background": [
+        "Internal security is mainly a national competence: police and intelligence services belong to the Member States. The EU adds value where threats cross borders. It sets common criminal law rules, runs information systems and funds agencies such as Europol (police cooperation), Eurojust (judicial cooperation) and Frontex (border guards).",
+        "ProtectEU is the Commission's internal security strategy. Its core idea is 'security by design': the security impact of every new EU policy is checked from the start. It also plans regular EU-wide threat assessments, so that Member States share one picture of the risks.",
+        "Threats today mix categories. Hostile states use criminal gangs for sabotage, cyber attacks hit hospitals and ports, and terrorists recruit online. The strategy therefore links police work with protection of critical infrastructure and online platforms. Legislative follow-ups include new mandates for Europol and Eurojust."
+      ],
+      "lettura": "The strategy shifts the EU from coordinating national police to building its own operational capacity. This raises questions of sovereignty, data protection and budget.",
+      "verifica_add": ""
+    },
+    "home-europol": {
+      "target": [
+        {
+          "v": "≈ +€1.053 bn",
+          "t": "The proposal would add about €1.053 billion to Europol's budget from 2028. The source gives no unit, so 'billion' is an assumption that needs checking."
+        },
+        {
+          "v": "≈ €3 bn",
+          "t": "Under the proposal, Europol would receive about €3 billion in total over 2028-2034. This is its whole envelope for the seven years of the next long-term budget."
+        }
+      ],
+      "background": [
+        "Europol, the European Union Agency for Law Enforcement Cooperation, is based in The Hague. It supports national police with criminal analysis, data exchange and coordination of joint operations. It has no executive powers: under the Treaty, coercive measures such as arrests stay with national authorities.",
+        "The proposal aims to make Europol more operational. Data would flow automatically and faster between national police and Europol. Europol Support Offices would work inside Member States. An innovation hub would map police needs for new technology, such as tools to analyse large seized datasets.",
+        "The same package updates Eurojust, the agency for judicial cooperation, and the European Investigation Order. That order lets a judge in one Member State obtain evidence in another. A new European Remote Participation Order is also proposed. Civil liberties groups worry about mass data processing and transfers to third countries."
+      ],
+      "lettura": "The file decides how far the EU moves towards a European police capacity. It balances faster cross-border investigations against privacy safeguards.",
+      "verifica_add": "Content of the European Remote Participation Order not described in the sources; not explained here."
+    },
+    "home-schengen": {
+      "target": [
+        {
+          "v": "-26%",
+          "t": "Irregular entries into the Schengen area fell by 26% in 2025 compared with 2024. The Commission presents this as evidence that border and return policies work."
+        },
+        {
+          "v": "10 Apr 2026",
+          "t": "On this date the Entry/Exit System became fully operational at all Schengen external borders. Since then it registers every entry and exit of non-EU short-stay travellers, replacing passport stamps."
+        },
+        {
+          "v": "> 52 m",
+          "t": "In its first months the system recorded over 52 million entries and exits. Later press reports cite 66 million crossings over six months."
+        },
+        {
+          "v": "> 27,000",
+          "t": "In the same period border guards refused entry over 27,000 times, including over 700 people flagged as security risks. Biometric checks make false identities and hidden overstays harder."
+        }
+      ],
+      "background": [
+        "Schengen is the area without checks at internal borders. It works only if members trust each other's control of the external border. Since 2015, several Member States have reintroduced temporary internal border controls, citing migration and security. Each year the 'State of Schengen' report reviews how the area works and sets priorities.",
+        "The Entry/Exit System (EES) is a database that records non-EU short-stay travellers at each crossing. It stores name, fingerprints, facial image and date of entry and exit. Short stays are limited to 90 days in any 180-day period. The system calculates this automatically and flags overstayers.",
+        "The European Travel Information and Authorisation System (ETIAS) comes next. Visa-exempt travellers will need an online authorisation before travelling, checked against EU databases. Together, EES and ETIAS turn border control from manual stamping into data-based checks."
+      ],
+      "lettura": "Digital borders are meant to rebuild trust in the external frontier, so that internal checks can be lifted. Free movement inside Schengen is one of the most tangible EU benefits for citizens.",
+      "verifica_add": ""
+    },
+    "ctx-pact-2024": {
+      "target": [
+        {
+          "v": "10",
+          "t": "The Pact consists of ten legal acts covering screening, Eurodac, asylum procedures, responsibility, crises, qualification, reception and resettlement. They were negotiated as one package, so each depends on the others."
+        },
+        {
+          "v": "2 years",
+          "t": "Member States had two years, from June 2024 to June 2026, to prepare. A Common Implementation Plan set milestones for the national plans."
+        }
+      ],
+      "background": [
+        "The Common European Asylum System (CEAS) sets shared rules on who gets protection and how claims are processed. Its centrepiece was the Dublin system, which makes the country of first entry responsible for a claim. During the 2015-2016 refugee crisis this system broke down, and a 2016 reform attempt failed.",
+        "The Commission proposed the New Pact in September 2020; the package was adopted in May 2024. It mixes regulations, which apply directly, with directives, which need national transposition. The Asylum and Migration Management Regulation (AMMR) replaces the Dublin III Regulation. It keeps most responsibility rules but adds a permanent solidarity mechanism."
+      ],
+      "lettura": "This package is the legal base of today's EU asylum policy. Every 2025-2026 migration file builds on it or adjusts it.",
+      "verifica_add": ""
+    },
+    "ctx-return-dir": {
+      "target": [
+        {
+          "v": "18 months",
+          "t": "The 2008 Directive allowed detention of up to 18 months: 6 months, extendable by 12 in specific cases. The new Regulation raises this ceiling, a sign of the shift to stricter enforcement."
+        }
+      ],
+      "background": [
+        "The Return Directive set common standards for returning non-EU nationals without a right to stay. It favoured voluntary departure, with a period of 7 to 30 days. It allowed detention only as a last resort and capped entry bans, normally at 5 years. It also gave procedural safeguards, such as the right to appeal.",
+        "Being a directive, it had to be transposed into national law, and practices diverged. A return decision from one Member State was not enforceable in another. This fragmentation is the main reason for its replacement by a directly applicable Return Regulation."
+      ],
+      "lettura": "The Directive is the benchmark against which the new Regulation's stricter rules are judged.",
+      "verifica_add": ""
+    },
+    "enest-enl-package": {
+      "target": [
+        {
+          "v": "end 2026",
+          "t": "Montenegro could close all its remaining negotiating chapters by end 2026. It has already closed 21 provisionally, the most advanced of all candidates."
+        },
+        {
+          "v": "2027",
+          "t": "The Commission aims to conclude accession negotiations with Albania in 2027. After that, an accession treaty must still be drafted and ratified."
+        },
+        {
+          "v": "early 2028",
+          "t": "The Commission's target is to close negotiations with Moldova in early 2028. The date is indicative and depends on reforms and on unanimity among Member States."
+        },
+        {
+          "v": "end 2028",
+          "t": "The Commission's target is to close negotiations with Ukraine by end 2028. The date is indicative; the war and rule-of-law reforms weigh on it."
+        },
+        {
+          "v": "10",
+          "t": "The package assesses ten enlargement partners: the six Western Balkan countries plus Ukraine, Moldova, Georgia and Türkiye."
+        }
+      ],
+      "background": [
+        "Each autumn the Commission publishes the enlargement package: a policy Communication plus one report per partner. Each report scores how prepared the country is and how much it progressed, area by area. The reports feed the December Council conclusions, where Member States decide next steps by unanimity.",
+        "Negotiations cover the whole body of EU law, the acquis, split into 35 chapters. Since 2020 these are grouped into six clusters. The 'fundamentals' cluster (rule of law, democratic institutions, economic criteria) opens first and closes last. Progress there sets the pace for everything else; this is the 'merit-based' approach.",
+        "The 2026 package adds two novelties. Indicative roadmaps give end dates for talks with front-runners. 'Gradual integration' lets partners join parts of EU policies, such as energy or transport, before full membership. The aim is to keep reform momentum by showing benefits early."
+      ],
+      "lettura": "Since Russia's invasion of Ukraine, enlargement is a geopolitical tool, not only a technical process. A larger Union will also force the EU to adapt its budget and decision-making.",
+      "verifica_add": ""
+    },
+    "enest-ukr-mda-accession": {
+      "target": [
+        {
+          "v": "4",
+          "t": "In the year to November 2026, Ukraine and Moldova each opened four of the six negotiating clusters. Opening a cluster means formal talks on that group of chapters start."
+        },
+        {
+          "v": "end 2028",
+          "t": "The Commission's target to close negotiations with Ukraine. It is indicative and assumes steady reforms and Member States' unanimity."
+        },
+        {
+          "v": "early 2028",
+          "t": "The Commission's target to close negotiations with Moldova. Moldova's judicial vetting is a key condition on the way."
+        },
+        {
+          "v": "≈ 2 years",
+          "t": "Hungary blocked the opening of clusters for about two years. Every step in accession talks needs unanimity, so one Member State can stop the process."
+        }
+      ],
+      "background": [
+        "Ukraine and Moldova became candidates in 2022. Negotiations formally opened in June 2024 at intergovernmental conferences, the meetings between all Member States and the candidate. Opening each cluster then required a new unanimous decision, and Hungary blocked it. The veto was lifted in June 2026 after a deal on the Hungarian minority in Ukraine.",
+        "The two countries move in tandem, because their files were linked politically. The 'fundamentals' cluster (rule of law, democratic institutions, public administration) opened first. Interim benchmarks in this cluster must be met before any chapter can be closed. Moldova must also complete judicial vetting, a check of judges' and prosecutors' integrity and assets."
+      ],
+      "lettura": "Ukraine's path shows that enlargement is now a security choice. It also tests whether the EU can keep unanimity when one Member State uses its veto for bilateral aims.",
+      "verifica_add": ""
+    },
+    "enest-montenegro": {
+      "target": [
+        {
+          "v": "21",
+          "t": "Montenegro has provisionally closed 21 negotiating chapters (November 2026). 'Provisionally' means any chapter can be reopened until the whole accession treaty is agreed."
+        },
+        {
+          "v": "end 2026",
+          "t": "Montenegro could close its remaining chapters by end 2026, if all Member States agree. The accession treaty would then need ratification by every Member State and Montenegro."
+        }
+      ],
+      "background": [
+        "Montenegro has opened all its negotiating chapters and is the most advanced candidate. Closing a chapter requires meeting closing benchmarks and a unanimous decision of Member States. Each chapter covers an area of EU law, such as competition or environment.",
+        "Once talks end, an accession treaty is drafted. It sets the date of entry, transitional periods and the financial package the new member receives from the EU budget. Under Article 49 of the Treaty on European Union (TEU), Parliament must consent and every Member State must ratify. Drafting has already started for Montenegro."
+      ],
+      "lettura": "A Montenegrin accession would be the first since Croatia in 2013. It would prove that the merit-based process can deliver.",
+      "verifica_add": ""
+    },
+    "enest-moldova-rgf": {
+      "target": [
+        {
+          "v": "€1.9 bn",
+          "t": "The Facility offers Moldova up to €1.9 billion for 2025-2027, in grants and loans. This is a large sum for a small economy, which gives the EU leverage on reforms."
+        },
+        {
+          "v": "≈ €504 m",
+          "t": "About €504 million has been unlocked so far, according to DG ENEST. The amounts listed on its page add up to about €478 million, so the total needs checking."
+        },
+        {
+          "v": "€270 m",
+          "t": "Moldova received €270 million as pre-financing in July 2025. Pre-financing is an advance paid before reforms are checked, so work can start quickly."
+        },
+        {
+          "v": "€18.9 m / €189 m",
+          "t": "The first two regular payments were €18.9 million (September 2025) and €189 million (March 2026). Each follows a Commission check of the reform steps completed; the amount depends on how many were met."
+        }
+      ],
+      "background": [
+        "The Growth Plan for Moldova has three goals: faster reforms, gradual access to the EU single market, and more investment. Its financial arm is the Reform and Growth Facility. Moldova adopted a Reform Agenda listing reform steps with deadlines.",
+        "Payments work like the Recovery and Resilience Facility (RRF). Money is released only after the Commission verifies that agreed steps were completed. Pre-financing gives an initial advance; later payments come in regular rounds. Part of the funds supports investment projects.",
+        "The tool matters because Moldova is small, poor by EU standards and exposed to Russian pressure. From 2028 the Facility is to merge into the new Global Europe instrument."
+      ],
+      "lettura": "The Facility applies the performance-based model of the RRF to a candidate country. It links money for growth directly to accession reforms.",
+      "verifica_add": ""
+    },
+    "ctx-ukraine-facility-f": {
+      "target": [
+        {
+          "v": "€50 bn",
+          "t": "The Facility makes up to €50 billion available to Ukraine for 2024-2027, in grants and loans. It gives Ukraine predictable multi-year funding instead of ad hoc packages."
+        },
+        {
+          "v": "≈ €29.5 bn",
+          "t": "About €29.5 billion had been paid by July 2026: a bridge payment, pre-financing and seven instalments. The total is a sum of EEAS figures, not an official number."
+        },
+        {
+          "v": "€8.3 bn",
+          "t": "In July 2026 the Council added €8.3 billion to the Ukraine Plan for 2026, from the Ukraine Support Loan. This money is paid under the Facility's reform conditions."
+        },
+        {
+          "v": "€90 bn",
+          "t": "The Ukraine Support Loan, Regulation (EU) 2026/467, lends Ukraine €90 billion for 2026-2027. The EU borrows on capital markets, backed by its budget headroom. Ukraine is to repay only from reparations Russia owes it."
+        },
+        {
+          "v": "€16.7 bn + €28.3 bn",
+          "t": "For 2026, €45 billion of the loan is available: €16.7 billion of budget support and €28.3 billion for Ukraine's defence industry. The budget support is split equally between macro-financial assistance and the Ukraine Facility."
+        }
+      ],
+      "background": [
+        "The Ukraine Facility has three parts. The largest gives budget support against reforms and investments listed in the Ukraine Plan. A second, the Ukraine Investment Framework, uses guarantees and blended finance to attract private investors. A third funds technical assistance. The logic mirrors the Recovery and Resilience Facility (RRF): money against milestones.",
+        "The Ukraine Support Loan was added for 2026-2027 to cover Ukraine's wartime financing gap. It was set up by enhanced cooperation among 24 Member States, so not all members take part. Of the €90 billion, €30 billion is for macroeconomic support and €60 billion for defence industrial capacity. The Directorate-General for Economic and Financial Affairs (ECFIN) leads on the loan."
+      ],
+      "lettura": "EU financing keeps the Ukrainian state running during the war. Tying it to reforms also prepares Ukraine for EU membership.",
+      "verifica_add": "Loan financing, enhanced cooperation (24 Member States), the €30 bn / €60 bn split and the €8.35 bn + €8.35 bn split of 2026 budget support confirmed on EEAS ('Council finalises €90 billion support loan to Ukraine'). Pillar structure of the Facility still from memory."
+    },
+    "ctx-wb-rgf": {
+      "target": [
+        {
+          "v": "€6 bn",
+          "t": "The Facility offers €6 billion for 2024-2027 to six Western Balkan partners, in grants and loans. Money is paid only when agreed reforms are completed."
+        },
+        {
+          "v": "≥ 50%",
+          "t": "At least half of the money goes to investment projects through the Western Balkans Investment Framework (WBIF). The WBIF pools funds from the EU, development banks and donors for infrastructure."
+        },
+        {
+          "v": "7%",
+          "t": "Each partner can receive at most 7% of its allocation as pre-financing. A small advance keeps most money tied to results."
+        },
+        {
+          "v": "2",
+          "t": "Payments are released in two rounds a year, after the Commission checks reform steps. Regular rounds keep a steady incentive for governments."
+        }
+      ],
+      "background": [
+        "The Growth Plan for the Western Balkans targets Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia. It aims to close the income gap with the EU before membership. It offers gradual access to parts of the single market, deeper regional integration and money for reforms.",
+        "Each partner drafted a Reform Agenda with steps and deadlines. The Commission pays against completed steps, as in the Recovery and Resilience Facility (RRF). It can suspend or reduce payments if conditions are not met. Preconditions include working democratic mechanisms; Serbia and Kosovo must also engage in normalising their relations."
+      ],
+      "lettura": "The Facility is the template for paying candidates against reforms before accession. Its model is set to continue inside the post-2027 Global Europe instrument.",
+      "verifica_add": ""
+    },
+    "mena-pact-med": {
+      "target": [
+        {
+          "v": "3",
+          "t": "The Pact rests on three pillars: people; economies; and security, preparedness and migration. Migration is thus one pillar among three, alongside education, jobs and energy."
+        },
+        {
+          "v": "21",
+          "t": "The first Action Plan lists 21 concrete actions: 8 on people, 4 on economies and 9 on security, preparedness and migration. Action plans are meant to be updated each year."
+        },
+        {
+          "v": "> 100",
+          "t": "Consultations with partners and stakeholders produced over 100 proposed initiatives. The Action Plans select from this pool, to support the claim of co-ownership."
+        },
+        {
+          "v": "30 years",
+          "t": "The Pact came 30 years after the 1995 Barcelona Declaration, which launched the Euro-Mediterranean Partnership. That first framework promised free trade and political dialogue, with limited results."
+        }
+      ],
+      "background": [
+        "The Southern Neighbourhood covers countries such as Morocco, Algeria, Tunisia, Libya, Egypt, Israel, Palestine, Lebanon, Jordan and Syria. Since 1995, the EU has tried several frameworks with them: the Barcelona Process, the Union for the Mediterranean and a 2021 New Agenda. Most delivered less than promised.",
+        "The Pact for the Mediterranean is a Joint Communication, adopted by the Commission and the High Representative. It is a political framework, not a law. It promises a co-owned agenda, with annual Action Plans agreed with partners.",
+        "Its flagships show the interests at stake. T-MED promotes renewable energy and clean tech, with an investment platform. Submarine cables connect digital networks across the sea. A firefighting hub in Cyprus and an operation against organised crime cover security. Migration follows a 'whole-of-route' approach, from origin to destination."
+      ],
+      "lettura": "The Pact tests whether the EU can build a positive agenda with its southern neighbours beyond migration control. Energy, security and migration tie the two shores together.",
+      "verifica_add": "Official expansions of T-MED and MED-OP not found; treated as names."
+    },
+    "mena-palestine": {
+      "target": [
+        {
+          "v": "€1.6 bn",
+          "t": "The EU will provide up to €1.6 billion over three years (2025-2027) for Palestinian recovery and resilience. Direct support to the Palestinian Authority is tied to reforms in a Reform Matrix agreed with the EU."
+        },
+        {
+          "v": "€883.6 m",
+          "t": "Donors pooled €883.6 million in the Team Gaza Initiative by July 2026, for water, debris removal, health, energy and food. The EU's own share is not given in the sources."
+        },
+        {
+          "v": "€310 m",
+          "t": "The Commission committed €310 million for 2026-2027 through PEGASE. This mechanism pays recurrent Palestinian Authority costs, such as salaries and social allowances, under EU controls."
+        },
+        {
+          "v": "≈ €30 bn",
+          "t": "Since 1994 the EU has given about €30 billion to Palestinians. This makes it a leading donor, which gives it weight in reform talks."
+        },
+        {
+          "v": "€448 m",
+          "t": "The 2026 humanitarian budget for the Middle East is €448 million, mostly for Gaza. Humanitarian aid is managed by DG ECHO and is not tied to reforms."
+        }
+      ],
+      "background": [
+        "Two kinds of EU money flow to Palestinians. Humanitarian aid, run by DG ECHO, saves lives and follows needs only. Development and budget support, run by DG MENA, keeps the Palestinian Authority (PA) running and pushes reforms. This card is mainly about the second.",
+        "The PA, created after the 1990s Oslo Accords, faces a deep fiscal crisis. Israel collects customs and taxes on its behalf and has withheld part of them. Through the PEGASE mechanism, the EU pays salaries, pensions and social allowances directly, with checks on how the money is used.",
+        "The new multiannual programme makes support conditional on a PA Reform Agenda. Reforms cover public finances, governance and preparing to govern Gaza. For Gaza's early recovery, the EU set up Team Gaza, a platform where donors pool money. The Palestine Donor Group, co-chaired by Commissioner Šuica and the PA Prime Minister (PM), coordinates around 65 delegations."
+      ],
+      "lettura": "The EU bets that a reformed PA can govern Gaza and the West Bank, as a basis for a two-state solution. Its money gives it influence that its diplomacy alone lacks.",
+      "verifica_add": ""
+    },
+    "mena-migration": {
+      "target": [
+        {
+          "v": "€5 bn",
+          "t": "The EU lends Egypt €5 billion in macro-financial assistance: €1 billion in 2024 and a further €4 billion operation. The loans support Egypt's budget and balance of payments, with reform conditions attached."
+        },
+        {
+          "v": "€1 bn / €1.5 bn",
+          "t": "The €4 billion operation is paid in instalments: €1 billion in January 2026 and €1.5 billion in July 2026. Each instalment depends on Egypt meeting agreed policy conditions."
+        },
+        {
+          "v": "€675 m",
+          "t": "The EU set aside €675 million for migration cooperation in the Southern Neighbourhood over 2025-2027. It is a multi-year funding measure covering several partner countries."
+        },
+        {
+          "v": "-60%",
+          "t": "Arrivals in the Canary Islands fell by about 60%, a drop credited to cooperation with Mauritania. Mauritania's coast is a departure point on the Atlantic route to Spain."
+        },
+        {
+          "v": "31 Mar 2027",
+          "t": "The EU naval operation IRINI runs until 31 March 2027. It mainly enforces the UN arms embargo on Libya and also trains the Libyan coast guard."
+        }
+      ],
+      "background": [
+        "Most irregular arrivals by sea come through North Africa. The central route runs from Libya and Tunisia to Italy. The western and Atlantic routes run from Morocco and Mauritania to Spain. The EU therefore seeks the cooperation of transit countries to prevent departures and fight smugglers.",
+        "Its main tool is the 'comprehensive partnership': a package deal that links money, trade, energy and investment with migration cooperation. Egypt is the largest example. Macro-financial assistance (MFA) consists of EU loans to countries with balance-of-payments problems. It is normally linked to an International Monetary Fund (IMF) programme and is managed by DG ECFIN.",
+        "Other funds come from the Neighbourhood, Development and International Cooperation Instrument (NDICI). They pay for border equipment, migrant centres and coast guard training. Critics argue that this 'externalisation' hands migration control to governments with poor human rights records."
+      ],
+      "lettura": "These deals show how migration now shapes EU foreign and financial policy. They lower arrivals but create dependence on partner governments, which can use migration as leverage.",
+      "verifica_add": ""
+    },
+    "mena-syria": {
+      "target": [
+        {
+          "v": "≈ €620 m",
+          "t": "The EU support package for Syria for 2026-2027 is about €620 million. It mixes humanitarian aid, early recovery and bilateral cooperation."
+        },
+        {
+          "v": "3",
+          "t": "The new partnership has three pillars: political partnership, trade framework and financial package. Von der Leyen announced them in Damascus in January 2026."
+        },
+        {
+          "v": "May 2025",
+          "t": "In May 2025 the EU lifted all its economic sanctions on Syria, after the fall of the Assad regime. This opened the way to trade and reconstruction finance."
+        }
+      ],
+      "background": [
+        "The Assad regime fell in December 2024. Syria has since been run by transitional authorities under President al-Sharaa. The country needs massive reconstruction after more than a decade of civil war. Millions of refugees live in Türkiye, Lebanon, Jordan and the EU.",
+        "In 1978 the European Community signed a Cooperation Agreement with Syria. It gave Syrian industrial products duty-free access to the European market. The EU partly suspended it in 2011 because of the regime's repression. The Commission now proposes to resume it fully; the Council must adopt the decision.",
+        "The EU links its offer to a political transition. Trade preferences, aid and dialogue give it influence over how the new authorities govern."
+      ],
+      "lettura": "Syria's stability matters for refugee returns, for Lebanon and Jordan, and for terrorism risks in Europe. The EU uses trade and money as its main levers.",
+      "verifica_add": "Whether the May 2025 decision kept non-economic sanctions (e.g. on individuals or weapons) is not stated on the card; not added."
+    },
+    "mena-gulf-spa": {
+      "target": [
+        {
+          "v": "6",
+          "t": "The Council's mandate covers all six members of the Gulf Cooperation Council (GCC): Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the UAE. The EU negotiates with each one separately."
+        },
+        {
+          "v": "3",
+          "t": "By July 2026 talks had started with three countries: Qatar, the UAE and Bahrain. The pace depends on each partner's interest."
+        },
+        {
+          "v": "10",
+          "t": "The mandate lists ten cooperation areas, from foreign and security policy to trade, energy, digital and culture. This breadth makes the agreements broad framework deals, not trade agreements."
+        }
+      ],
+      "background": [
+        "EU relations with the Gulf rest on a 1989 Cooperation Agreement with the Gulf Cooperation Council (GCC). It was thin and dated. Talks on an EU-GCC free trade agreement stalled. The EU therefore switched to bilateral deals with each country.",
+        "A Strategic Partnership Agreement (SPA) is a framework treaty. It sets rules and dialogue formats across many areas, such as security, energy, research and justice. Trade liberalisation is handled separately, for example in the EU-United Arab Emirates (UAE) free trade talks.",
+        "For international agreements, the Council authorises negotiations and gives a mandate. The Commission, with the High Representative for foreign policy matters, negotiates. The Council then signs and concludes, usually after Parliament's consent."
+      ],
+      "lettura": "The Gulf states are key for energy, investment, and mediation in regional conflicts. Modern agreements give the EU a structured place in a region where China and the United States compete for influence.",
+      "verifica_add": ""
+    },
+    "mena-jordan": {
+      "target": [
+        {
+          "v": "€3 bn",
+          "t": "The EU backs its partnership with Jordan with €3 billion for 2025-2027. The package combines grants, investment and loans."
+        },
+        {
+          "v": "€640 m / ≈ €1.4 bn / €1 bn",
+          "t": "The package splits into €640 million of grants, about €1.4 billion of investments and €1 billion of concessional macro-financial loans. Each tool serves a different need: public services, infrastructure and budget stability."
+        },
+        {
+          "v": "> €1.6 bn",
+          "t": "Team Europe, the EU institutions together with Member States and their banks, supports the Aqaba-Amman water project with over €1.6 billion. The EIB alone provides €250 million."
+        },
+        {
+          "v": "≈ 40%",
+          "t": "When finished, the Aqaba-Amman project should cover about 40% of Jordan's drinking water needs. Jordan is one of the most water-scarce countries in the world."
+        },
+        {
+          "v": "300 million m³",
+          "t": "The plant at Aqaba would desalinate about 300 million cubic metres of seawater a year. A 438 km pipeline would carry it north to Amman."
+        }
+      ],
+      "background": [
+        "Jordan is a stable partner in a turbulent region. It hosts many Syrian refugees and faces high public debt and severe water scarcity. In January 2025 the EU and Jordan signed a Strategic and Comprehensive Partnership. It is a political agreement covering security, economy, water, energy and migration.",
+        "The money comes in three forms. Grants fund public services and reforms. Investments use EU guarantees and loans from the European Investment Bank (EIB) and other banks. Macro-financial assistance (MFA) consists of cheap EU loans for the budget, conditional on economic reforms.",
+        "The flagship is the Aqaba-Amman water desalination and conveyance project. It turns seawater from the Red Sea into drinking water and pumps it to the capital. Such large projects need several funders, hence the Team Europe approach."
+      ],
+      "lettura": "Jordan shows the EU's model of buying stability through partnership packages. Water security there also affects refugee hosting and regional peace.",
+      "verifica_add": ""
+    },
+    "mena-lebanon": {
+      "target": [
+        {
+          "v": "€1 bn",
+          "t": "The EU's support package for Lebanon is worth €1 billion over 2024-2027. It funds basic services, reforms, security and recovery."
+        },
+        {
+          "v": "€505 m",
+          "t": "The second tranche of €505 million covers 2026-2027 and was adopted in September 2026. Its split by area is not published in the sources."
+        },
+        {
+          "v": "€100 m",
+          "t": "The EU gives €100 million of humanitarian aid to Lebanon in 2026. This is separate from the development package and follows needs only."
+        },
+        {
+          "v": "> €3.5 bn",
+          "t": "The EU has given Lebanon over €3.5 billion since 2011, the year the Syrian war began. This long record makes it one of Lebanon's main partners."
+        }
+      ],
+      "background": [
+        "Lebanon has been in economic collapse since 2019. Banks froze deposits and the currency lost most of its value. War damage and over one million displaced people since March 2026 deepened the crisis. The country also hosts a large Syrian refugee population.",
+        "The EU package works on two levels. In the short term it pays for education, health, water, social protection and cash aid to poor families. In the longer term it supports reforms of justice, oversight bodies and the security sector, and border management. The aim is for Lebanese authorities to gradually take over these services.",
+        "Support also covers durable solutions for Syrian refugees, including returns now that the Assad regime has fallen. Civil society, anti-corruption and cultural heritage receive funding too."
+      ],
+      "lettura": "A collapsing Lebanon would destabilise the region and push more people towards Europe. EU money tries to keep basic services running while pressing for reforms.",
+      "verifica_add": ""
+    },
+    "intpa-global-gateway": {
+      "target": [
+        {
+          "v": "€300 bn",
+          "t": "Global Gateway aimed to mobilise €300 billion of investment in 2021-2027. 'Mobilise' counts total investment triggered, including by banks, Member States and private firms, not only EU grants."
+        },
+        {
+          "v": "> €306 bn",
+          "t": "Team Europe reported over €306 billion mobilised by October 2025, two years early. The count includes expected investments and partner funds, so it overstates money already spent."
+        },
+        {
+          "v": "> €400 bn",
+          "t": "Von der Leyen said in October 2025 the total should exceed €400 billion by 2027. This is a political projection, not an audited figure."
+        },
+        {
+          "v": "> 250",
+          "t": "Over 250 investment projects have been supported since 2021, in digital, energy, transport, health and education."
+        },
+        {
+          "v": "≈ €29 bn",
+          "t": "About €29 billion of investment is expected in the Southern Mediterranean for 2021-2025. 'Expected' covers planned and committed funds, not only money paid out."
+        }
+      ],
+      "background": [
+        "Global Gateway is the EU's strategy for infrastructure investment in partner countries, launched in 2021. It covers digital networks, energy, transport, health and education. Its flagships include the Lobito Corridor, a railway linking African copper and cobalt mines to an Angolan port.",
+        "EU grants alone are small, so the strategy relies on leverage. The European Fund for Sustainable Development Plus (EFSD+) provides EU budget guarantees. If a loan by a development bank fails, the guarantee covers part of the loss. Banks can then lend more and attract private investors. This is why reported 'mobilised' sums are much larger than EU spending.",
+        "'Team Europe' means the EU institutions, Member States and their development banks acting together. Critics ask for proof of additionality: would these projects have happened anyway? In December 2026 the Global Gateway Board adopted a single reporting methodology."
+      ],
+      "lettura": "Global Gateway is the EU's answer to China's Belt and Road Initiative. It also secures supply chains for raw materials and energy that the EU economy needs.",
+      "verifica_add": "Lobito Corridor description (copper and cobalt to an Angolan port) is general knowledge, not from the card sources."
+    },
+    "intpa-global-europe": {
+      "target": [
+        {
+          "v": "€200.3 bn",
+          "t": "The Commission proposes €200.3 billion for Global Europe in 2028-2034, in current prices. In constant 2025 prices this is €176.8 billion; the gap reflects assumed inflation."
+        },
+        {
+          "v": "€43.17 bn / €42.93 bn",
+          "t": "The proposal gives €43.17 billion to the Europe pillar (candidates and Eastern neighbours) and €42.93 billion to the Middle East and North Africa pillar. Pillar figures come from DIHK, not a Commission page."
+        },
+        {
+          "v": "€60.53 bn",
+          "t": "Sub-Saharan Africa receives the largest geographic pillar, €60.53 billion. Africa remains the main focus of EU development money."
+        },
+        {
+          "v": "€13.07 bn",
+          "t": "€13.07 billion is kept unallocated as a cushion for emerging challenges. It lets the EU react to new crises during the seven years without reopening the law."
+        },
+        {
+          "v": "+€25 bn",
+          "t": "Parliament wants €25 billion more in current prices; its total in 2025 prices is €198.6 billion. The Council, by contrast, proposes a cut."
+        },
+        {
+          "v": "416–233–9",
+          "t": "Parliament adopted its negotiating mandate on 25 November 2026 by 416 votes to 233, with 9 abstentions. Trilogues with the Council can now start."
+        }
+      ],
+      "background": [
+        "Today EU external funding is split among many instruments. The main ones are the Neighbourhood, Development and International Cooperation Instrument (NDICI-Global Europe), the Instrument for Pre-accession Assistance (IPA III), the Ukraine Facility and the growth facilities. The Commission proposes to merge them into one instrument for 2028-2034. Humanitarian aid keeps its own regulation.",
+        "The new instrument has five geographic pillars, a global pillar and a cushion. The aim is flexibility: money can move to where EU interests and crises are. It also links aid more closely to EU strategic goals, such as raw materials, migration and Global Gateway investment.",
+        "The amount depends on the overall Multiannual Financial Framework (MFF) deal, which needs unanimity in the Council. Member States want more control over programming and priority for European firms in strategic tenders. Parliament wants more money and ring-fenced amounts for certain goals."
+      ],
+      "lettura": "Global Europe will decide how the EU spends around €200 billion abroad over seven years. It reflects a shift from classic development aid to aid serving EU geopolitical and economic interests.",
+      "verifica_add": ""
+    },
+    "intpa-au-eu-summit": {
+      "target": [
+        {
+          "v": "€150 bn",
+          "t": "The Global Gateway Africa-Europe Investment Package targets €150 billion of investment in Africa. It was first announced at the 2022 AU-EU summit."
+        },
+        {
+          "v": "> €120 bn",
+          "t": "The EU reported over €120 billion already mobilised in Africa by November 2025. The figure includes expected investments, not only money spent."
+        },
+        {
+          "v": "100 million",
+          "t": "Leaders set a joint goal to give 100 million Africans access to clean electricity by 2030. Lack of power holds back health, education and business across much of Africa."
+        },
+        {
+          "v": "25 years",
+          "t": "The Luanda summit marked 25 years since the first Africa-EU summit, held in Cairo in 2000."
+        }
+      ],
+      "background": [
+        "African Union (AU) and EU leaders meet every few years in a summit; Luanda in November 2025 was the seventh. Summits set political priorities but create no binding obligations. Delivery depends on funding and on follow-up by ministers and officials.",
+        "The EU's main offer is investment through Global Gateway, in energy, transport, digital and value chains. One example is the Lobito Corridor, a transport route through Angola to the coast. The EU also supports the African Continental Free Trade Area (AfCFTA), which aims at a single African market.",
+        "Interests do not always align. The EU wants critical minerals and fewer irregular departures. African governments want fair trade, local processing of raw materials and more legal migration routes. Analysts saw no breakthrough in Luanda."
+      ],
+      "lettura": "Africa is a key arena for EU competition with China, the Gulf states and others. The summit tests whether the EU can turn investment promises into lasting partnerships.",
+      "verifica_add": "Attribution of the €150 bn package to the 2022 summit is general knowledge, not from the card sources."
+    },
+    "intpa-ffd4": {
+      "target": [
+        {
+          "v": "$4 trillion/yr",
+          "t": "Developing countries lack about $4 trillion a year to reach the Sustainable Development Goals (SDGs). Aid cannot fill such a gap, hence the focus on tax, debt and private finance."
+        },
+        {
+          "v": "130",
+          "t": "The conference launched 130 initiatives in the Sevilla Platform for Action, on tax, debt and investment. One example is a debt 'pause clause', which suspends repayments after a disaster."
+        },
+        {
+          "v": "≈ 42%",
+          "t": "The EU and its Member States provide about 42% of global official development assistance (ODA). This weight gives Team Europe a strong voice in UN finance talks."
+        },
+        {
+          "v": "€150 m → €2 bn",
+          "t": "A €150 million EU guarantee, with European development finance institutions and TCX, covers currency risk. It should support up to €2 billion of loans, so borrowers do not lose out when their currency falls."
+        }
+      ],
+      "background": [
+        "Financing for Development (FfD) conferences are UN meetings on how to pay for development. Earlier ones were held in Monterrey (2002), Doha (2008) and Addis Ababa (2015). The fourth (FfD4) took place in Sevilla in 2025. It adopted the 'Compromiso de Sevilla' by consensus.",
+        "The context is difficult: high debt, falling aid budgets and high interest rates in many poor countries. The Sevilla Commitment covers tax cooperation, debt relief tools and reform of international financial institutions.",
+        "The EU focused on mobilising private money through Global Gateway guarantees. Currency risk is a big barrier. Firms in poor countries earn local money but often borrow in euros or dollars. If the local currency falls, the debt becomes unpayable. Currency guarantees and local-currency loans reduce this risk."
+      ],
+      "lettura": "FfD4 set the global rules of the game for development finance for the next decade. The EU, as the largest donor bloc, uses it to promote its guarantee-based model.",
+      "verifica_add": "'SOL' programme name not expanded (no official expansion found)."
+    },
+    "intpa-eu-celac": {
+      "target": [
+        {
+          "v": "€45 bn",
+          "t": "The EU aims to mobilise €45 billion of Global Gateway investment in Latin America and the Caribbean (LAC) by 2027. The figure comes from Elcano citing the EU, not from a Commission page."
+        },
+        {
+          "v": "€31 bn",
+          "t": "About €31 billion had been mobilised by November 2025, roughly 69% of the target. As elsewhere, 'mobilised' includes expected investments."
+        },
+        {
+          "v": "> 100",
+          "t": "Over 100 projects have been funded in the region, in clean energy, digital links, health and other sectors."
+        },
+        {
+          "v": "58 / 60",
+          "t": "58 of the 60 countries signed the Joint Declaration; Nicaragua and Venezuela did not. The 60 are the 27 EU members and the 33 members of CELAC."
+        }
+      ],
+      "background": [
+        "The Community of Latin American and Caribbean States (CELAC) groups 33 countries. EU-CELAC summits bring together leaders of both regions. The Santa Marta summit in Colombia, in November 2025, was the fourth. It produced a joint declaration and a roadmap.",
+        "The EU's main offer is the Global Gateway Investment Agenda. It covers green energy, raw materials, digital links, health and vaccines. Digital examples include the BELLA/EllaLink submarine cable, which connects Europe and Latin America directly. A supercomputing network for artificial intelligence (AI) is also planned.",
+        "The region is rich in lithium, copper and renewable energy potential. China has expanded trade and investment there. Low attendance at Santa Marta, including by the Commission President, signalled the limits of political momentum."
+      ],
+      "lettura": "Latin America is a source of raw materials and a like-minded partner in multilateral fora. The summit shows the EU trying to regain ground as China's presence grows.",
+      "verifica_add": "Statements on lithium/copper resources and China's expansion are general knowledge, not from the card sources."
+    },
+    "echo-preparedness": {
+      "target": [
+        {
+          "v": "30",
+          "t": "The strategy contains 30 key actions, with an Action Plan running to 2028."
+        },
+        {
+          "v": "72 hours",
+          "t": "Households are encouraged to keep essential supplies, such as water, food and medicines, for at least 72 hours. In the first days of a major crisis, public help may not reach everyone."
+        },
+        {
+          "v": "7",
+          "t": "The Action Plan groups its measures into seven objective areas."
+        }
+      ],
+      "background": [
+        "The Preparedness Union Strategy builds on the 2024 Niinistö report. Sauli Niinistö, former President of Finland, reviewed how ready the EU is for major crises. He called for 'preparedness by design': planning for crises in every policy, not only reacting after they hit.",
+        "The strategy uses an 'all-hazards' approach. The same tools serve for floods, pandemics, cyber attacks or armed aggression. It is also 'whole-of-society': governments, firms and citizens each have a role. Finland's comprehensive security model inspired this idea.",
+        "Concrete measures include minimum preparedness criteria for hospitals, schools, transport and telecoms. An EU Crisis Hub links existing crisis structures. Regular civil-military exercises and cooperation with NATO cover the defence side. The strategy is a Joint Communication (JOIN) of the Commission and the High Representative."
+      ],
+      "lettura": "The strategy reflects a change in mindset: crises are now seen as permanent and overlapping. It extends EU action into areas, such as civil defence, that were long purely national.",
+      "verifica_add": ""
+    },
+    "echo-stockpiling": {
+      "target": [
+        {
+          "v": "6",
+          "t": "The strategy works along six action lines: network, foresight, coordination, EU stocks, logistics and partnerships. It contains no numerical targets."
+        },
+        {
+          "v": "Annex 1",
+          "t": "Annex 1 maps EU laws already relevant to material preparedness, such as rules on emergency oil stocks. It shows where coverage exists and where gaps remain."
+        }
+      ],
+      "background": [
+        "Stockpiling means holding reserves of critical goods for emergencies: food, water, fuel, medicines and equipment. Most stocks are national. During COVID-19, Member States competed for masks and ventilators, which pushed prices up.",
+        "There is an economic case for public stocks. Firms keep lean, 'just-in-time' inventories to cut costs. Nobody pays them to hold spare stock for rare crises, so markets supply too little. Public reserves act as insurance.",
+        "The strategy creates an EU Stockpiling Network to coordinate national stocks and make them interoperable. It also expands targeted EU reserves under rescEU, financed by the EU budget and hosted by Member States. Examples are medical items, firefighting assets and energy equipment such as generators."
+      ],
+      "lettura": "Coordinated reserves avoid costly races between Member States in a crisis. They are a quiet but concrete part of EU security.",
+      "verifica_add": ""
+    },
+    "echo-mcm": {
+      "target": [
+        {
+          "v": "6",
+          "t": "The strategy works along six action lines: intelligence, innovation, production, access, global cooperation and cross-sector work. It contains no numerical targets."
+        }
+      ],
+      "background": [
+        "Medical countermeasures are the products used against health threats: vaccines, antivirals, antibiotics, diagnostics and protective equipment. They also include treatments against chemical, biological, radiological and nuclear (CBRN) threats.",
+        "Markets under-supply many of these products. Demand is low in normal times and spikes in a crisis, so firms hesitate to invest. New antibiotics are a classic case: to slow antimicrobial resistance (AMR), they must be used sparingly, so sales stay low. Public tools such as advance purchase deals and reserved production capacity address this.",
+        "The strategy plans an EU pipeline from research to deployment. It covers threat intelligence, support for innovation, scalable production and fair access. The Health Emergency Preparedness and Response Authority (HERA), created in 2021, is the Commission service most involved."
+      ],
+      "lettura": "COVID-19 showed that speed in vaccines and treatments saves lives and economies. The strategy aims to have that capacity ready before the next crisis.",
+      "verifica_add": "Lead service is likely DG HERA, not ECHO (already flagged)."
+    },
+    "echo-ucpm-2028": {
+      "target": [
+        {
+          "v": "€10.675 bn",
+          "t": "The Commission proposes €10.675 billion for 2028-2034, in current prices, for civil protection and health preparedness together. Today these are funded separately."
+        },
+        {
+          "v": "€10.241 bn",
+          "t": "The Presidency negotiating box of 11 June 2026 shows €10.241 billion, about €0.4 billion below the proposal. The final amount depends on the overall budget deal."
+        },
+        {
+          "v": "1,178",
+          "t": "Members of the European Parliament tabled 1,178 amendments by April 2026. This high number shows many points are still contested."
+        },
+        {
+          "v": "≈ -44%",
+          "t": "During the Cyprus Presidency, open drafting points in the Council fell by about 44%. This measures progress on the legal text, not on the money."
+        }
+      ],
+      "background": [
+        "The Union Civil Protection Mechanism (UCPM) lets any country hit by a disaster ask for help. Member States offer teams and equipment. The EU co-finances transport and deployment, and coordinates through its Emergency Response Coordination Centre (ERCC).",
+        "The proposal for 2028-2034 merges civil protection with health emergency preparedness into one all-hazards instrument. It adds a Crisis Coordination Hub for crises that hit several sectors at once. It also funds civil-military actions and simplifies co-financing rules.",
+        "The file follows the ordinary legislative procedure (OLP), so Parliament and Council co-decide. The amount is fixed in the Multiannual Financial Framework (MFF) negotiation. Some Council documents are 'LIMITE', meaning not public."
+      ],
+      "lettura": "The instrument will set the EU's capacity to respond to disasters and pandemics in the next decade. Merging budgets reflects the shift towards all-hazards preparedness.",
+      "verifica_add": ""
+    },
+    "echo-hum-2026": {
+      "target": [
+        {
+          "v": "€1.9 bn",
+          "t": "The EU started 2026 with €1.9 billion for humanitarian aid. The initial budget is usually topped up during the year when new crises hit."
+        },
+        {
+          "v": "€557 m",
+          "t": "Sub-Saharan Africa gets the largest regional share, €557 million."
+        },
+        {
+          "v": "€448 m",
+          "t": "The Middle East gets €448 million, for Gaza, Iraq, Yemen, Syria and Lebanon."
+        },
+        {
+          "v": "€145 m",
+          "t": "Ukraine gets €145 million of humanitarian aid, separate from the much larger financial support to the Ukrainian state."
+        },
+        {
+          "v": "> €415 m",
+          "t": "Over €415 million is kept for sudden-onset emergencies and the strategic supply chain. This reserve lets the EU react fast to new disasters."
+        },
+        {
+          "v": "239 m",
+          "t": "About 239 million people need humanitarian assistance in 2026, an all-time high."
+        }
+      ],
+      "background": [
+        "EU humanitarian aid is managed by DG ECHO. It follows four principles: humanity, neutrality, impartiality and independence. Aid goes where needs are greatest, regardless of politics. ECHO does not deliver aid itself; it funds partners such as UN agencies, non-governmental organisations (NGOs) and the Red Cross.",
+        "Each January the Commission sets an initial allocation by region. During the year it adds money from reserves as new crises arise. The legal basis is Article 214 of the Treaty on the Functioning of the European Union (TFEU)."
+      ],
+      "lettura": "With other donors cutting aid, EU humanitarian funding carries more weight. The allocation shows where the EU sees the gravest needs.",
+      "verifica_add": ""
+    },
+    "echo-hum-comm": {
+      "target": [
+        {
+          "v": "3",
+          "t": "The reform is built on three headings: Protect, Perform and Partner. They cover aid workers' safety, efficiency, and work with partners."
+        },
+        {
+          "v": "≈ €2 bn",
+          "t": "EU humanitarian funding in 2026 is about €2 billion, close to the €1.9 billion initial budget announced in January."
+        },
+        {
+          "v": "239 m",
+          "t": "About 239 million people need humanitarian aid in 2026, an all-time high. Needs grow while funding shrinks."
+        }
+      ],
+      "background": [
+        "The humanitarian system faces a squeeze. Needs keep rising because of wars, climate disasters and displacement. At the same time, major donors cut aid budgets in 2025. Attacks on aid workers and limits on access make delivery harder.",
+        "The Joint Communication sets out how the EU wants to adapt. 'Protect' means safety of aid workers and access to people in need. 'Perform' means efficiency and focusing aid where needs are greatest. 'Partner' means working with more organisations, including local ones, and reducing long-term aid dependence.",
+        "Localisation means funding local organisations more directly, instead of only big international agencies. Local groups often reach people faster and at lower cost. Building resilience aims to help communities withstand future shocks."
+      ],
+      "lettura": "The EU is positioning itself as a reliable donor as others retreat. The reform tests whether it can do more with flat budgets.",
+      "verifica_add": ""
+    },
+    "echo-wildfire": {
+      "target": [
+        {
+          "v": "> 1 m ha",
+          "t": "More than one million hectares burned in 2025, the worst EU season on record. One million hectares equals 10,000 square kilometres."
+        },
+        {
+          "v": "12 + 5",
+          "t": "The EU is buying 12 firefighting planes and 5 helicopters for rescEU. These assets are financed by the EU and hosted by Member States."
+        },
+        {
+          "v": "22 + 5",
+          "t": "For summer 2026, 22 planes and 5 helicopters of the EU fleet were on standby to help any country in need."
+        },
+        {
+          "v": "777",
+          "t": "777 firefighters from 14 countries were pre-positioned in 6 countries for summer 2026. Being on site before fires start cuts response time."
+        }
+      ],
+      "background": [
+        "Climate change makes fires larger, longer and more frequent, also in northern Europe. National fleets can be overwhelmed when several countries burn at once. The EU's answer so far was mainly response: sharing planes through the Union Civil Protection Mechanism (UCPM).",
+        "The new approach shifts weight to prevention. Prevention means managing forests and land, reducing fuel such as dry vegetation, and better risk mapping. The European Forest Fire Information System (EFFIS) provides data and forecasts. AI-assisted models should improve risk assessment.",
+        "Response capacity grows too. A European firefighting hub in Cyprus can host six aircraft. A Council Recommendation, a non-binding legal act, will follow to guide national policies."
+      ],
+      "lettura": "Wildfires are among the most visible climate impacts for citizens. EU-level pooling of planes and crews is a concrete example of solidarity in practice.",
+      "verifica_add": ""
+    },
+    "ctx-ucpm": {
+      "target": [
+        {
+          "v": "24/7",
+          "t": "The Emergency Response Coordination Centre (ERCC) in Brussels monitors disasters and coordinates assistance around the clock."
+        }
+      ],
+      "background": [
+        "Decision 1313/2013/EU is the legal basis of the Union Civil Protection Mechanism (UCPM). Any country in the world, or a UN agency, can request help after a disaster. The Emergency Response Coordination Centre (ERCC) relays the request. Member States and participating states offer teams and equipment, and the EU co-finances transport.",
+        "Amendments in 2019 and 2021 created rescEU, a reserve of assets financed by the EU and hosted by Member States. It includes firefighting planes, helicopters, medical stockpiles and other equipment. rescEU steps in when national offers are not enough."
+      ],
+      "lettura": "The Mechanism is the operational core of EU solidarity in disasters. It is the base on which the 2028-2034 proposal builds.",
+      "verifica_add": ""
+    }
+  },
+  "dg_head": {
+    "HOME": [
+      {
+        "v": "12 Jun 2026",
+        "t": "The ten laws of the Pact on Migration and Asylum apply from this date, after a two-year preparation period."
+      },
+      {
+        "v": "21,000 / €420 m",
+        "t": "In the first Solidarity Pool (2026), Member States committed to 21,000 relocations of asylum seekers and €420 million in payments, to help countries under pressure."
+      },
+      {
+        "v": "28%",
+        "t": "Only 28% of people ordered to leave the EU actually left in 2025. It is the highest rate in a decade, but still low."
+      }
+    ],
+    "ENEST": [
+      {
+        "v": "€50 bn",
+        "t": "The Ukraine Facility gives Ukraine up to €50 billion in grants and loans for 2024-2027, mostly paid against reforms."
+      },
+      {
+        "v": "€6 bn / €1.9 bn",
+        "t": "Growth plans offer €6 billion to the Western Balkans and €1.9 billion to Moldova. Money is paid only when agreed reforms are completed."
+      },
+      {
+        "v": "21",
+        "t": "Montenegro, the most advanced candidate, had provisionally closed 21 negotiating chapters by November 2026."
+      }
+    ],
+    "MENA": [
+      {
+        "v": "21",
+        "t": "The first Action Plan of the Pact for the Mediterranean contains 21 concrete actions with Southern partners."
+      },
+      {
+        "v": "€1.6 bn",
+        "t": "The EU will provide up to €1.6 billion for Palestine in 2025-2027; direct support to the Palestinian Authority is tied to reforms."
+      },
+      {
+        "v": "€42.93 bn",
+        "t": "The Commission proposes €42.93 billion for the Middle East and North Africa pillar of the Global Europe instrument 2028-2034."
+      }
+    ],
+    "INTPA": [
+      {
+        "v": "> €306 bn",
+        "t": "Global Gateway had mobilised over €306 billion of public and private investment by October 2025, counting expected investments."
+      },
+      {
+        "v": "€200.3 bn",
+        "t": "The Commission proposes €200.3 billion (current prices) for Global Europe 2028-2034, merging most external funding into one instrument."
+      },
+      {
+        "v": "> 250",
+        "t": "Over 250 investment projects in partner countries have been supported under Global Gateway since 2021."
+      }
+    ],
+    "ECHO": [
+      {
+        "v": "€1.9 bn",
+        "t": "The EU started 2026 with €1.9 billion for humanitarian aid; the amount is usually topped up during the year."
+      },
+      {
+        "v": "€10.675 bn",
+        "t": "The Commission proposes €10.675 billion for civil protection and health crisis preparedness in 2028-2034, merged into one instrument."
+      },
+      {
+        "v": "30",
+        "t": "The Preparedness Union Strategy contains 30 key actions to prepare the EU for wars, pandemics, cyber attacks and disasters."
+      }
+    ]
+  },
+  "acronyms": {
+    "AECID": "Agencia Española de Cooperación Internacional para el Desarrollo (Spanish Agency for International Development Cooperation)",
+    "AFET": "European Parliament Committee on Foreign Affairs",
+    "AfCFTA": "African Continental Free Trade Area",
+    "AI": "artificial intelligence",
+    "AL": "Albania (country code)",
+    "AMMR": "Asylum and Migration Management Regulation (Regulation (EU) 2024/1351)",
+    "AMR": "antimicrobial resistance",
+    "ASEAN": "Association of Southeast Asian Nations",
+    "AU": "African Union",
+    "BELLA": "Building the Europe Link to Latin America",
+    "CBRN": "chemical, biological, radiological and nuclear",
+    "CEAS": "Common European Asylum System",
+    "CELAC": "Community of Latin American and Caribbean States",
+    "CFSP": "Common Foreign and Security Policy",
+    "CNECT": "Directorate-General for Communications Networks, Content and Technology",
+    "COD": "ordinary legislative procedure (formerly codecision), procedure-number suffix",
+    "COELA": "Working Party on Enlargement and Countries Negotiating Accession to the EU",
+    "COFIDES": "Compañía Española de Financiación del Desarrollo",
+    "COHAFA": "Working Party on Humanitarian Aid and Food Aid",
+    "COM": "European Commission document (proposal or communication)",
+    "CoR": "European Committee of the Regions",
+    "Coreper": "Committee of Permanent Representatives",
+    "COSI": "Standing Committee on Operational Cooperation on Internal Security",
+    "COVID-19": "coronavirus disease 2019",
+    "DEVE": "European Parliament Committee on Development",
+    "DG": "Directorate-General",
+    "DIHK": "Deutsche Industrie- und Handelskammer (German Chamber of Commerce and Industry)",
+    "DIP": "Database on International Protection in Europe (EUAA)",
+    "DRC": "Democratic Republic of the Congo",
+    "ECFIN": "Directorate-General for Economic and Financial Affairs",
+    "ECHO": "Directorate-General for European Civil Protection and Humanitarian Aid Operations",
+    "ECRE": "European Council on Refugees and Exiles",
+    "EDFI": "Association of European Development Finance Institutions",
+    "EDRi": "European Digital Rights",
+    "EEAS": "European External Action Service",
+    "EES": "Entry/Exit System",
+    "EFFIS": "European Forest Fire Information System",
+    "EFSD+": "European Fund for Sustainable Development Plus",
+    "EIB": "European Investment Bank",
+    "ENEST": "Directorate-General for Enlargement and Eastern Neighbourhood",
+    "ENVI": "European Parliament Committee on the Environment (environment, climate and food safety)",
+    "EP": "European Parliament",
+    "EPP": "European People's Party",
+    "EPPO": "European Public Prosecutor's Office",
+    "EPRS": "European Parliamentary Research Service",
+    "ERCC": "Emergency Response Coordination Centre",
+    "ETIAS": "European Travel Information and Authorisation System",
+    "EU": "European Union",
+    "EU-LAC": "European Union - Latin America and the Caribbean",
+    "EUAA": "European Union Agency for Asylum",
+    "EUNAVFOR MED": "European Union Naval Force Mediterranean (Operation IRINI)",
+    "Eurodac": "European Asylum Dactyloscopy Database",
+    "Eurojust": "European Union Agency for Criminal Justice Cooperation",
+    "Europol": "European Union Agency for Law Enforcement Cooperation",
+    "EVP": "Executive Vice-President of the Commission",
+    "FfD4": "Fourth International Conference on Financing for Development",
+    "Frontex": "European Border and Coast Guard Agency",
+    "FTA": "free trade agreement",
+    "GCC": "Gulf Cooperation Council",
+    "HERA": "Health Emergency Preparedness and Response Authority",
+    "HLPD": "High-Level Political Dialogue",
+    "HOME": "Directorate-General for Migration and Home Affairs",
+    "HR/VP": "High Representative of the Union for Foreign Affairs and Security Policy / Vice-President of the Commission",
+    "IFAD": "International Fund for Agricultural Development",
+    "IGC": "intergovernmental conference",
+    "IMF": "International Monetary Fund",
+    "INTPA": "Directorate-General for International Partnerships",
+    "IP": "Commission press release (document code)",
+    "IPA III": "Instrument for Pre-accession Assistance (2021-2027)",
+    "IT": "information technology",
+    "JHA": "Justice and Home Affairs (Council)",
+    "JOIN": "Joint Communication of the Commission and the High Representative",
+    "LAC": "Latin America and the Caribbean",
+    "LIBE": "European Parliament Committee on Civil Liberties, Justice and Home Affairs",
+    "ME": "Montenegro (country code)",
+    "MENA": "Directorate-General for the Middle East, North Africa and the Gulf",
+    "MFA": "macro-financial assistance",
+    "MFF": "Multiannual Financial Framework",
+    "MK": "North Macedonia (country code)",
+    "NATO": "North Atlantic Treaty Organization",
+    "NDICI": "Neighbourhood, Development and International Cooperation Instrument",
+    "NGO": "non-governmental organisation",
+    "ODA": "official development assistance",
+    "OEIL": "Legislative Observatory of the European Parliament",
+    "OLP": "ordinary legislative procedure",
+    "OSW": "Ośrodek Studiów Wschodnich (Centre for Eastern Studies)",
+    "PA": "Palestinian Authority",
+    "PDG": "Palestine Donor Group",
+    "PEGASE": "Mécanisme Palestino-Européen de Gestion de l'Aide Socio-Économique",
+    "PISM": "Polish Institute of International Affairs",
+    "PM": "Prime Minister",
+    "PROCIV": "Working Party on Civil Protection",
+    "RGF": "Reform and Growth Facility",
+    "RRF": "Recovery and Resilience Facility",
+    "RS": "Serbia (country code)",
+    "S&D": "Group of the Progressive Alliance of Socialists and Democrats",
+    "SCIFA": "Strategic Committee on Immigration, Frontiers and Asylum",
+    "SDG": "Sustainable Development Goal",
+    "SPA": "Strategic Partnership Agreement",
+    "ST": "Council document (standard series)",
+    "STC": "safe third country",
+    "TCX": "The Currency Exchange Fund",
+    "TEU": "Treaty on European Union",
+    "TFEU": "Treaty on the Functioning of the European Union",
+    "UAE": "United Arab Emirates",
+    "UCPM": "Union Civil Protection Mechanism",
+    "UN": "United Nations",
+    "UNRIC": "United Nations Regional Information Centre",
+    "WBIF": "Western Balkans Investment Framework",
+    "XK": "Kosovo (country code)"
+  }
+}

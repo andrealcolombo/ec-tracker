@@ -1,0 +1,638 @@
+{
+  "cards": {
+    "sante-cma": {
+      "target": [
+        {"v": "5 Member States", "t": "A group of at least five Member States can ask the Commission to buy a medicine for them through one joint tender. The Commission proposed nine and the Council six; Parliament pushed the threshold down so that smaller coalitions can pool demand."},
+        {"v": "80% / 45%", "t": "A 2021 Commission study found that 80% of the active ingredients the EU imports come from just five countries, and 45% from China alone. With such concentration, one factory stoppage or export ban abroad can cause shortages in Europe."},
+        {"v": "503-57-108", "t": "Parliament adopted its negotiating mandate in January 2026 with 503 votes in favour, 57 against and 108 abstentions. The wide majority shows broad cross-party support for EU action on medicine supply."}
+      ],
+      "background": [
+        "Critical medicines are drugs whose shortage would seriously harm patients, such as common antibiotics. Many are old, off-patent products sold at low prices. Production of their active ingredients moved to low-cost countries. Margins are too thin to pay for a second supplier in Europe.",
+        "The Critical Medicines Act uses three levers. First, 'strategic projects' that build or expand EU production get simpler procedures and easier access to EU and national funds. Second, public buyers must weigh security of supply, not just price. For example, a tender can reward a supplier with a second plant or production in the EU.",
+        "Third, collaborative procurement lets the Commission run one tender for a group of Member States. Pooling demand gives small countries bargaining power and makes a European production line worth building. It builds on the joint purchasing already used for pandemic countermeasures.",
+        "The Act is a Regulation under the ordinary legislative procedure (OLP), where Parliament and Council decide as equals. After trilogues, the informal three-way talks with the Commission, Parliament approved the deal in November 2026. Council formal adoption and publication are still pending."
+      ],
+      "lettura": "The Act moves EU medicines policy from 'cheapest price' to 'secure supply'. It tests whether pooled EU purchasing and public money can reshape a global market.",
+      "verifica_add": ""
+    },
+    "sante-pharma": {
+      "target": [
+        {"v": "8 + 1 years", "t": "A new medicine gets 8 years of data protection: generic makers cannot rely on the originator's trial data to apply. Then 1 year of market protection: generics can be approved but not sold. This rewards costly trials while letting cheaper copies in afterwards."},
+        {"v": "11 (12) years", "t": "Firms can earn extra protection under conditions set in the law, but the total is capped at 11 years. The cap rises to 12 years only when a transferable voucher is used."},
+        {"v": "€490 m", "t": "The antimicrobial voucher cannot be used on a product whose EU sales exceed €490 million. This stops firms from using it to prolong monopolies on blockbusters, where an extra year would cost health budgets most."},
+        {"v": "9 / 11 years", "t": "Medicines for rare diseases (orphan medicines) get 9 years in which no similar product may enter for the same condition. 'Breakthrough' orphans, as defined in the law, get 11 years. Exclusivity compensates for very small patient numbers."},
+        {"v": "210 → 180 days", "t": "The European Medicines Agency now has 180 instead of 210 days to give its scientific opinion on a new medicine. The clock stops while the company answers questions, so real timelines are longer."},
+        {"v": "24 months", "t": "Most new rules apply about 24 months after entry into force, so in late 2028. Companies and national authorities need time to adapt procedures and systems."}
+      ],
+      "background": [
+        "EU law gives a new medicine 'regulatory protection' on top of any patent. During data protection, generic producers cannot cite the originator's clinical data. During market protection, generics may be approved but not sold. These periods reward the high cost and risk of clinical trials.",
+        "The reform trades shorter baseline protection for targeted rewards. A firm gets more time only if it meets public goals set in the law. The European Federation of Pharmaceutical Industries and Associations (EFPIA) says baseline protection was cut by 12 months.",
+        "Antimicrobial resistance (AMR) creates a market failure. New antibiotics should be kept in reserve, so sales stay low and nobody invests. The transferable voucher fixes this indirectly. The developer of a priority antimicrobial gets one extra year of data protection, and can sell it to a firm with a profitable drug.",
+        "Member States gain a tool against shortages: they can oblige the authorisation holder to supply a product. The European Medicines Agency (EMA) cuts its scientific committees from five to two. The file passed by 'early second reading': the trilogue deal was written into the Council's first-reading position, then approved by Parliament."
+      ],
+      "lettura": "Medicines are a big EU export and a big cost for health budgets. The reform sets, for years to come, the balance between rewarding innovation and keeping medicines affordable and available.",
+      "verifica_add": ""
+    },
+    "sante-biotech": {
+      "target": [
+        {"v": "106 → 75 days", "t": "A clinical trial in several Member States would be authorised in 75 days instead of 106. If regulators need no extra information, the deadline is 47 days. Slow approvals push trial sponsors to run studies outside Europe."},
+        {"v": "12 months", "t": "A supplementary protection certificate extends a patent to make up for time lost in approval. Qualifying biotech medicines would get 12 extra months. Lawyers note the qualifying test (a 'distinctly different' mechanism of action) is not defined."},
+        {"v": "€20.4 bn", "t": "In the 2028-2034 budget proposal, the European Competitiveness Fund has a €20.4 bn window shared by health, biotech, agriculture and bioeconomy. It is one EU funding source that biotech strategic projects could use."}
+      ],
+      "background": [
+        "Health biotechnology uses living cells and molecules to make medicines, such as gene and cell therapies. Europe does well in research but loses firms when they need large investment to scale up. Venture capital is deeper in the United States, so many growing firms look there.",
+        "The Act targets three bottlenecks. Trials get shorter deadlines and a 'minimal-intervention' category for low-risk studies, such as trials of already-approved drugs. Regulatory sandboxes let regulators test new trial designs, including AI-based ones, under supervision. A pilot with the European Investment Bank (EIB) Group offers equity and venture debt.",
+        "Health biotech 'strategic projects' get fast procedures and priority access to funding, as in other recent industrial acts. A 12-month extension of the supplementary protection certificate (SPC) rewards qualifying products, including advanced therapy medicinal products (ATMPs).",
+        "A companion directive amends the directive on genetically modified organisms (GMOs), 2001/18/EC, and the organs directive, 2010/53/EU. Many gene therapies contain GMOs, so GMO procedures can slow their trials."
+      ],
+      "lettura": "Biotech is a high-productivity growth sector where Europe invents but often fails to scale. The Act tests whether faster rules and targeted money can keep that value in the EU.",
+      "verifica_add": ""
+    },
+    "sante-mdr": {
+      "target": [
+        {"v": "€3.3 bn/year", "t": "The Commission estimates yearly savings of €3.3 bn, of which €2.4 bn in administrative costs. They would come from measures such as fewer reports and no automatic recertification."},
+        {"v": "12,000", "t": "An 'orphan device' targets a condition affecting no more than 12,000 people a year in the EU. Such devices face lighter requirements, because full certification costs cannot be recovered from so few patients."},
+        {"v": "5 years", "t": "Today a certificate expires after a fixed period of up to five years, and the device must be recertified. The proposal removes this fixed term and replaces it with periodic, risk-based reviews."}
+      ],
+      "background": [
+        "In the EU, no public agency approves medical devices. Private, accredited 'notified bodies' certify that a device meets EU safety and performance rules. Low-risk devices are self-certified by the maker; higher-risk ones need a notified body.",
+        "The 2017 Medical Devices Regulation (MDR) and In Vitro Diagnostic Medical Devices Regulation (IVDR) tightened the rules after the Poly Implant Prothèse (PIP) breast-implant scandal. But certification became slow and costly. This risked device shortages and pushed innovation out of the EU.",
+        "The revision keeps the safety model but makes it proportionate. Fewer safety summaries are required, periodic safety update reports (PSURs) become less frequent, and audits can be remote. The Commission gains power to coordinate notified bodies and set fees, with discounts for small and medium-sized enterprises (SMEs)."
+      ],
+      "lettura": "Devices range from plasters to pacemakers and lab tests, so bottlenecks hit patients directly. The file is a test of the mandate's simplification drive: cutting costs without undoing the safety gains of 2017.",
+      "verifica_add": ""
+    },
+    "sante-food-omnibus": {
+      "target": [
+        {"v": "15 / 25 years", "t": "Pesticide active substances are approved at EU level for a limited period and must then be renewed. The Council wants 15 years for a first approval and 25 for renewals, with exceptions. Fewer renewals ease regulators' workload; critics say risks would be re-checked less often."},
+        {"v": "10 → 13 years", "t": "Firms that submit studies to authorise a pesticide product get exclusive use of that data for a set time. The proposal extends it from 10 to 13 years, and from 13 to 15 for low-risk products, to reward investment in new products."},
+        {"v": "30 months", "t": "The Commission would have 30 months to adopt a delegated act listing which drone types may be used for targeted spraying. Until then, the drone route cannot be used in practice."}
+      ],
+      "background": [
+        "An 'omnibus' is one proposal that amends many laws at once to cut red tape. This one touches pesticides, biocides, feed, food hygiene and official controls. It has three legal texts moving at different speeds; the biocides text was adopted in May 2026.",
+        "Pesticide law works in two steps. The EU approves active substances after a scientific risk assessment by the European Food Safety Authority (EFSA). Member States then authorise the products that contain them. Each step involves deadlines, renewals and data, and delays are frequent.",
+        "The package speeds up biocontrol, meaning pest control based on natural organisms or substances. It also tightens checks on imported food with residues of pesticides banned in the EU. This answers farmers' complaint that imports meet lower standards.",
+        "Spraying from the air is banned in principle, so the package creates a route for drones. A delegated act is a Commission act that supplements a law; Parliament and Council can object to it. NGOs such as foodwatch and the Pesticide Action Network (PAN) Europe see the package as a weakening of safeguards."
+      ],
+      "lettura": "Food safety rules protect health but weigh on farm costs and innovation. The omnibus is a central test of whether simplification can happen without lowering protection.",
+      "verifica_add": "The card target says 'plant protection products'; the Brussels Times report refers to approvals of plant protection substances. The rewrite assumes the 15/25-year periods cover active substances; check in the Council mandate."
+    },
+    "sante-ngt": {
+      "target": [
+        {"v": "2 categories", "t": "NGT-1 plants carry small edits that could also arise in nature or through conventional breeding; they are treated like conventional plants. NGT-2 plants have more complex changes and stay under GMO rules, with risk assessment and labelling."},
+        {"v": "17 Jul 2028", "t": "The regulation entered into force in July 2026 but applies only from 17 July 2028. The delay gives authorities time to set up procedures and the public database."},
+        {"v": "0", "t": "No NGT plant, of either category, may be used in organic farming. Organic rules exclude genetic modification, and the organic sector wanted to keep that promise to consumers."}
+      ],
+      "background": [
+        "New genomic techniques (NGTs), such as gene editing, change a plant's DNA precisely, often without adding foreign genes. In 2018 the Court of Justice of the European Union (CJEU) ruled that such plants are genetically modified organisms (GMOs). That meant full GMO authorisation, which is long and costly.",
+        "The regulation sorts plants by the type of change. NGT-1 plants only need seed labelling and an entry in a public database. NGT-2 plants keep GMO authorisation, traceability and labelling, and Member States may ban their cultivation. Herbicide-tolerant plants cannot be NGT-1.",
+        "Patents were the hardest issue. Breeders feared that patents on edited traits would lock smaller seed firms out. The final text allows patents but makes them transparent through a database. The Commission will issue a code of conduct and set up an expert group."
+      ],
+      "lettura": "The file decides whether European farming can use gene editing to adapt crops to climate change. It also shows how a court ruling can force the legislator to rewrite a regime.",
+      "verifica_add": ""
+    },
+    "sante-animal-welfare": {
+      "target": [
+        {"v": "4 years", "t": "Breeders, sellers and shelters have four years to microchip and register the dogs and cats they keep. Professional operators move first because they handle the traded animals."},
+        {"v": "10 / 15 years", "t": "Private owners have more time: 10 years for dogs and 15 years for cats. The long phase-in limits the immediate burden on households."},
+        {"v": "5 working days", "t": "Travellers bringing a dog or cat into the EU must pre-register it at least five working days before arrival. This helps authorities stop commercial trade disguised as pet travel."},
+        {"v": "end-2026 / Q2 2027", "t": "The Livestock Strategy promised targeted proposals for laying hens and broilers by end-2026, and for pigs by Q2 2027. The 2027 work programme does not list them, so timing is uncertain."}
+      ],
+      "background": [
+        "Existing EU animal welfare law covers mainly farmed animals, transport and slaughter. Until now there were no EU rules on breeding and selling dogs and cats. Yet much of this trade crosses borders, and part of it is illegal.",
+        "The new regulation makes every dog and cat traceable. Each animal gets a microchip and a record in a national database, and the databases must work together. Breeding close relatives and breeding for exaggerated, harmful traits is banned.",
+        "Farm animal welfare is the harder part. The 'End the Cage Age' European Citizens' Initiative (ECI) of 2021 pushed the Commission to promise an end to cages. The farmed-animal revision was delayed and partly moved into the July 2026 Livestock Strategy."
+      ],
+      "lettura": "Animal welfare is one of the EU topics citizens follow most closely. The gap between the cage promise and delivery shows how citizens' initiatives and farm interests compete on the agenda.",
+      "verifica_add": ""
+    },
+    "sante-safe-hearts": {
+      "target": [
+        {"v": "-25%", "t": "The plan aims to cut premature deaths from cardiovascular disease by a quarter over the next decade. The figure comes from Euronews and is not confirmed on the Commission page."},
+        {"v": "< 5%", "t": "The goal is fewer than 5% of adults using tobacco by 2040, a 'tobacco-free generation'. The figure comes from Euronews and is not confirmed on the Commission page."},
+        {"v": "1.7 million / €282 bn", "t": "Cardiovascular disease kills about 1.7 million people in the EU each year, the leading cause of death. It costs over €282 bn a year."},
+        {"v": "8x", "t": "Cardiovascular death rates differ about eightfold between Member States. Such a gap suggests much of the burden is avoidable through prevention and better care."},
+        {"v": "€160 m", "t": "Over €160 m from the EU4Health programme funds work on cardiovascular disease and diabetes. Examples are the JACARDI joint action (€53 m) and PreventNCD (€76 m)."}
+      ],
+      "background": [
+        "Health care is mainly a national competence. Member States organise and fund their health systems (Article 168 of the Treaty on the Functioning of the European Union, TFEU). The EU can support, coordinate and fund. It legislates in related areas such as tobacco and food labelling.",
+        "Cardiovascular disease includes heart attacks and strokes. Many cases can be prevented by less smoking, better diet, more exercise and early detection of high blood pressure. The plan therefore stresses prevention and screening, not only hospital treatment.",
+        "Tools include a proposed Council recommendation on health checks and a revision of tobacco law to cover e-cigarettes and nicotine pouches. A Council recommendation is not binding but creates political commitment and peer pressure. EU4Health funds 'joint actions', in which national authorities run common projects.",
+        "The European Consumer Organisation (BEUC) and foodwatch criticise the lack of binding limits on unhealthy food marketing. Taxes on sugar and salt were dropped from the plan."
+      ],
+      "lettura": "Ageing populations make chronic disease a growing burden on health budgets and on the workforce. The plan shows how the EU acts in health mostly through soft law and funding.",
+      "verifica_add": ""
+    },
+    "sante-ehds": {
+      "target": [
+        {"v": "2029", "t": "From 2029, patient summaries and ePrescriptions must be exchangeable across borders. A doctor abroad can see a patient's allergies and medicines, and a foreign pharmacy can dispense a prescription. Most data categories also open for secondary use."},
+        {"v": "2031", "t": "From 2031, medical images, lab results and hospital discharge reports follow, and genomic data open for secondary use. Phasing gives health systems time to adopt common formats."},
+        {"v": "≈ €11 bn", "t": "The Commission estimates savings of about €11 bn over a decade, for example from better use of data in care and research. It is a forecast, not a measured result."},
+        {"v": "20-30%", "t": "The Commission expects the digital health sector to grow by 20-30% as firms gain access to larger, standardised data. It is a projection."}
+      ],
+      "background": [
+        "The European Health Data Space (EHDS) Regulation has two parts. 'Primary use' is about care: patients get electronic access to their own health data and can share it with health professionals across the EU. They can also restrict which professionals see what.",
+        "'Secondary use' means reusing data for research, innovation, public health and policy. A researcher applies to a national health data access body for a permit. The work happens in a secure processing environment, without downloading personal records. Patients can opt out with a simple procedure.",
+        "Cross-border exchange runs on EU infrastructures: MyHealth@EU for care and HealthData@EU for secondary use. Third countries may join HealthData@EU from 2035. The Commission must adopt key implementing acts with technical rules by March 2027.",
+        "The EHDS builds on the General Data Protection Regulation (GDPR), which already treats health data as sensitive. It adds sector rules on formats, access and patient rights."
+      ],
+      "lettura": "Health data are a key input for medical research and AI. The EHDS tries to make Europe's fragmented data usable while keeping citizens in control.",
+      "verifica_add": ""
+    },
+    "ctx-gmo-dir": {
+      "target": [],
+      "background": [
+        "Directive 2001/18/EC is the core EU law on releasing genetically modified organisms (GMOs) into the environment, for example field trials or cultivation. Each GMO needs a case-by-case risk assessment and an authorisation. Authorised GMOs must be traceable and labelled.",
+        "In 2018 the Court of Justice of the European Union (CJEU) ruled that gene-edited plants are GMOs under this directive. This made such crops very hard to bring to market in Europe.",
+        "Two current files change its reach. The regulation on new genomic techniques (NGT) exempts NGT-1 plants, while NGT-2 plants stay under the directive. The Biotech Act's companion directive also amends it."
+      ],
+      "lettura": "This directive is the baseline from which both the NGT and Biotech files depart. It explains why gene editing became a legislative issue.",
+      "verifica_add": ""
+    },
+    "ctx-mdr": {
+      "target": [
+        {"v": "26 May 2022", "t": "The In Vitro Diagnostic Medical Devices Regulation has applied since 26 May 2022. It covers tests done on samples, such as blood tests, and its stricter certification created bottlenecks that the 2025 revision tries to ease."}
+      ],
+      "background": [
+        "The Medical Devices Regulation (MDR) and the In Vitro Diagnostic Medical Devices Regulation (IVDR) were adopted in 2017. They replaced older directives with directly applicable rules. They tightened clinical evidence, post-market surveillance and oversight of notified bodies.",
+        "Notified bodies are private bodies designated by national authorities to certify devices. Certification became a bottleneck because capacity was short and requirements rose. The co-legislators had to extend transition deadlines."
+      ],
+      "lettura": "This is the baseline that the 2025 targeted revision amends. It is a textbook case of a stricter regime whose implementation capacity lagged behind.",
+      "verifica_add": ""
+    },
+    "empl-union-skills": {
+      "target": [
+        {"v": "< 15%", "t": "By 2030, fewer than 15% of pupils should be low achievers in literacy, maths, science and digital skills. 'Low achiever' means below the basic level in international tests such as PISA."},
+        {"v": "≥ 15%", "t": "In March 2025 the target for top performers in literacy, maths and science was set at 15% or more. The June 2026 EU-level targets later set it at 12% or more."},
+        {"v": "≥ 45%", "t": "By 2030, at least 45% of students in medium-level initial vocational education and training should be in STEM fields. At least one in four of them should be women, to widen the talent pool."}
+      ],
+      "background": [
+        "Education is a national competence; the EU can only support and coordinate. The Union of Skills is a Communication, a policy document without legal force. It bundles several action plans under one frame.",
+        "It answers two problems. Young people's basic skills are falling, as international tests show. Employers report shortages, notably in science, technology, engineering and mathematics (STEM).",
+        "Tools include pilots: a Basic Skills Support Scheme for schools and a Skills Guarantee for adult upskilling and reskilling. The Skills Portability Initiative makes qualifications easier to use across borders. A Skills Intelligence Observatory tracks skill needs, and the 'Choose Europe' action attracts talent."
+      ],
+      "lettura": "Skills drive long-run productivity growth. The strategy ties education, a national domain, to the EU's competitiveness agenda.",
+      "verifica_add": ""
+    },
+    "empl-qj-roadmap": {
+      "target": [
+        {"v": "5", "t": "The roadmap groups EU action on job quality into five areas, from creating quality jobs to social dialogue and access to rights. It sets no numerical targets, which critics called 'empty rhetoric'."},
+        {"v": "≈ 200", "t": "About 200 organisations were consulted, with more than 50 discussions in Member States. A wide consultation aims to win the support of unions and employers."}
+      ],
+      "background": [
+        "Job quality covers pay, security, working time, health and safety, and a voice at work. The Draghi report and the Competitiveness Compass argued that productivity and good jobs go together. The roadmap turns that idea into an EU work plan.",
+        "In social policy, the Commission must consult the social partners before proposing law (Article 154 of the Treaty on the Functioning of the European Union, TFEU). Social partners are the EU-level trade unions and employer organisations. The roadmap launched the first stage of this consultation for a Quality Jobs Act.",
+        "The consultation topics show the new risks at work: algorithmic management, psychosocial strain, subcontracting chains and fair restructuring. 'Algorithmic management' means software that assigns tasks to workers, monitors them and rates them."
+      ],
+      "lettura": "The roadmap links the competitiveness agenda to EU labour law. Its follow-up, the Quality Jobs Act, is a major social legislative file of the mandate.",
+      "verifica_add": ""
+    },
+    "empl-qj-act": {
+      "target": [
+        {"v": "34", "t": "34 EU social partner organisations answered the first-stage consultation: 12 trade unions and 22 employer bodies. Their replies shaped the second stage, on the content of the Act."},
+        {"v": "5", "t": "The second-stage consultation focused on five priority areas. They frame what the Act is expected to regulate."}
+      ],
+      "background": [
+        "Article 153 of the Treaty on the Functioning of the European Union (TFEU) lets the EU set minimum standards on working conditions by directive. Member States can always go further. Before proposing, the Commission consults social partners in two stages: first on whether to act, then on content.",
+        "Social partners may instead negotiate an agreement themselves, which can become EU law. If they do not, the Commission drafts its own proposal, as is expected here.",
+        "The Act targets gaps in existing law. The Platform Work Directive already regulates algorithmic management, but only for platform workers. The Quality Jobs Act is expected to cover transparent, human-centred automated decisions and limits on excessive monitoring more widely.",
+        "Other expected topics are psychosocial risks, extreme heat, liability in subcontracting chains and stronger labour inspection. Telework and the right to disconnect appear in leaked drafts."
+      ],
+      "lettura": "Digital management of work is spreading beyond platforms. The Act would set the EU baseline for how AI may be used to manage people at work.",
+      "verifica_add": "Link to the Platform Work Directive (algorithmic management rules for platform workers) added from general knowledge; check how the Act's scope relates to it once the proposal is out."
+    },
+    "empl-flm": {
+      "target": [
+        {"v": "3 months → 5 weeks", "t": "Regulated professions need a licence to practise. The deadline to recognise a qualification from another Member State would fall from three months to five weeks. Workers could start jobs sooner."},
+        {"v": "14 → 4 months", "t": "Recognising qualifications obtained outside the EU would take 4 months instead of about 14. The 14-month figure comes from LexisNexis; the Commission says 'over a year'. Faster recognition helps fill shortages with non-EU workers."},
+        {"v": "€6 bn", "t": "The Commission estimates the package would bring about €6 bn of benefits by 2040, from less paperwork and better matching of workers to jobs."},
+        {"v": "5", "t": "The package contains five legislative proposals. They cover social security documents, recognition of qualifications and the European Labour Authority."}
+      ],
+      "background": [
+        "Free movement of workers is a core single-market freedom, but paperwork slows it. A posted worker needs an 'A1' certificate showing which country's social security applies. A traveller uses the European Health Insurance Card (EHIC) for care abroad.",
+        "The European Social Security Pass (ESSPASS) lets people request and store these documents online, in the EU Digital Identity Wallet. Inspectors can then check coverage quickly, which also helps detect fraud.",
+        "Recognition of professional qualifications follows an EU directive. A few sectoral professions, such as doctors and nurses, enjoy automatic recognition; others face case-by-case checks. The package digitalises procedures and extends automatic recognition, starting with physiotherapists.",
+        "The European Labour Authority (ELA) helps Member States enforce mobility rules. The package gives it stronger enforcement tools and liaison officers in national inspectorates. It also gives it a mandate on illegal employment and abuse of non-EU workers."
+      ],
+      "lettura": "Labour mobility helps the single market absorb shortages and shocks. Digital documents and faster recognition cut the cost of moving, while stronger enforcement guards against abuse.",
+      "verifica_add": ""
+    },
+    "empl-antipoverty": {
+      "target": [
+        {"v": "≥ 15 million", "t": "The EU aims for at least 15 million fewer people at risk of poverty or social exclusion by 2030, compared with 2019. The indicator counts people with low income, severe deprivation, or living in near-jobless households."},
+        {"v": "2050", "t": "The strategy sets the long-term goal of eradicating poverty by 2050. It is a political aspiration, not a legal obligation."},
+        {"v": "1 in 5 / 1 in 4", "t": "About one in five Europeans and one in four children are at risk of poverty or social exclusion. Child poverty matters because it harms health, schooling and earnings later in life."},
+        {"v": "≈ 1 million", "t": "About one million people are homeless in the EU. Estimates are rough because countries define and count homelessness differently."}
+      ],
+      "background": [
+        "Social protection and income support are national competences. The EU acts through coordination, recommendations and funding, notably the European Social Fund. This is the first EU strategy dedicated to poverty as such.",
+        "The EU measures poverty with the 'at risk of poverty or social exclusion' (AROPE) indicator. A person counts if household income is below 60% of the national median. They also count if they face severe material and social deprivation, or live in a household with very low work intensity.",
+        "The European Child Guarantee, a 2021 Council recommendation, asks Member States to ensure children in need have access to childcare, education, health care, nutrition and housing. The strategy strengthens it with safety nets, mentoring and mental healthcare. A new recommendation targets housing exclusion and homelessness."
+      ],
+      "lettura": "Poverty is the 2030 social target furthest off track. The strategy tests whether soft coordination and EU funds can move it.",
+      "verifica_add": ""
+    },
+    "empl-pillar-2026": {
+      "target": [
+        {"v": "3", "t": "The review names three areas needing urgent extra effort: cost of living, AI and the future of work, and inequalities. These pressures have grown since the 2021 action plan."}
+      ],
+      "background": [
+        "The European Pillar of Social Rights, proclaimed in 2017, sets 20 principles such as fair wages, social protection and access to essential services. It is a political commitment, not binding law.",
+        "The 2021 Action Plan turned the principles into actions and three 2030 targets, on employment, adult training and poverty. This 2026 Communication takes stock at mid-term and steers the second half of the decade.",
+        "On affordability, it stresses poverty reduction, access to essential services and help to return to work. On AI, it creates a high-level group on labour-market impacts. On inequalities, it supports small businesses and better measurement of job quality."
+      ],
+      "lettura": "The Pillar is the EU's social compass, and this review sets its priorities to 2030. It shows which social risks the Commission sees as most pressing.",
+      "verifica_add": ""
+    },
+    "empl-esf": {
+      "target": [
+        {"v": "≥ 14%", "t": "At least 14% of each national and regional partnership plan must go to social objectives. Loans count, while farm direct payments and the Social Climate Fund are left out of the base. The floor protects social spending inside a merged fund."},
+        {"v": "≥ €100 bn", "t": "Applied across all plans, the 14% floor means at least €100 bn for social objectives over 2028-2034."},
+        {"v": "€865 bn", "t": "€865 bn is the total proposed for the national and regional partnership plans, Interreg and the EU Facility together. The social floor is calculated on the national plans."}
+      ],
+      "background": [
+        "The European Social Fund (ESF) is the EU's main tool for investing in people: training, employment support and social inclusion. Today it runs through national programmes under 'shared management', where the Commission and national authorities manage money together.",
+        "For 2028-2034 the Commission proposes one national and regional partnership plan (NRPP) per Member State. It merges cohesion, farm and other funds into a single plan, as in the Recovery and Resilience Facility (RRF). Payments are linked to agreed reforms and investments.",
+        "The ESF regulation survives as a legal act that defines eight social objectives and the 14% floor. Social NGOs and the European Economic and Social Committee (EESC) fear the merger will dilute social spending. A ring-fence, a minimum share that cannot go elsewhere, is the answer to that fear."
+      ],
+      "lettura": "The ring-fence decides how much EU money goes to people rather than to infrastructure or farms. It is part of the wider battle over the next Multiannual Financial Framework.",
+      "verifica_add": ""
+    },
+    "empl-traineeships": {
+      "target": [
+        {"v": "> 3 million", "t": "There are over 3 million trainees in the EU, and their number is expected to grow 16% by 2030. For many young people a traineeship is the first step into work."},
+        {"v": "≈ half", "t": "About half of the 3.1 million trainees in 2019 were unpaid. Unpaid traineeships favour young people whose families can support them."},
+        {"v": "1 in 4", "t": "One in four trainees has no social protection, such as health or pension coverage. They are exposed if they fall ill or lose the placement."}
+      ],
+      "background": [
+        "A traineeship should combine work with learning. Some employers use trainees as cheap labour, replacing regular jobs with successive unpaid placements. These are 'bogus traineeships'.",
+        "A 2014 Council recommendation set non-binding quality standards. The directive would make equal treatment binding: trainees may not be treated worse than comparable workers. It also asks Member States to detect disguised employment.",
+        "The core dispute is scope. Parliament wants a broad scope, including open-market traineeships that are not part of an education programme. The Council's mandate is narrower, and trilogues stalled in 2026."
+      ],
+      "lettura": "Traineeships are the entry door to work for many young people. The file tests how far EU labour law should reach into learning-linked forms of work.",
+      "verifica_add": ""
+    },
+    "empl-cmrd": {
+      "target": [
+        {"v": "0.01 mg/m³", "t": "Workers' exposure to cobalt may not exceed 0.01 milligrams per cubic metre of air, for the inhalable fraction. A stricter 0.0025 mg/m³ applies to the respirable fraction, the fine dust that reaches deep into the lungs."},
+        {"v": "0.00007 mg/m³", "t": "Polycyclic aromatic hydrocarbons form when coal or oil burns incompletely, for example in coke ovens. Their limit is set through a marker substance, benzo(a)pyrene, at 0.00007 mg/m³."},
+        {"v": "6 years", "t": "For cobalt and PAHs, higher transitional limits apply for six years. Industries such as steel, foundries and aluminium get time to invest in cleaner processes and protection."}
+      ],
+      "background": [
+        "The Carcinogens, Mutagens and Reprotoxic Substances Directive (CMRD) protects workers from substances that cause cancer, damage genes or harm reproduction. Employers must replace them where possible, minimise exposure and monitor workers. Binding occupational exposure limits (OELs) cap their concentration in workplace air.",
+        "Limits are updated step by step, substance by substance, based on scientific advice and consultation of unions and employers. Each step weighs health gains against compliance costs and technical feasibility.",
+        "This proposal adds welding fumes from carcinogenic processes and sets limits for cobalt, polycyclic aromatic hydrocarbon (PAH) mixtures and 1,4-dioxane. 'Inhalable' dust enters the nose and mouth; 'respirable' dust reaches the deep lungs. A biological limit value caps the level measured in a worker's body."
+      ],
+      "lettura": "Cancer is the first cause of work-related deaths. Each new limit is a cost-benefit choice between industry costs and avoidable deaths.",
+      "verifica_add": ""
+    },
+    "empl-care-deal": {
+      "target": [],
+      "background": [
+        "The 2027 Commission work programme announces a non-legislative 'European care deal' for Q2 2027. Its content is not yet known.",
+        "Care covers childcare and long-term care for older or dependent people. Ageing raises demand for long-term care, while staff shortages grow. Care work is mostly done by women, often low-paid or unpaid.",
+        "A non-legislative initiative would rely on recommendations, guidance and funding, since care systems are national."
+      ],
+      "lettura": "Access to care decides whether parents and family carers, mostly women, can work. It is also a growing cost for public budgets in ageing societies.",
+      "verifica_add": ""
+    },
+    "ctx-epsr-ap": {
+      "target": [
+        {"v": "78%", "t": "By 2030 at least 78% of people aged 20-64 should be employed. The rate was about 76% in 2026, so this target is within reach."},
+        {"v": "60%", "t": "Each year at least 60% of adults should take part in training. The rate was about 40% in 2022, so this target is far off. Training helps workers adapt to digital and green change."},
+        {"v": "-15 million", "t": "People at risk of poverty or social exclusion should fall by at least 15 million. Between 2019 and 2025 the fall was only about 3.5 million."}
+      ],
+      "background": [
+        "The European Pillar of Social Rights (EPSR) Action Plan of 2021 set three headline targets for 2030: employment, adult training and poverty. Leaders endorsed them at the Porto Social Summit in May 2021. The European Council welcomed them in June 2021.",
+        "Member States then set national targets that contribute to the EU goals. Progress is tracked in the European Semester, the EU's yearly cycle of economic and social policy coordination."
+      ],
+      "lettura": "These targets are the yardstick for most EU social files. Comparing them shows where effort is most needed: training and poverty lag well behind employment.",
+      "verifica_add": ""
+    },
+    "eac-erasmus": {
+      "target": [
+        {"v": "€40.8 bn", "t": "The Commission proposes €40.8 bn for Erasmus+ in 2028-2034 in current prices, which include expected inflation. In constant 2025 prices the amount is €36.2 bn."},
+        {"v": "≈ +30%", "t": "In real terms the proposal is about 30% above the €27.7 bn for Erasmus+ and the European Solidarity Corps in 2021-2027. Comparing in 2025 prices removes the effect of inflation."},
+        {"v": "€47.38 bn", "t": "Parliament asks for €47.38 bn in current prices, more than the Commission. The final amount depends on the overall MFF deal."},
+        {"v": "≥ 20%", "t": "Parliament wants at least 20% of participants to be people with fewer opportunities, for example because of disability or low income. The aim is that Erasmus+ does not benefit mainly better-off students."}
+      ],
+      "background": [
+        "Erasmus+ funds study, training and volunteering abroad, and cooperation between schools, universities, youth and sport organisations. Most of the money is managed by national agencies in each country.",
+        "In the 2028-2034 Multiannual Financial Framework (MFF), the Commission proposes fewer, larger programmes. Erasmus+ absorbs the European Solidarity Corps (ESC), the volunteering programme. It gets two pillars: learning opportunities for all, and capacity building.",
+        "Budget is the main fight. Parliament wants more money and earmarked shares per sector. Member States want control: the Council reinstated the programme committee, through which national experts oversee the Commission's implementation."
+      ],
+      "lettura": "Erasmus+ is the EU's most tangible benefit for young people and a tool for skills and European identity. Its budget signals priorities in the next MFF.",
+      "verifica_add": ""
+    },
+    "eac-agoraeu": {
+      "target": [
+        {"v": "€8.582 bn", "t": "The proposed AgoraEU budget for 2028-2034 is €8.582 bn; the Commission rounds it to about €9 bn. It merges two current programmes into one envelope."},
+        {"v": "3", "t": "AgoraEU has three strands: Culture, MEDIA+ for audiovisual and news media, and CERV+ for rights, equality and democracy. Each keeps its identity inside one programme."}
+      ],
+      "background": [
+        "AgoraEU merges Creative Europe, which funds culture and the audiovisual sector, with the Citizens, Equality, Rights and Values (CERV) programme. The aim is fewer, larger and more flexible programmes in the next budget.",
+        "The MEDIA+ strand extends support from film and video games to news media, journalism and the fight against disinformation. CERV+ funds work on rights, equality, violence prevention (the Daphne strand), democratic participation and the rule of law.",
+        "The programme is the funding side of the European Democracy Shield, which promises more support to media freedom and civil society."
+      ],
+      "lettura": "Culture and media are national competences, but EU money supports pluralism and the cross-border circulation of works. AgoraEU explicitly ties that money to protecting democracy.",
+      "verifica_add": ""
+    },
+    "eac-edu-package": {
+      "target": [
+        {"v": "< 15%", "t": "By 2030 fewer than 15% of young people should be low achievers in reading, maths, science and computer literacy. PISA 2025 found about one in three underachieving in literacy and maths, so the gap is large."},
+        {"v": "≥ 12%", "t": "At least 12% of 15-year-olds should reach top performance levels by 2030. Top performers fell after 2022, and they feed research and innovation."},
+        {"v": "≥ 25%", "t": "At least a quarter of disadvantaged 15-year-olds should do well in at least one basic skill. The target tracks whether schools offset social background."},
+        {"v": "up to 100/year", "t": "Erasmus+ would support up to 100 new European School Alliances a year from 2027. Alliances link schools across countries to share teaching practice."},
+        {"v": "8% vs 11%", "t": "Only 8% of teachers are under 30, while 11% are 60 or older. Retirements will worsen shortages unless teaching becomes more attractive."}
+      ],
+      "background": [
+        "The Programme for International Student Assessment (PISA), run by the Organisation for Economic Co-operation and Development (OECD), tests 15-year-olds. Its 2025 round confirmed a fall in basic skills. Weak basic skills lower future productivity and widen inequality.",
+        "Education is a national competence, so the package uses soft tools. Two proposed Council recommendations target basic skills and the teaching profession. A recommendation is not binding, but Member States report on follow-up.",
+        "The package adds EU-funded networks: European School Alliances and Teacher Academies. A vocational education and training (VET) strategy pilots a Sectoral Training Accelerator. A European Digital Infrastructure Consortium (EDIC) for education, and an AI literacy certificate pilot, address digital learning."
+      ],
+      "lettura": "Falling basic skills threaten long-term growth and cohesion. The package shows how the EU steers national school systems through targets, peer pressure and Erasmus+ money.",
+      "verifica_add": ""
+    },
+    "eac-basic-stem": {
+      "target": [
+        {"v": "≥ 45% (1 in 4 F)", "t": "By 2030 at least 45% of students in medium-level initial vocational training should be in STEM fields. At least one in four of them should be female."},
+        {"v": "≥ 32% (2 in 5 F)", "t": "At least 32% of tertiary students should be in STEM by 2030, two in five of them women. Women are under-represented in engineering and ICT, which shrinks the talent pool."},
+        {"v": "≥ 5% (1 in 3 F)", "t": "At least 5% of students should be in ICT doctoral programmes by 2030, one in three of them women. Doctorates feed research and advanced digital jobs."}
+      ],
+      "background": [
+        "These two plans belong to the Union of Skills strategy and are led by DG EAC. The Action Plan on Basic Skills targets reading, maths and science at school. The STEM Education Strategic Plan aims to raise participation in science, technology, engineering and mathematics (STEM).",
+        "A Basic Skills Support Scheme pilots help for schools with many low achievers. It will later scale up through European School Alliances funded by Erasmus+.",
+        "The STEM plan promotes STEM careers, targets the gender gap, and prepares learners for the digital and clean-tech transitions. Information and communication technology (ICT) is a key shortage field."
+      ],
+      "lettura": "STEM shortages limit the green and digital transitions. Attracting more women is one of the few levers that can quickly enlarge the talent pool.",
+      "verifica_add": "The base of the ≥5% ICT PhD target (share of all doctoral students or of all students) is not clear from the card; check the source."
+    },
+    "eac-universities": {
+      "target": [
+        {"v": "65", "t": "After the 2026 call there are 65 European Universities alliances. Each groups higher education institutions from several countries into a shared inter-university campus."},
+        {"v": "€145.6 m", "t": "The 2026 Erasmus+ call had €145.6 m. It selected 20 alliances grouping 190 institutions."},
+        {"v": "€7.2 m", "t": "Each selected alliance can get up to €7.2 m over two years as bridge funding. It keeps cooperation going between funding periods."}
+      ],
+      "background": [
+        "European Universities alliances are funded by Erasmus+. Universities from several countries share courses, staff and research, and students can move between campuses. The aim is deep, long-term integration, not one-off projects.",
+        "Alliances lack a legal personality, so they struggle to hire staff, hold funds or run joint programmes. The 2027 work programme announces a legal status by amending the European Grouping of Territorial Cooperation (EGTC) Regulation. The EGTC is an existing EU legal form for cross-border cooperation between public bodies.",
+        "Higher education is a national competence, and Member States are wary of Commission-led initiatives. Still, the Council's Erasmus+ position defines the alliances in the regulation."
+      ],
+      "lettura": "Alliances are the EU's main tool to build genuinely European universities. A legal status would turn funded projects into permanent structures.",
+      "verifica_add": ""
+    },
+    "eac-culture-compass": {
+      "target": [
+        {"v": "20", "t": "The Compass lists 20 flagship actions to 2028, such as an EU Artists Charter and an AI strategy for cultural sectors. Flagships are concrete deliverables against which progress can be checked."},
+        {"v": "4", "t": "Four aims structure the Compass: values and cultural rights; empowering artists; culture for competitiveness, resilience and cohesion; and international cultural relations."}
+      ],
+      "background": [
+        "Culture is a national competence; the EU only supports and complements national action (Article 167 of the Treaty on the Functioning of the European Union, TFEU). The Culture Compass is a Communication setting a strategic frame for EU cultural action.",
+        "It links culture to other EU goals: democracy, competitiveness and external relations. Examples are an EU Artists Charter, a State of Culture report and an AI strategy for creative sectors.",
+        "Parliament, Council and Commission signed a joint declaration, 'Europe for Culture – Culture for Europe'. Funding comes mainly from Creative Europe and, after 2027, from the proposed AgoraEU programme."
+      ],
+      "lettura": "Cultural and creative sectors are an economic sector and a vehicle of European identity and soft power. The Compass gives them a place in the competitiveness agenda.",
+      "verifica_add": ""
+    },
+    "eac-youth-strategy": {
+      "target": [
+        {"v": "> 6,000", "t": "Over 6,000 people answered the public consultation, more than half aged 15-29. Their priorities were active citizenship, health and well-being, and the move from education to work."}
+      ],
+      "background": [
+        "The EU Youth Strategy 2019-2027 is the framework for EU cooperation on youth policy, a national competence. It works through Council resolutions, dialogue with young people and funding from Erasmus+ and the Solidarity Corps.",
+        "The successor strategy will focus on young people's participation in democracy. Respondents asked for direct involvement in EU decisions, civic education, and action on disinformation and harassment."
+      ],
+      "lettura": "Young people's trust and participation matter for EU democratic legitimacy. The new strategy echoes the democracy agenda of the mandate.",
+      "verifica_add": ""
+    },
+    "ctx-erasmus-2127": {
+      "target": [
+        {"v": "€27.7 bn", "t": "Erasmus+ and the European Solidarity Corps together had €27.7 bn in 2021-2027, in 2025 prices. It is the baseline for the roughly 30% real increase proposed for 2028-2034."}
+      ],
+      "background": [
+        "In 2021-2027, Erasmus+ (education, training, youth and sport) and the European Solidarity Corps (ESC, volunteering) are separate programmes. Each has its own regulation and budget.",
+        "From 2028 the Commission proposes to merge them into one Erasmus+. A fair budget comparison therefore adds up both current programmes."
+      ],
+      "lettura": "This is the reference point for judging the next Erasmus+ budget. Without it, the proposed increase cannot be read correctly.",
+      "verifica_add": ""
+    },
+    "just-democracy-shield": {
+      "target": [
+        {"v": "4", "t": "The Shield's actions are grouped in four pillars, ranging from detecting foreign interference to supporting free media and civil society."},
+        {"v": "27 / 27", "t": "All 27 Member States take part in the European Centre for Democratic Resilience, although participation is voluntary. Full take-up gives the Centre a complete view of threats."},
+        {"v": "€5 m", "t": "€5 m was announced in May 2025 for an independent European network of fact-checkers. Fact-checkers verify viral claims, including in all EU languages and during elections."},
+        {"v": "2027", "t": "The Shield's actions are to be rolled out by 2027."}
+      ],
+      "background": [
+        "Foreign information manipulation and interference (FIMI) means coordinated efforts by foreign states, notably Russia, to distort public debate. Tools include fake news sites, bot networks and covert funding. The Democracy Shield is a joint communication of the Commission and the European External Action Service (EEAS).",
+        "Its core is a European Centre for Democratic Resilience, which pools information from Member States. It links to the EEAS Rapid Alert System. It also uses the Digital Services Act (DSA), which obliges very large platforms to manage risks to elections.",
+        "Other actions protect independent media and journalists. They include a recommendation on journalist safety and more action against strategic lawsuits against public participation (SLAPPs), abusive cases meant to silence critics. A civil society strategy creates a platform and a knowledge hub on civic space.",
+        "Parliament's special committee on the Shield wants the Centre to get a legal mandate and its own budget. Today it rests on voluntary cooperation."
+      ],
+      "lettura": "Foreign interference now threatens the core of democratic legitimacy: elections. The Shield treats disinformation as a security issue, not only a media issue.",
+      "verifica_add": "The four pillars are not listed on the card; the rewrite describes them only in general terms."
+    },
+    "just-rol-report": {
+      "target": [
+        {"v": "47%", "t": "The 2026 report found 47% of the 2025 recommendations fully or partially implemented. The report has no sanctions, so follow-up depends on peer and public pressure."},
+        {"v": "27 + 4", "t": "The report covers all 27 Member States and four candidate countries: Albania, Montenegro, North Macedonia and Serbia. Including candidates prepares them for membership standards."},
+        {"v": "4", "t": "Four pillars are monitored in every country: justice systems, anti-corruption, media freedom and pluralism, and checks and balances."}
+      ],
+      "background": [
+        "The Rule of Law Report is the preventive part of the EU's rule of law toolbox, published yearly since 2020. It reviews every Member State on the same four pillars, after dialogue with governments and stakeholders. Since 2022 it includes country-specific recommendations.",
+        "It complements stronger tools. The Article 7 procedure of the Treaty on European Union (TEU) can suspend voting rights. The conditionality regulation (Regulation 2020/2092, led by DG BUDG) can suspend EU payments when breaches threaten the budget. Infringement cases go to the Court of Justice.",
+        "Recent editions add a single market angle, since independent courts matter to investors. National and regional partnership plans (NRPPs) are expected to address rule of law challenges, but with no automatic link to plan approval."
+      ],
+      "lettura": "The rule of law underpins mutual trust, the single market and the protection of the EU budget. The report is the shared evidence base for all other rule of law tools.",
+      "verifica_add": ""
+    },
+    "just-consumer-agenda": {
+      "target": [
+        {"v": "450 million", "t": "EU consumer law protects about 450 million consumers. Common rules let firms sell across borders under one set of standards."},
+        {"v": "> 51%", "t": "Household spending makes up over 51% of EU GDP. Consumer confidence therefore drives a large share of economic activity."},
+        {"v": "4", "t": "The agenda has four priority areas: the single market for consumers, digital fairness, sustainable consumption and enforcement."}
+      ],
+      "background": [
+        "EU consumer law gives common rights across the single market, such as information before purchase, withdrawal from online contracts and bans on unfair practices. DG JUST prepares the rules; national authorities mostly enforce them.",
+        "The 2030 Consumer Agenda is a Communication that sets the five-year plan. It announces the Digital Fairness Act and the reform of the Consumer Protection Cooperation (CPC) Regulation, which links national enforcers.",
+        "Its themes reflect new problems: manipulative online design, children online, greenwashing and returns. Cross-border breaches by large traders are hard for one national authority to stop. The General Product Safety Regulation (GPSR) and market surveillance target unsafe products, including imports."
+      ],
+      "lettura": "Consumer trust supports cross-border trade and demand. The agenda shifts consumer policy towards the digital economy and EU-level enforcement.",
+      "verifica_add": ""
+    },
+    "just-dfa": {
+      "target": [
+        {"v": "6%", "t": "For EU-wide breaches, the Commission itself could fine a trader up to 6% of worldwide annual turnover. This matches the Digital Services Act and gives a real deterrent against large platforms."},
+        {"v": "≥ 4% or €2 m", "t": "In coordinated national actions, each Member State's maximum fine must be at least 4% of turnover, or €2 m. This stops any country from being a low-fine haven."},
+        {"v": "10", "t": "Ten new digital practices join the blacklist of practices banned in all circumstances. Blacklisted practices need no case-by-case test, which speeds up enforcement."},
+        {"v": "12 months", "t": "The regulation would apply 12 months after entry into force. Businesses get a year to redesign interfaces and subscription processes."}
+      ],
+      "background": [
+        "The Digital Fairness Act (DFA) is a proposed Regulation that would replace the Unfair Commercial Practices Directive (UCPD). A regulation applies directly, so the rules are identical everywhere without national transposition. It follows a 2024 fitness check that found gaps in digital consumer law.",
+        "Its main target is 'dark patterns': interface designs that push users into choices they would not make freely. Examples are a hidden cancel button or fake countdown timers. It also tackles addictive design, influencer marketing and subscription traps.",
+        "Minors get special protection: no ads based on profiling, paid virtual currencies off by default, and bans on loot boxes and pay-to-win. Loot boxes are paid random rewards in video games, close to gambling.",
+        "Enforcement changes too. Today national authorities cooperate through the Consumer Protection Cooperation (CPC) network. With the parallel CPC revision, the Commission could investigate and fine EU-wide infringements itself."
+      ],
+      "lettura": "The DFA brings consumer law into the platform economy and moves enforcement power to Brussels. It sets how online markets may treat users, especially children.",
+      "verifica_add": "Under current law (2019 Omnibus Directive) the €2 m applies where turnover data are unavailable; check whether the DFA keeps this condition."
+    },
+    "just-gender-strategy": {
+      "target": [
+        {"v": "2030", "t": "The strategy aims to make the EU the most attractive place for women in research, innovation and startups by 2030. It is a qualitative ambition, not a measured target."}
+      ],
+      "background": [
+        "Gender equality is an EU value and a Treaty objective. The 2020-2025 strategy delivered laws such as the Pay Transparency Directive and the directive on violence against women. The 2026-2030 strategy follows the 2025 Roadmap for Women's Rights.",
+        "It is a Communication without new binding law. It relies on dialogue, funding and 'mainstreaming', meaning gender is considered in all policies and budgets. One example is guidance on tracking gender equality spending in the next budget.",
+        "New themes include gender-based cyberviolence, through a dialogue with very large online platforms, and AI risks. A women's health initiative with the World Health Organization (WHO) will study the health gap and menopause. 'Boys in HEAL' encourages men into health and education jobs."
+      ],
+      "lettura": "Women's lower employment and pay cost growth as well as fairness. The strategy shows how the EU works through soft law once the main directives are in place.",
+      "verifica_add": "Expansion of 'HEAL' in 'Boys in HEAL' not found in a Commission source (commonly 'Health, Education, Administration and Literacy'). The Pay Transparency and violence-against-women directives are cited from general knowledge."
+    },
+    "just-lgbtiq": {
+      "target": [
+        {"v": "55%", "t": "In the third survey of the EU Agency for Fundamental Rights, 55% of LGBTIQ people reported hate-motivated harassment. That is 18 percentage points more than in 2019."},
+        {"v": "52%", "t": "52% say they are more open about their identity, up 6 points since 2019. Visibility is rising together with harassment, which shows why protection matters."}
+      ],
+      "background": [
+        "LGBTIQ stands for lesbian, gay, bisexual, trans, intersex and queer. EU law bans discrimination on sexual orientation at work, but national protection varies widely elsewhere. The 2026-2030 strategy follows the first LGBTIQ strategy of 2020-2025.",
+        "Its evidence base is the third LGBTIQ survey of the EU Agency for Fundamental Rights (FRA), which shows rising harassment and attacks.",
+        "Conversion practices try to change a person's sexual orientation or gender identity. A Commission recommendation planned for 2027 would invite Member States to ban them. The 2027 work programme also plans to withdraw the 2021 proposal to add hate speech and hate crime to EU crimes. That proposal needs unanimity in the Council."
+      ],
+      "lettura": "The strategy tests EU equality commitments where its powers are limited and Member States disagree. The planned withdrawal of the hate-crime proposal shows the limits of unanimity.",
+      "verifica_add": ""
+    },
+    "ctx-ucpd": {
+      "target": [],
+      "background": [
+        "The Unfair Commercial Practices Directive (UCPD) of 2005 is the general EU ban on misleading and aggressive practices towards consumers. A practice is unfair if it distorts the decision of an average consumer. Annex I is a blacklist of practices banned in all circumstances.",
+        "It is a full-harmonisation directive: Member States may not set stricter or weaker rules in its field. Traders therefore face one standard across the single market.",
+        "The Digital Fairness Act (DFA) would repeal and replace it with a regulation. It keeps full harmonisation and adds ten digital practices to the blacklist."
+      ],
+      "lettura": "The UCPD is the backbone of EU protection against unfair marketing. The DFA's changes only make sense against this baseline.",
+      "verifica_add": ""
+    }
+  },
+  "dg_head": {
+    "SANTE": [
+      {"v": "8 + 1 years", "t": "Under the 2026 pharma package, a new medicine gets 8 years of data protection and 1 year of market protection before generics can be sold. This balances rewards for innovation against earlier access to cheaper copies."},
+      {"v": "1.7 million", "t": "Cardiovascular disease kills about 1.7 million people in the EU each year, the leading cause of death. This burden is the reason for the Safe Hearts Plan."},
+      {"v": "€3.3 bn/year", "t": "The 2025 proposal to simplify medical devices rules would save an estimated €3.3 bn a year. It aims to ease certification bottlenecks without lowering safety."}
+    ],
+    "EMPL": [
+      {"v": "-15 million", "t": "The EU aims to cut the number of people at risk of poverty or social exclusion by at least 15 million by 2030, compared with 2019. Progress so far is slow."},
+      {"v": "78%", "t": "By 2030 at least 78% of people aged 20-64 should be in work. At about 76% in 2026, it is the social target closest to being met."},
+      {"v": "≥ 14% / €100 bn", "t": "In the 2028-2034 budget proposal, at least 14% of national and regional partnership plans must fund social objectives, or at least €100 bn. The floor protects social spending inside a merged fund."}
+    ],
+    "EAC": [
+      {"v": "€40.8 bn", "t": "The Commission proposes €40.8 bn for Erasmus+ in 2028-2034, in current prices. In real terms that is about 30% more than today, with the Solidarity Corps included."},
+      {"v": "65", "t": "After the 2026 call, 65 European Universities alliances link institutions across borders. They are the EU's flagship for deep university cooperation."},
+      {"v": "≈ €8.6 bn", "t": "The proposed AgoraEU programme would fund culture, media and democratic values in 2028-2034. It merges Creative Europe and the Citizens, Equality, Rights and Values programme."}
+    ],
+    "JUST": [
+      {"v": "47%", "t": "The 2026 Rule of Law Report found 47% of the 2025 recommendations fully or partially implemented. The report works through peer and public pressure, not sanctions."},
+      {"v": "6%", "t": "Under the Digital Fairness Act proposal, the Commission could fine traders up to 6% of worldwide turnover for EU-wide breaches. This moves consumer law enforcement from national to EU level."},
+      {"v": "450 million", "t": "EU consumer law protects about 450 million people, whose household spending is over 51% of EU GDP. Consumer trust therefore matters for the whole economy."}
+    ]
+  },
+  "acronyms": {
+    "A1": "Portable Document A1 (certificate of applicable social security legislation)",
+    "ACA": "Academic Cooperation Association",
+    "AGRI": "Directorate-General for Agriculture and Rural Development",
+    "AI": "Artificial intelligence",
+    "AMR": "Antimicrobial resistance",
+    "AROPE": "At risk of poverty or social exclusion",
+    "ATMP": "Advanced therapy medicinal product",
+    "BEUC": "Bureau Européen des Unions de Consommateurs (The European Consumer Organisation)",
+    "BUDG": "Directorate-General for Budget",
+    "CAP": "Common Agricultural Policy",
+    "CERV": "Citizens, Equality, Rights and Values (programme)",
+    "CHMP": "Committee for Medicinal Products for Human Use",
+    "CJEU": "Court of Justice of the European Union",
+    "CMRD": "Carcinogens, Mutagens or Reprotoxic Substances Directive (Directive 2004/37/EC)",
+    "CNECT": "Directorate-General for Communications Networks, Content and Technology",
+    "COD": "Ordinary legislative procedure (formerly codecision) – procedure file code",
+    "COM": "European Commission document (proposals and communications)",
+    "Coreper": "Committee of the Permanent Representatives of the Governments of the Member States to the European Union",
+    "CPC": "Consumer Protection Cooperation (Regulation and network)",
+    "CWP": "Commission Work Programme",
+    "DFA": "Digital Fairness Act",
+    "DG": "Directorate-General",
+    "DSA": "Digital Services Act",
+    "EAC": "Directorate-General for Education, Youth, Sport and Culture",
+    "ECI": "European Citizens' Initiative",
+    "EDIC": "European Digital Infrastructure Consortium",
+    "EDMO": "European Digital Media Observatory",
+    "EEAS": "European External Action Service",
+    "EESC": "European Economic and Social Committee",
+    "EFPIA": "European Federation of Pharmaceutical Industries and Associations",
+    "EFSA": "European Food Safety Authority",
+    "EGTC": "European Grouping of Territorial Cooperation",
+    "EHDS": "European Health Data Space",
+    "EHIC": "European Health Insurance Card",
+    "EIB": "European Investment Bank",
+    "ELA": "European Labour Authority",
+    "EMA": "European Medicines Agency",
+    "EMFA": "European Media Freedom Act",
+    "EMPL": "Directorate-General for Employment, Social Affairs and Inclusion",
+    "EP": "European Parliament",
+    "EPP": "European People's Party",
+    "EPRS": "European Parliamentary Research Service",
+    "EPSR": "European Pillar of Social Rights",
+    "ESC": "European Solidarity Corps",
+    "ESF": "European Social Fund",
+    "ESSPASS": "European Social Security Pass",
+    "EU": "European Union",
+    "EUDS": "Special Committee on the European Democracy Shield (European Parliament)",
+    "FIMI": "Foreign information manipulation and interference",
+    "FRA": "European Union Agency for Fundamental Rights",
+    "GDP": "Gross domestic product",
+    "GDPR": "General Data Protection Regulation",
+    "GM": "Genetically modified",
+    "GMO": "Genetically modified organism",
+    "GPSR": "General Product Safety Regulation",
+    "GROW": "Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs",
+    "HEAL": "Health, Education, Administration and Literacy (expansion not confirmed in a Commission source)",
+    "ICT": "Information and communication technology",
+    "IMCO": "Committee on the Internal Market and Consumer Protection (European Parliament)",
+    "IP": "Intellectual property",
+    "IVD": "In vitro diagnostic (medical device)",
+    "IVDR": "In Vitro Diagnostic Medical Devices Regulation (Regulation (EU) 2017/746)",
+    "JACARDI": "Joint Action on Cardiovascular Diseases and Diabetes",
+    "JOIN": "Joint communication of the European Commission and the High Representative",
+    "JUST": "Directorate-General for Justice and Consumers",
+    "LGBTIQ": "Lesbian, gay, bisexual, trans, intersex and queer",
+    "MDR": "Medical Devices Regulation (Regulation (EU) 2017/745)",
+    "MFF": "Multiannual Financial Framework",
+    "NCD": "Non-communicable diseases (as in PreventNCD)",
+    "NGO": "Non-governmental organisation",
+    "NGT": "New genomic techniques",
+    "NRPP": "National and regional partnership plan",
+    "OECD": "Organisation for Economic Co-operation and Development",
+    "OEIL": "Legislative Observatory of the European Parliament (Observatoire législatif)",
+    "OEL": "Occupational exposure limit",
+    "OJ": "Official Journal of the European Union",
+    "OLP": "Ordinary legislative procedure",
+    "PAH": "Polycyclic aromatic hydrocarbons",
+    "PAN": "Pesticide Action Network",
+    "PhD": "Doctor of Philosophy (doctoral degree)",
+    "PIP": "Poly Implant Prothèse",
+    "PISA": "Programme for International Student Assessment",
+    "PRAC": "Pharmacovigilance Risk Assessment Committee",
+    "PSUR": "Periodic safety update report",
+    "RAPS": "Regulatory Affairs Professionals Society",
+    "RRF": "Recovery and Resilience Facility",
+    "SANT": "Committee on Public Health (European Parliament)",
+    "SANTE": "Directorate-General for Health and Food Safety",
+    "SEC": "European Commission SEC document series (internal documents)",
+    "SLAPP": "Strategic lawsuit against public participation",
+    "SME": "Small and medium-sized enterprise",
+    "SPC": "Supplementary protection certificate",
+    "STEM": "Science, technology, engineering and mathematics",
+    "SWD": "Commission staff working document",
+    "TEU": "Treaty on European Union",
+    "TFEU": "Treaty on the Functioning of the European Union",
+    "UCPD": "Unfair Commercial Practices Directive (Directive 2005/29/EC)",
+    "VET": "Vocational education and training",
+    "WHO": "World Health Organization"
+  }
+}

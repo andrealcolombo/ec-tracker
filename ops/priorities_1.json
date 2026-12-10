@@ -1,0 +1,257 @@
+{
+ "priorities": {
+  "p1": {
+   "overview": [
+    "The first heading of the Political Guidelines (18 July 2024) promises a new 'Prosperity Plan' for Europe. It rests on six aims: easier business, a Clean Industrial Deal, research and innovation, digital productivity, investment and skills. The idea is that growth, decarbonisation and security must now be pursued together.",
+    "The diagnosis comes mainly from Mario Draghi's report on EU competitiveness (9 September 2024). Draghi found a widening innovation gap with the United States, high energy prices and risky external dependencies. He estimated extra investment needs of about €750-800 billion a year, close to 5% of EU Gross Domestic Product (GDP).",
+    "The Commission translated this into the Competitiveness Compass (29 January 2025). It has three pillars: closing the innovation gap, decarbonising while staying competitive, and reducing dependencies. Five enablers cut across them: simplification, the single market, financing, skills and policy coordination.",
+    "Flagship commitments followed quickly. The Clean Industrial Deal and the Affordable Energy Action Plan (26 February 2025) target energy prices and clean manufacturing. The Savings and Investments Union (SIU) strategy aims to turn household savings into EU investment. The European Climate Law now sets a binding 90% net emissions cut for 2040, with some flexibility through international credits.",
+    "The work programmes show the shift towards delivery and simplification. The 2025 programme, 'Moving forward together', set a 25% cut in administrative burden, 35% for small and medium-sized enterprises (SMEs). The 2026 programme, 'Europe's Independence Moment', added the 28th regime, an Innovation Act and more omnibus packages. Many key files are now in co-decision, framed by the joint 'One Europe, One Market' roadmap."
+   ],
+   "target": [
+    {
+     "v": "-90% by 2040",
+     "t": "Net greenhouse gas emissions cut versus 1990, set in the amended European Climate Law. Legally binding; from 2036 up to 5 points may come from international carbon credits.",
+     "fonte": {
+      "label": "European Parliament press release, 10 February 2026",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20260205IPR33620/eu-climate-law-a-2040-emissions-reduction-target-of-90-for-the-eu"
+     }
+    },
+    {
+     "v": "-25% / -35%",
+     "t": "Cut in administrative burden for all firms and for SMEs by the end of the mandate in 2029. A political commitment of the Commission, not a legal target.",
+     "fonte": {
+      "label": "Commission news, 26 February 2025 (Omnibus I and II)",
+      "url": "https://commission.europa.eu/news/commission-proposes-cut-red-tape-and-simplify-business-environment-2025-02-26_en"
+     }
+    },
+    {
+     "v": "€37.5 bn",
+     "t": "Commission estimate of the yearly cost savings for firms if the 25% burden-reduction aim is met by 2029. An estimate, not a binding target.",
+     "fonte": {
+      "label": "EPRS briefing on the 2025 Commission work programme",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/765797/EPRS_BRI(2025)765797_EN.pdf"
+     }
+    },
+    {
+     "v": "€750-800 bn a year",
+     "t": "Extra annual investment the EU needs according to the Draghi report (2024), almost 5% of EU GDP. A diagnostic estimate, not a commitment.",
+     "fonte": {
+      "label": "Al Jazeera, 9 September 2024",
+      "url": "https://www.aljazeera.com/economy/2024/9/9/europe-needs-massive-investment-drive-to-catch-global-competitors-report"
+     }
+    },
+    {
+     "v": "24% by 2030",
+     "t": "Share of materials that should be circular by 2030, an aim of the Clean Industrial Deal for the planned Circular Economy Act. Political aim; the Act is not yet adopted.",
+     "fonte": {
+      "label": "Commission – Clean Industrial Deal page",
+      "url": "https://commission.europa.eu/topics/competitiveness/clean-industrial-deal_en"
+     }
+    },
+    {
+     "v": "> €100 bn",
+     "t": "Funding the Clean Industrial Deal plans to mobilise for EU-made clean manufacturing, including an industrial decarbonisation bank. Political plan, not a legal obligation.",
+     "fonte": {
+      "label": "Commission – Clean Industrial Deal page",
+      "url": "https://commission.europa.eu/topics/competitiveness/clean-industrial-deal_en"
+     }
+    },
+    {
+     "v": "23% → 32% (2030) → 46% (2040)",
+     "t": "Electricity share of final energy consumption. The 2030 figure is a reference level for a performance indicator; the 2040 figure is indicative. Neither is binding.",
+     "fonte": {
+      "label": "DG ENER – Electrification",
+      "url": "https://energy.ec.europa.eu/topics/eus-energy-system/electrification_en"
+     }
+    },
+    {
+     "v": "€260 bn a year by 2040",
+     "t": "Savings the Affordable Energy Action Plan expects, rising from €45 bn in 2025 to up to €130 bn a year in 2030. Commission estimates, not targets.",
+     "fonte": {
+      "label": "Commission news, 26 February 2025 (Affordable Energy Action Plan)",
+      "url": "https://commission.europa.eu/news/new-action-plan-save-eu260-billion-annually-energy-2040-2025-02-26_en"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "The future of European competitiveness (Draghi report)",
+     "data": "2024-09-09",
+     "url": "https://commission.europa.eu/topics/competitiveness/draghi-report_en"
+    },
+    {
+     "titolo": "A Competitiveness Compass for the EU",
+     "data": "2025-01-29",
+     "url": "https://commission.europa.eu/topics/competitiveness/competitiveness-compass_en"
+    },
+    {
+     "titolo": "Clean Industrial Deal",
+     "data": "2025-02-26",
+     "url": "https://commission.europa.eu/topics/competitiveness/clean-industrial-deal_en"
+    },
+    {
+     "titolo": "Commission work programme 2025 'Moving forward together' – EPRS briefing",
+     "data": "2025-02",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/765797/EPRS_BRI(2025)765797_EN.pdf"
+    },
+    {
+     "titolo": "Commission work programme 2026 'Europe's Independence Moment' – EPRS briefing",
+     "data": "2025-11",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/774680/EPRS_BRI(2025)774680_EN.pdf"
+    }
+   ],
+   "temi": [
+    {
+     "id": "compass-single-market",
+     "titolo": "Compass, single market and simplification",
+     "testo": "The economic roadmap and the horizontal enablers: omnibus packages cutting red tape, single market barriers, company law, procurement, competition rules and customs."
+    },
+    {
+     "id": "clean-industry",
+     "titolo": "Clean Industrial Deal and industrial policy",
+     "testo": "Plans and laws that tie decarbonisation to industrial strength: lead markets, 'Made in EU' conditions, state aid, steel and car sectors, and circularity."
+    },
+    {
+     "id": "climate-transport",
+     "titolo": "Climate targets, carbon pricing and clean transport",
+     "testo": "The 2040 climate target and its instruments: emissions trading, the carbon border levy, car CO2 standards, clean fuels and the rail network."
+    },
+    {
+     "id": "energy-security",
+     "titolo": "Energy security and the end of Russian imports",
+     "testo": "Phasing out Russian gas and oil, gas storage, and the new security-of-supply rules after the 2026 price crisis."
+    },
+    {
+     "id": "energy-system",
+     "titolo": "Affordable energy, grids and electrification",
+     "testo": "Lowering energy bills through market integration, grids, network charges, electrification, clean investment and the post-2030 framework."
+    },
+    {
+     "id": "finance-investment",
+     "titolo": "Savings, investment and the EU budget",
+     "testo": "The Savings and Investments Union files, the European Competitiveness Fund in the next budget, economic governance and the digital euro."
+    },
+    {
+     "id": "digital-research",
+     "titolo": "Digital, AI, research and innovation",
+     "testo": "AI capacity and rules, data, telecoms, chips, platform enforcement, and the research, start-up and life-science strategies."
+    }
+   ],
+   "assegna": {
+    "aeap": "energy-system",
+    "repowereu-roadmap": "energy-security",
+    "russian-gas-phaseout": "energy-security",
+    "russian-oil": "energy-security",
+    "gas-storage-ext": "energy-security",
+    "grids-communication": "energy-system",
+    "grids-ten-e": "energy-system",
+    "grids-permitting": "energy-system",
+    "citizens-energy-package": "energy-system",
+    "clean-energy-investment": "energy-system",
+    "smr-strategy": "energy-system",
+    "accelerateeu": "energy-security",
+    "ppa-recommendation": "energy-system",
+    "omnibus-xii": "energy-system",
+    "electrification-ap": "energy-system",
+    "network-charges": "energy-system",
+    "methane-postpone": "energy-security",
+    "energy-security-gas-el": "energy-security",
+    "energy-security-fuels": "energy-security",
+    "nc-demand-response": "energy-system",
+    "energy-single-market": "energy-system",
+    "post-2030": "energy-system",
+    "clean-heat": "energy-system",
+    "ecfin-semester": "finance-investment",
+    "ecfin-digital-euro": "finance-investment",
+    "ecfin-goldplating": "compass-single-market",
+    "grow-compass": "compass-single-market",
+    "grow-cid": "clean-industry",
+    "grow-iaa": "clean-industry",
+    "grow-smstrat": "compass-single-market",
+    "grow-smc": "compass-single-market",
+    "grow-steel": "clean-industry",
+    "grow-auto": "clean-industry",
+    "grow-euinc": "compass-single-market",
+    "grow-procurement": "compass-single-market",
+    "comp-cisaf": "clean-industry",
+    "comp-merger": "compass-single-market",
+    "comp-dma": "digital-research",
+    "comp-reg1": "compass-single-market",
+    "fisma-siu": "finance-investment",
+    "fisma-sec": "finance-investment",
+    "fisma-misp": "finance-investment",
+    "fisma-sfdr": "finance-investment",
+    "fisma-banking": "finance-investment",
+    "fisma-omnibus1": "compass-single-market",
+    "taxud-ucc-reform": "compass-single-market",
+    "taxud-parcels-3eur": "compass-single-market",
+    "taxud-cbam-simpl": "climate-transport",
+    "taxud-cbam-downstream": "climate-transport",
+    "taxud-tax-omnibus": "compass-single-market",
+    "taxud-etd": "climate-transport",
+    "trade-steel": "clean-industry",
+    "budg-ecf": "finance-investment",
+    "sg-simplification": "compass-single-market",
+    "sg-oeom": "compass-single-market",
+    "clima-2040": "climate-transport",
+    "clima-ets-review": "climate-transport",
+    "clima-msr": "climate-transport",
+    "clima-ets2": "climate-transport",
+    "clima-cars": "climate-transport",
+    "env-omnibus": "compass-single-market",
+    "env-cea": "clean-industry",
+    "env-chemicals": "compass-single-market",
+    "move-corporate-fleets": "climate-transport",
+    "move-stip": "climate-transport",
+    "move-hsr": "climate-transport",
+    "move-booking": "climate-transport",
+    "move-fuels": "climate-transport",
+    "move-simplification": "compass-single-market",
+    "sante-biotech": "digital-research",
+    "sante-mdr": "compass-single-market",
+    "cnect-aiomnibus": "digital-research",
+    "cnect-dataunion": "digital-research",
+    "cnect-aicontinent": "digital-research",
+    "cnect-applyai": "digital-research",
+    "cnect-dna": "digital-research",
+    "cnect-cada": "digital-research",
+    "cnect-chips2": "digital-research",
+    "cnect-dsadma": "digital-research",
+    "rtd-era": "digital-research",
+    "rtd-innovact": "digital-research",
+    "rtd-startup": "digital-research",
+    "rtd-choose": "digital-research",
+    "rtd-lifesci": "digital-research",
+    "fusion-strategy": "energy-system"
+   },
+   "verifica": "Draghi €750-800 bn figure checked only in press coverage (Al Jazeera), not in the report PDF. Letta report not cited: not verified in this pass. Work programmes are linked through EPRS briefings, not the Commission COM documents (CWP 2025 = COM(2025) 45 per EPRS). EPRS 2025 briefing month assumed February 2025 from the CWP date; 2026 briefing dated November 2025. €37.5 bn is presented by EPRS as the cost cut implied by the 25% target; the card treats it as a yearly savings figure - check wording in the Compass. Overview dates for SIU (19 Mar 2025) and One Europe, One Market roadmap rely on tracker cards. Theme assignment: omnibus-xii (energy labelling) placed under energy, move-hsr and move-booking under climate-transport, comp-dma under digital (overlaps with cnect-dsadma)."
+  }
+ },
+ "acronyms": {
+  "AI": "Artificial Intelligence",
+  "CBAM": "Carbon Border Adjustment Mechanism",
+  "CISAF": "Clean Industrial Deal State Aid Framework",
+  "CSRD": "Corporate Sustainability Reporting Directive",
+  "CSDDD": "Corporate Sustainability Due Diligence Directive",
+  "CWP": "Commission Work Programme",
+  "DMA": "Digital Markets Act",
+  "DSA": "Digital Services Act",
+  "EPRS": "European Parliamentary Research Service",
+  "ETS": "Emissions Trading System",
+  "ETS2": "Emissions Trading System for buildings, road transport and additional sectors",
+  "GDP": "Gross Domestic Product",
+  "IAA": "Industrial Accelerator Act",
+  "SFDR": "Sustainable Finance Disclosure Regulation",
+  "SIU": "Savings and Investments Union",
+  "SME": "Small and Medium-sized Enterprise",
+  "SMEs": "Small and Medium-sized Enterprises",
+  "DG ENER": "Directorate-General for Energy",
+  "R&I": "Research and Innovation"
+ }
+}

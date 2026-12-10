@@ -1,0 +1,1195 @@
+{
+ "cards": {
+  "aeap": {
+   "target": [
+    {
+     "v": "up to -40%",
+     "t": "The Commission estimates that a fully integrated, flexible power system could cut average wholesale electricity prices by up to 40%. It is a modelling scenario, not a target."
+    }
+   ],
+   "background": [
+    "The Affordable Energy Action Plan breaks the electricity bill into its parts: energy, network charges, and taxes and levies. It assigns actions to each part, so it is a useful map of the whole policy area.",
+    "Its diagnosis has three elements. Wholesale power prices are often set by gas plants, the most expensive plants needed in a given hour, so imported gas sets the price. Markets lack integration and flexibility. Network costs and taxes add a large share to bills."
+   ],
+   "lettura": "The reference document to understand the logic of all later initiatives.",
+   "verifica_add": ""
+  },
+  "repowereu-roadmap": {
+   "target": [
+    {
+     "v": "End-2027",
+     "t": "End-2027 is the deadline to stop imports of Russian gas and oil. Separate laws turn this political goal into binding bans."
+    }
+   ],
+   "background": [
+    "REPowerEU was launched in May 2022, after Russia's invasion of Ukraine, to cut dependence on Russian fossil fuels. It combined energy saving, faster renewables and new suppliers.",
+    "By 2025 imports from Russia had fallen sharply but not stopped. Some liquefied natural gas (LNG) and pipeline gas still arrived, and a few countries still bought Russian oil and nuclear fuel.",
+    "The roadmap sets nine actions to finish the job. It relies on trade and energy legislation, adopted by qualified majority, rather than on sanctions, which need unanimity and periodic renewal."
+   ],
+   "lettura": "Locks in Europe's shift to LNG and Norwegian gas.",
+   "verifica_add": "Old target text said gas, oil AND nuclear end by end-2027; the roadmap may not set a firm end-2027 date for nuclear. Check."
+  },
+  "russian-gas-phaseout": {
+   "target": [
+    {
+     "v": "25 Apr 2026 / 17 Jun 2026",
+     "t": "Bans start early for short-term contracts: from 25 April 2026 for LNG and 17 June 2026 for pipeline gas. Short contracts are easiest to replace, so they go first."
+    },
+    {
+     "v": "End-2027",
+     "t": "All Russian gas imports, including under long-term contracts, must stop by end-2027. Long contracts get more time because ending them early is costly; check exact dates by contract type."
+    },
+    {
+     "v": "1 Mar 2026",
+     "t": "Each Member State had to submit a national plan by 1 March 2026 showing how it will replace Russian gas."
+    },
+    {
+     "v": "≈ 12-13%",
+     "t": "In 2025 Russia still supplied about 12-13% of EU gas imports, down from about 40% before 2022. The figure is approximate."
+    }
+   ],
+   "background": [
+    "Before 2022 Russia supplied about 40% of EU gas imports. Pipeline flows collapsed after the invasion of Ukraine, replaced mostly by Norwegian gas and liquefied natural gas (LNG).",
+    "Turning a de facto reduction into a legal ban removes the option of a return. Europe becomes structurally dependent on global LNG, linking European prices to Asian demand."
+   ],
+   "lettura": "Reduces gas supply and competition among suppliers, with effects on TTF and on power prices where gas is marginal.",
+   "verifica_add": ""
+  },
+  "russian-oil": {
+   "target": [
+    {
+     "v": "End-2027",
+     "t": "The Commission committed to propose a ban on Russian oil imports taking effect no later than end-2027. The proposal has been delayed and no new date is known."
+    }
+   ],
+   "background": [
+    "Sanctions adopted in 2022-2023 banned most seaborne imports of Russian crude and refined products. Pipeline deliveries were exempted for landlocked countries.",
+    "Sanctions need unanimity and periodic renewal. A trade measure under ordinary legislation, like the gas phase-out, would not depend on that renewal.",
+    "Refineries are built for specific crude grades. Switching away from Russian pipeline crude can require new supply routes and technical adjustments."
+   ],
+   "lettura": "Small effect on EU-wide oil prices, but relevant for landlocked refineries that rely on pipeline crude.",
+   "verifica_add": ""
+  },
+  "gas-storage-ext": {
+   "target": [
+    {
+     "v": "90%",
+     "t": "Gas storage must be 90% full at some point between 1 October and 1 December, not by a fixed 1 November. A window makes buyers less predictable, so sellers can push summer prices up less."
+    },
+    {
+     "v": "-10 pp",
+     "t": "In difficult market conditions, a country may fall up to 10 percentage points short, i.e. fill to 80%. This avoids forced buying at any price."
+    },
+    {
+     "v": "31 Dec 2027",
+     "t": "The filling obligation ends on 31 December 2027. The Commission proposes no common EU target afterwards."
+    }
+   ],
+   "background": [
+    "Storage lets gas bought in summer, when demand is low, be used in winter. Its value comes from the price spread between the two seasons.",
+    "A rigid filling target makes buyers predictable. Sellers can raise summer prices, narrowing the spread and the incentive to store voluntarily."
+   ],
+   "lettura": "Softer obligations reduce forced summer demand and support the summer-winter spread that makes storage commercially viable.",
+   "verifica_add": ""
+  },
+  "grids-communication": {
+   "target": [
+    {
+     "v": "≈ 50%",
+     "t": "According to the Commission, about half of the cross-border grid capacity needed by 2030 is not covered by projects. Without it, cheap power cannot flow to where it is needed."
+    },
+    {
+     "v": "310 TWh",
+     "t": "Up to 310 terawatt-hours of renewable power could go unused by 2040 because grids cannot carry it. Wind and solar plants would be switched off ('curtailed')."
+    }
+   ],
+   "background": [
+    "Electricity grids have two layers. Transmission grids carry power at high voltage over long distances and across borders; distribution grids deliver it to homes and businesses.",
+    "Both are under pressure. Renewables are often far from demand, and millions of new connections (solar, heat pumps, chargers, data centres) are queuing on distribution grids.",
+    "Without enough grid, cheap power cannot reach consumers. Prices diverge between zones, renewables are curtailed and redispatch costs rise, ending up in network tariffs."
+   ],
+   "lettura": "Useful as a quantitative diagnosis of the physical limits to market integration.",
+   "verifica_add": ""
+  },
+  "grids-ten-e": {
+   "target": [
+    {
+     "v": "2050",
+     "t": "The Commission would prepare an EU-wide planning scenario every four years, looking ahead to 2050. Grid operators' ten-year plans would start from this common view rather than from national needs."
+    },
+    {
+     "v": "€560 bn",
+     "t": "The think tank Agora Energiewende estimated central planning could save €560 billion to 2050. The estimate refers to the original proposal; the final deal is narrower."
+    }
+   ],
+   "background": [
+    "TEN-E (Trans-European Networks for Energy) is the EU's framework for cross-border energy infrastructure. It identifies Projects of Common Interest, which get faster permits and access to EU grants.",
+    "Projects start from the ten-year plans of transmission operators. Critics argue that operators have little incentive to propose projects that mainly benefit neighbours.",
+    "Cost allocation is the core economic problem. An interconnector may lower prices in an importing country and raise them in an exporting one. Benefits and costs are spread unevenly, so countries disagree on who pays.",
+    "A central EU scenario would make needs visible from a European perspective rather than as the sum of national plans."
+   ],
+   "lettura": "Interconnectors determine price convergence between zones. The final compromise will show how far the EU can steer where grids are built.",
+   "verifica_add": ""
+  },
+  "grids-permitting": {
+   "target": [],
+   "background": [
+    "Permitting covers environmental assessments, spatial planning and local consents. For a high-voltage line it can take a decade.",
+    "The 2023 renewables directive introduced 'acceleration areas' and deadlines for renewables. Grids and storage did not get the same treatment, which this directive addresses.",
+    "Faster permits do not change market rules, but they decide how quickly the physical system catches up with the market's needs."
+   ],
+   "lettura": "Affects how fast new capacity reaches the grid and therefore congestion.",
+   "verifica_add": ""
+  },
+  "citizens-energy-package": {
+   "target": [
+    {
+     "v": "24 hours",
+     "t": "By end-2026, the technical switch to a new supplier must take no more than 24 hours, as the 2019 Electricity Directive requires. Easy switching forces suppliers to compete harder on price."
+    }
+   ],
+   "background": [
+    "Retail markets turn wholesale prices into bills. Competition between suppliers should push margins down, but only if consumers compare offers and switch.",
+    "The 2021-2022 crisis exposed suppliers that sold fixed prices without hedging. Many failed, and customers were moved to expensive default tariffs."
+   ],
+   "lettura": "Mostly soft law; its effect depends on national follow-up in retail markets.",
+   "verifica_add": ""
+  },
+  "clean-energy-investment": {
+   "target": [
+    {
+     "v": "≈ €660 bn/yr",
+     "t": "The Commission estimates the energy transition needs about €660 billion of investment a year until 2030. Public budgets cannot cover it, so private capital must be mobilised."
+    },
+    {
+     "v": "> €75 bn",
+     "t": "The European Investment Bank (EIB) Group intends to finance over €75 billion in three years. Its loans and guarantees aim to attract additional private money."
+    }
+   ],
+   "background": [
+    "Renewables and grids are capital-intensive: most costs are paid upfront. The cost of capital is therefore a key driver of the cost of clean electricity, and de-risking tools aim to lower it.",
+    "De-risking means a public body takes part of the risk that private investors will not bear. Examples are guarantees, first-loss positions and long-term contracts that stabilise revenues."
+   ],
+   "lettura": "Investment needs are very large, and the cost of capital largely decides the final price of clean power. The strategy is about mobilising private money rather than spending public money directly.",
+   "verifica_add": ""
+  },
+  "smr-strategy": {
+   "target": [
+    {
+     "v": "Early 2030s",
+     "t": "The aim is to have the first small modular reactors (SMRs) operating in Europe in the early 2030s."
+    },
+    {
+     "v": "€200 m",
+     "t": "The Commission may add up to €200 million to InvestEU to back guarantees for SMR projects. Guarantees lower the risk for private lenders."
+    }
+   ],
+   "background": [
+    "Small modular reactors (SMRs) are nuclear fission reactors smaller than conventional plants. Parts are built in factories and assembled on site.",
+    "The idea is to cut costs and delays through standard designs and series production. Large nuclear projects in Europe, such as Flamanville 3 and Hinkley Point C, suffered major delays and overruns.",
+    "Nuclear power is low-carbon and dispatchable: it can produce on demand, unlike wind and solar. But the choice of energy mix is national, so the EU role lies in supply chains, regulatory cooperation and finance."
+   ],
+   "lettura": "SMRs could add firm low-carbon power after 2030. The strategy shows the Commission supporting nuclear as part of the clean energy mix.",
+   "verifica_add": ""
+  },
+  "accelerateeu": {
+   "target": [
+    {
+     "v": "5",
+     "t": "The toolbox covers five areas, from EU coordination on gas storage and oil stocks to immediate relief and a faster shift to clean energy. It is guidance, not law."
+    }
+   ],
+   "background": [
+    "AccelerateEU responded to the 2026 Middle East crisis, which raised the price of imported oil and gas. The European Council asked for targeted, temporary tools.",
+    "In 2022 many governments capped energy prices for everyone. This protected households but was costly and kept fossil fuel demand high.",
+    "In a price crisis, governments face a trade-off. Measures that cut prices for everyone keep demand high and are costly; targeted income support protects the vulnerable while preserving price signals."
+   ],
+   "lettura": "Sets the frame for emergency price measures and later files on network charges and security.",
+   "verifica_add": ""
+  },
+  "ppa-recommendation": {
+   "target": [],
+   "background": [
+    "A power purchase agreement (PPA) is a long-term contract to buy electricity directly from a generator. It lets a buyer lock in a price for 10-15 years. The generator gets predictable revenue, which lowers its financing cost.",
+    "Barriers include buyer credit risk, which smaller firms cannot cover, and the difficulty of contracting across bidding zones."
+   ],
+   "lettura": "Strengthens the long-term segment of the market, complementing the CfDs required by the market design reform.",
+   "verifica_add": ""
+  },
+  "omnibus-xii": {
+   "target": [
+    {
+     "v": "€123 m/yr",
+     "t": "The Commission estimates suppliers and retailers would save up to €123 million a year. Savings come from more digital options and clearer legal concepts."
+    }
+   ],
+   "background": [
+    "The EU energy label rates appliances from A to G by energy use. It helps consumers compare running costs, not just purchase prices.",
+    "Suppliers register products in EPREL (European Product Registry for Energy Labelling), the EU database. Tyres carry a similar label on fuel efficiency, wet grip and noise.",
+    "This omnibus makes targeted changes to the two labelling regulations, 2017/1369 and 2020/740. It adds digital options and clarifies legal concepts, without changing the labels' purpose."
+   ],
+   "lettura": "Limited market impact; relevant for consumer information.",
+   "verifica_add": ""
+  },
+  "electrification-ap": {
+   "target": [
+    {
+     "v": "23% → 46%",
+     "t": "Electricity covers about 23% of final energy use today; the plan aims for 46% by 2040. Doubling it means heating, transport and industry switching from fuels to power."
+    },
+    {
+     "v": "2.5 / 2",
+     "t": "The proposed indicator: electricity should cost no more than 2.5 times gas per kWh for households, and 2 times for businesses. A heat pump turns one kWh of power into roughly three of heat. Below such ratios it beats a gas boiler on running costs."
+    },
+    {
+     "v": "€260 bn/yr",
+     "t": "The Commission estimates Europe could spend up to €260 billion a year less on imported fossil fuels by 2040. It is a model estimate."
+    }
+   ],
+   "background": [
+    "Electrification is the main route to decarbonise heating, transport and part of industry. Electric technologies are much more efficient than combustion ones.",
+    "Consumers compare running costs. If electricity costs much more per kWh than gas, the efficiency gain of a heat pump can disappear. The ratio of the two prices therefore decides adoption.",
+    "That ratio depends less on wholesale markets than on network charges, levies and taxes. This is why electrification policy and bill structure are linked.",
+    "New electric demand can also help the system if it is flexible: EVs and heat pumps can shift consumption to hours with cheap renewable power."
+   ],
+   "lettura": "The electricity-to-gas price ratio becomes an explicit policy indicator: it ties together markets, grids and taxation.",
+   "verifica_add": ""
+  },
+  "network-charges": {
+   "target": [],
+   "background": [
+    "Grid costs are rising because of investment in new lines, connections and digitalisation. These costs are recovered from users through network tariffs, so tariff design decides who pays and how users behave.",
+    "Most residential tariffs are largely volumetric: you pay per kWh. This makes the bill grow with consumption, penalising heat pumps and electric cars, even if they use the grid at off-peak times.",
+    "Time-of-use or capacity-based tariffs reward using the grid when it has spare capacity. That lowers the need for new grid investment and makes flexibility pay.",
+    "Taxes are the other lever. If a kWh of electricity carries more levies than a kWh of gas, households have less reason to electrify. But taxation is a national competence requiring unanimity at EU level, which explains the resistance."
+   ],
+   "lettura": "Targets the bill components that do not depend on the wholesale market. It is the EU file closest to energy taxation and the penalties on electrification.",
+   "verifica_add": ""
+  },
+  "methane-postpone": {
+   "target": [
+    {
+     "v": "1 → 2 years",
+     "t": "The Commission proposed a one-year delay; the final deal sets two years. Importers must now show equivalent monitoring, reporting and verification (MRV) of methane from 2029, not 2027."
+    }
+   ],
+   "background": [
+    "Methane is a powerful short-lived greenhouse gas. The EU Methane Regulation requires importers to show that foreign suppliers monitor, report and verify (MRV) emissions to standards equivalent to the EU's. Using market access to push standards abroad is novel.",
+    "The trade-off is between climate ambition and supply security. If few exporters can comply, the pool of eligible LNG shrinks and prices may rise."
+   ],
+   "lettura": "Lowers the short-term risk of restrictions on LNG supply.",
+   "verifica_add": ""
+  },
+  "energy-security-gas-el": {
+   "target": [
+    {
+     "v": "No EU target",
+     "t": "After 2027 there would be no EU-wide gas storage target: each country sets its own level based on its risks. The Commission could still impose storage measures in an EU-wide alert."
+    }
+   ],
+   "background": [
+    "Gas security rules rest on two standards. The infrastructure standard (N-1) requires the system to cope with the loss of its largest piece of infrastructure. The supply standard protects households and essential services in extreme cold or disruption.",
+    "In 2022 the EU added a mandatory 90% storage filling target. It helped avoid shortages, but forced buying in summer, which can raise prices and shrink the seasonal spread that makes storage commercially viable.",
+    "Electricity security used to be treated separately. Today gas plants provide much of the flexibility and backup in power systems, so a gas shortage quickly becomes an electricity problem. Merging the two frameworks reflects this.",
+    "The policy trade-off is between insurance and cost. Mandatory stocks are a public insurance paid by consumers; market-based storage is cheaper in normal times but may under-provide for rare crises."
+   ],
+   "lettura": "Moves storage decisions from EU level to national and market level, which matters for the TTF summer-winter spread. The integrated gas-power approach reflects the role of gas plants in electricity security.",
+   "verifica_add": ""
+  },
+  "energy-security-fuels": {
+   "target": [
+    {
+     "v": "90 days / 61 days",
+     "t": "Each Member State must hold emergency oil stocks equal to 90 days of net imports or 61 days of consumption, whichever is greater. The proposal keeps these levels but changes which products are stored."
+    }
+   ],
+   "background": [
+    "Oil security relies on emergency stocks held by each Member State, coordinated with the International Energy Agency (IEA). Stocks are released in a disruption to buy time while supply chains adjust.",
+    "The composition of stocks matters. Holding crude is useless if refining capacity is short or the shortage is in diesel or jet fuel.",
+    "As transport electrifies, oil demand will shrink, but the remaining demand may be concentrated in critical uses such as defence, aviation and freight."
+   ],
+   "lettura": "Less tied to the electricity market, but relevant for fuel prices and transport, which weigh on energy inflation.",
+   "verifica_add": ""
+  },
+  "nc-demand-response": {
+   "target": [],
+   "background": [
+    "Demand response lets consumers be paid for changing when they use electricity. Aggregators pool many small devices so they can bid like a power plant.",
+    "The barriers are technical and legal: how to measure a 'reduction', who owns the data, how to settle with the consumer's supplier. Network codes set these rules."
+   ],
+   "lettura": "A second-level act: it does not go through Parliament and Council, but it decides how the flexibility market really works.",
+   "verifica_add": ""
+  },
+  "energy-single-market": {
+   "target": [
+    {
+     "v": "19 Jan 2027",
+     "t": "The College of Commissioners is expected to adopt the communication on 19 January 2027, after a delay from 15 December 2026. The date is indicative."
+    }
+   ],
+   "background": [
+    "Europe's electricity market is a set of national or regional bidding zones linked by market coupling. Prices converge when interconnectors have spare room and diverge when they are full.",
+    "Integration is incomplete in two ways. Physically, interconnectors are too few, and the grid inside zones is congested, which forces costly redispatch. Institutionally, each country plans its grid, designs its support schemes and capacity mechanisms, and taxes electricity its own way.",
+    "The Commission's analysis is that a better-integrated system lowers average wholesale prices and volatility. The Affordable Energy Action Plan cited up to 40% lower wholesale prices with full integration, renewables and flexibility.",
+    "The hard questions are distributive. Splitting zones or adding locational signals creates regional winners and losers. Centralising planning means Member States lose control over where grids are built. That is why the debate is slow."
+   ],
+   "lettura": "This is the initiative closest to how the wholesale market works. Watch whether it reopens bidding zones and locational signals, and how much planning power it seeks for the EU after the TEN-E compromise.",
+   "verifica_add": ""
+  },
+  "post-2030": {
+   "target": [
+    {
+     "v": "-90%",
+     "t": "The EU's 2040 climate goal is a 90% cut in net greenhouse gas emissions from 1990 levels. The post-2030 energy rules must be designed to deliver it."
+    },
+    {
+     "v": "46%",
+     "t": "The package will assess the indicative goal that electricity covers 46% of final energy use by 2040, up from about 23%."
+    },
+    {
+     "v": "≈ 41%",
+     "t": "Added together, national plans reach only about 41% renewables in 2030, short of the binding 42.5% EU target. The gap shows the limits of non-binding national contributions."
+    }
+   ],
+   "background": [
+    "The EU sets energy targets at EU level and Member States describe their contributions in national energy and climate plans (NECPs). The 2030 targets are 42.5% renewables and a binding cut in energy consumption.",
+    "Targets matter for markets because they shape investment pipelines, support schemes and grid planning. A binding target pushes governments to run auctions; an indicative one leaves more to market signals and carbon prices.",
+    "The new emphasis on grids, storage and flexibility reflects a shift. The bottleneck is no longer building renewables but integrating them without curtailment and negative prices.",
+    "Measuring efficiency as intensity instead of absolute consumption matters for electrification. Electrification can increase electricity demand while lowering total energy use, and the metric decides how that is counted."
+   ],
+   "lettura": "Sets long-term investment signals. The electricity-to-gas price ratio indicator links climate targets to bill structure and therefore to energy taxation.",
+   "verifica_add": ""
+  },
+  "clean-heat": {
+   "target": [],
+   "background": [
+    "Heat pumps cost more to buy than gas boilers but can be cheaper to run. The upfront cost is the main barrier for many households.",
+    "A 'market mechanism' would finance heat pumps through market actors rather than only through public budgets. One existing model is energy efficiency obligation schemes, where energy suppliers must deliver savings at their customers' premises. The Commission's design is not yet known.",
+    "Heat pumps cut gas demand and households' exposure to gas price shocks. They also add electricity demand, which can be flexible with smart controls or heat storage."
+   ],
+   "lettura": "Heating is a large share of household energy use and still relies mostly on fossil fuels. A mechanism here would be a key test of the electrification goal.",
+   "verifica_add": "Only mentioned in CWP 2027; the reference to energy efficiency obligation schemes is an illustration, not the announced design."
+  },
+  "ctx-elec-reg": {
+   "target": [
+    {
+     "v": "70%",
+     "t": "Grid operators must offer at least 70% of cross-border line capacity to the market. Before this rule, they often held capacity back to manage congestion inside their own zone, which limited trade."
+    }
+   ],
+   "background": [
+    "The Electricity Regulation sets how the wholesale power market works. Power is traded day-ahead and intraday, and system operators balance the grid in real time.",
+    "Europe is split into bidding zones, mostly national. Market coupling matches bids across zones, so power flows from cheaper to dearer areas until interconnectors are full.",
+    "The Regulation also sets rules for capacity mechanisms, which pay plants to stay available, and principles for network tariffs. It was part of the 2019 Clean Energy for All Europeans package."
+   ],
+   "lettura": "It is the base text that the TEN-E revision, the network charges proposal and the demand response code amend or build on.",
+   "verifica_add": ""
+  },
+  "ctx-emd-2024": {
+   "target": [],
+   "background": [
+    "The 2022 crisis showed that gas prices pass straight into power prices, because gas plants often set the market price. Consumers on variable contracts saw bills jump.",
+    "The 2024 reform kept marginal pricing but added long-term tools. New supported investment must use two-way contracts for difference (CfDs): the state tops up revenue when prices are low and claws back money when prices are high.",
+    "It also promotes power purchase agreements (PPAs), develops forward markets and gives consumers rights to fixed-price contracts and protection if their supplier fails."
+   ],
+   "lettura": "It is the market design that current initiatives on PPAs, flexibility and retail build on. It chose to stabilise prices through contracts rather than replace the market.",
+   "verifica_add": ""
+  },
+  "ctx-red": {
+   "target": [
+    {
+     "v": "42.5%",
+     "t": "By 2030, at least 42.5% of the EU's gross final energy consumption must come from renewables, binding at EU level; the aim is 45%. National contributions are meant to add up to this."
+    }
+   ],
+   "background": [
+    "The Renewable Energy Directive (RED) sets the EU renewables target and rules to reach it. Member States describe their contributions in their national energy and climate plans.",
+    "The 2023 revision (RED III) raised the 2030 target and added sector sub-targets, for example for industry, buildings and transport.",
+    "It also created 'renewables acceleration areas', where impacts are expected to be low and permits are faster. The grids permitting directive extends similar logic to grids and storage."
+   ],
+   "lettura": "It is the main driver of renewables investment to 2030, and the text the post-2030 package will revise.",
+   "verifica_add": ""
+  },
+  "ctx-governance": {
+   "target": [
+    {
+     "v": "15%",
+     "t": "Each Member State should have cross-border power links able to carry at least 15% of its electricity production capacity by 2030. More interconnection means more trade and closer prices."
+    }
+   ],
+   "background": [
+    "The Governance Regulation sets how the EU tracks progress towards its energy and climate targets. Each Member State writes a ten-year National Energy and Climate Plan (NECP) and reports regularly.",
+    "The Commission assesses the plans and can issue recommendations if national contributions add up to too little. The system relies mostly on recommendations and peer pressure, not sanctions.",
+    "It also frames the annual State of the Energy Union report."
+   ],
+   "lettura": "It explains why EU energy targets can be missed: binding EU targets rest on national contributions. The post-2030 package will revise it.",
+   "verifica_add": ""
+  },
+  "ctx-sos-gas": {
+   "target": [
+    {
+     "v": "N-1",
+     "t": "If the largest piece of gas infrastructure fails, the rest must still meet demand on an extreme cold day. Such a day is expected once in 20 years. This 'N-1' test measures resilience."
+    }
+   ],
+   "background": [
+    "The Regulation is the EU's gas security rulebook. It defines 'protected customers', mainly households and essential social services, who must keep receiving gas in a crisis.",
+    "It has three crisis levels: early warning, alert and emergency. Member States must help each other through solidarity arrangements if protected customers are at risk.",
+    "In 2022 it was amended to add mandatory storage filling targets. The December 2026 security proposal would replace it."
+   ],
+   "lettura": "It shows the logic of gas security: insurance against rare, severe events, paid for by all users.",
+   "verifica_add": ""
+  },
+  "agri-vision": {
+   "target": [
+    {
+     "v": "2040",
+     "t": "The Vision looks ahead to 2040, beyond the current budget cycle. It sets the direction for the next CAP rather than rules for today."
+    },
+    {
+     "v": "4",
+     "t": "Four goals: a sector attractive to young people; competitive and resilient farming; a future-proof sector in harmony with nature; fair rural living conditions. Compared with Farm to Fork (2020), income and competitiveness come first."
+    }
+   ],
+   "background": [
+    "A Commission communication sets policy direction but has no legal force. The Vision for Agriculture and Food tells farmers, Member States and Parliament which laws and strategies the Commission will propose next.",
+    "It came after the 2024 farmers' protests. Farmers complained about low incomes, red tape and green rules adopted under the European Green Deal. In January 2024 the Commission had launched a Strategic Dialogue on the future of EU agriculture to rebuild consensus.",
+    "Compared with the 2020 Farm to Fork Strategy, the Vision keeps sustainability goals but changes the emphasis. Farm income, competitiveness and simplification move to the front.",
+    "Most later AGRI files trace back to it: the simplification package, generational renewal, the livestock strategy and the post-2027 Common Agricultural Policy (CAP)."
+   ],
+   "lettura": "It is the political frame for the whole AGRI mandate. It marks the shift from the Green Deal's environmental focus to farm income and competitiveness.",
+   "verifica_add": ""
+  },
+  "agri-cap-simpl": {
+   "target": [
+    {
+     "v": "€3,000",
+     "t": "Small farmers can receive a simple yearly payment of up to €3,000, exempt from conditionality. Parliament raised it from the proposed €2,500: small sums do not justify heavy controls."
+    },
+    {
+     "v": "€75,000",
+     "t": "A one-off grant of up to €75,000 helps small farms invest and develop their business. The Commission had proposed €50,000; the final law raised it."
+    },
+    {
+     "v": "1",
+     "t": "Each farm faces at most one on-the-spot inspection per year. Fewer visits save farmers' time and paying agencies' costs."
+    },
+    {
+     "v": "€1.6 bn/yr",
+     "t": "The Commission estimates farmers save up to €1.6 billion a year in administrative costs. It is an ex-ante estimate, not a measured result."
+    },
+    {
+     "v": "€210 m/yr",
+     "t": "National administrations, such as paying agencies, should save up to €210 million a year. This is also a Commission estimate."
+    }
+   ],
+   "background": [
+    "Since 2023 the Common Agricultural Policy (CAP) runs through national CAP Strategic Plans. EU rules set the menu and minimum standards; Member States choose measures and pay farmers through national paying agencies.",
+    "To get payments, farmers must respect 'conditionality': basic rules on environment, climate, animal welfare and public health. Each rule implies records, controls and possible penalties, which farmers experience as red tape.",
+    "This package amends the two basic CAP regulations: Regulation (EU) 2021/2115 on Strategic Plans and Regulation (EU) 2021/2116 on financing and controls. It mainly changes eligibility, controls and flexibility, not the overall budget.",
+    "It is one of the Commission's 'omnibus' packages, which amend several laws at once to cut burden. Small farms gain most, because fixed compliance costs weigh more on them."
+   ],
+   "lettura": "It is the first omnibus to become law, so it shows what 'simplification' means in practice: fewer controls and lighter conditions, especially for small farms.",
+   "verifica_add": ""
+  },
+  "agri-cmo-farmers": {
+   "target": [
+    {
+     "v": "Written contracts",
+     "t": "A first buyer of farm products, such as a dairy or slaughterhouse, must in principle sign a written contract with the farmer. Price, quantity and duration become clear in advance; Member States may allow derogations."
+    }
+   ],
+   "background": [
+    "Farmers are many and small; processors and retailers are few and large. This imbalance lets buyers push prices down and shift risks onto farmers.",
+    "The Common Market Organisation (CMO) Regulation already let Member States require written contracts. The amendment makes them the default rule across the EU, with derogations national governments can use.",
+    "Written contracts make prices and terms predictable and give farmers evidence in disputes. Producer organisations and cooperatives let farmers sell jointly, which increases their weight in negotiations.",
+    "The file works as a pair with the regulation on cross-border enforcement against unfair trading practices. One sets contract rules; the other helps punish abuses by buyers based in another country."
+   ],
+   "lettura": "It answers a core grievance of the 2024 protests: farmers' weak position in the food chain. It moves contract rules to EU level, which some Member States wanted to keep national.",
+   "verifica_add": ""
+  },
+  "agri-utp": {
+   "target": [
+    {
+     "v": "16",
+     "t": "The 2019 Directive bans 16 unfair practices by larger buyers. Ten are always banned, such as late payment for perishable goods; six are allowed only if clearly agreed in advance, such as returning unsold products."
+    }
+   ],
+   "background": [
+    "Unfair trading practices (UTPs) are abuses of buyer power, such as last-minute order cancellations or one-sided contract changes. Suppliers rarely complain, for fear of losing the buyer.",
+    "The 2019 Directive set a common minimum list of banned practices. Each Member State must have an enforcement authority that acts on complaints, including confidential ones, and on its own initiative.",
+    "Enforcement stopped at national borders. A buyer or purchasing alliance based in another country was hard to investigate. The new regulation lets authorities ask each other to investigate and to enforce final decisions.",
+    "It does not change the list of banned practices. It only makes existing rules enforceable across borders."
+   ],
+   "lettura": "Large retailers and buying alliances operate across borders, so national enforcement alone was weak. The regulation closes that gap in the food supply chain.",
+   "verifica_add": ""
+  },
+  "agri-wine": {
+   "target": [
+    {
+     "v": "18 Mar 2026",
+     "t": "Regulation (EU) 2026/471 applies from 18 March 2026, about three weeks after publication in the Official Journal. From that date the new supply, crisis and labelling tools are available."
+    }
+   ],
+   "background": [
+    "EU wine markets are governed by the Common Market Organisation (CMO). Since 2016 vineyards can expand only through planting authorisations, which limit how fast the vineyard area grows.",
+    "Wine consumption is falling and some export markets face tariffs. When demand drops but supply does not, prices and incomes fall and surpluses build up.",
+    "The package acts on both sides. On supply, it supports grubbing-up (removing vines) and adjusts planting authorisations; it also has demand-side tools. Sector money from the CAP becomes more flexible, including against plant diseases such as flavescence dorée.",
+    "It also simplifies labelling, including for aromatised wines and some spirit drinks. It follows the recommendations of a High-Level Group on wine policy."
+   ],
+   "lettura": "It shows how the EU manages a structural surplus. Wine is central to many rural economies, especially in France, Italy and Spain.",
+   "verifica_add": ""
+  },
+  "agri-genren": {
+   "target": [
+    {
+     "v": "×2 by 2040",
+     "t": "The strategy aims to double the share of young farmers (under 40) by 2040, from today's 12%. It is a political aim, not a legal obligation."
+    },
+    {
+     "v": "12%",
+     "t": "Only 12% of EU farmers are under 40, and their average age is 57. Many farmers will retire soon, often without a successor."
+    },
+    {
+     "v": "≥6%",
+     "t": "The Commission urges Member States to spend at least 6% of agricultural funds on generational renewal. Under the current CAP the binding minimum is 3% of direct payments for young farmers."
+    },
+    {
+     "v": "2028",
+     "t": "Each Member State should adopt a national generational renewal strategy by 2028, inside its National and Regional Partnership Plan. This ties the strategy to the 2028-2034 budget."
+    }
+   ],
+   "background": [
+    "Farming is ageing fast. Young people face high land prices, poor access to credit and low, volatile incomes. Older farmers often lack a successor, or a pension that lets them retire.",
+    "The current Common Agricultural Policy (CAP) already helps. Member States must reserve at least 3% of direct payments for young farmers, and rural development funds pay start-up grants. The problem persisted despite this support.",
+    "The strategy treats the issue as a chain: access to land and credit, training, then succession and retirement. Many levers, such as land, tax and inheritance law, are national, so the EU mainly sets goals and offers money."
+   ],
+   "lettura": "Without new farmers, food production and rural communities decline. The strategy also prepares mandatory generational renewal elements in the post-2027 CAP.",
+   "verifica_add": ""
+  },
+  "agri-fert": {
+   "target": [
+    {
+     "v": "€540 m",
+     "t": "Member States approved €540 million from the CAP agricultural reserve for farmers hit by higher fertiliser and energy costs. The reserve is a crisis pot inside the CAP budget."
+    },
+    {
+     "v": "≈ €1.5 bn",
+     "t": "Member States may top up EU aid with national money, which could bring total support to about €1.5 billion. This figure is still to be checked."
+    },
+    {
+     "v": "≈ +50%",
+     "t": "Urea, a key nitrogen fertiliser, rose from about €540 to €822 per tonne between January and May 2026 (IDDRI, approximate). Dearer fertiliser squeezes margins and can cut yields if farmers use less."
+    }
+   ],
+   "background": [
+    "Nitrogen fertilisers such as urea and ammonia are made from natural gas. Gas is both the energy source and the raw material, so fertiliser prices closely follow gas prices.",
+    "The EU relies on imports for part of its fertiliser and for most of the gas used to make it. The 2026 closure of the Strait of Hormuz disrupted ammonia and urea supplies and pushed prices up.",
+    "The plan has two horizons. In the short term it gives cash to farmers through the agricultural reserve and CAP flexibility. In the long term it supports home-grown, low-carbon and organic fertilisers to reduce dependence.",
+    "Critics note that cash support eases incomes but does not lower fertiliser prices. Much of the plan bundles measures announced earlier in 2026."
+   ],
+   "lettura": "Fertilisers link energy security to food security. The crisis shows that dependence on imported energy hits farms as well as factories.",
+   "verifica_add": ""
+  },
+  "agri-cap-fert": {
+   "target": [],
+   "background": [
+    "When input costs spike, farmers face a cash squeeze: they pay for fertiliser months before the harvest is sold. Liquidity support helps them bridge that gap.",
+    "A common CAP tool is to pay advances: part of the yearly direct payments is paid earlier than usual. Changing advance rules or adding flexibility requires amending the CAP regulations.",
+    "This amendment was announced with the €540 million reserve package in June 2026. Its exact content and current status could not be verified."
+   ],
+   "lettura": "It would add rule changes to the cash aid from the reserve. Its weight depends on its final content, which is not confirmed.",
+   "verifica_add": "Background on advances describes the general CAP tool; whether this proposal changes advances specifically is not confirmed."
+  },
+  "agri-livestock": {
+   "target": [
+    {
+     "v": "25% → 35%",
+     "t": "About a quarter of the protein crops fed to EU animals are grown in the EU; the plan aims for 35% by 2035. The rest is largely imported, mainly soy, so feed costs depend on world markets."
+    },
+    {
+     "v": "5",
+     "t": "The Livestock Strategy has five priorities. The first is a resilient sector, ready to withstand crises such as disease outbreaks or price shocks."
+    }
+   ],
+   "background": [
+    "Livestock is a large part of EU farm output and is under pressure from several sides. Margins are thin, animal diseases recur, and emission and welfare rules are tightening.",
+    "Animals need protein-rich feed. The EU grows little soy and imports most of it, so feed costs and supply depend on a few exporting countries.",
+    "The strategy is the first EU-level plan for the whole livestock sector. It mixes economic resilience, promotion of EU products and animal health and welfare elements led by DG SANTE.",
+    "It is a communication: it sets priorities and announces actions but creates no new money or obligations. Critics say it lacks a dedicated fund for a shift to higher-welfare farming."
+   ],
+   "lettura": "Livestock is where farm income, climate and animal welfare collide. The strategy shows how the mandate balances them, with resilience and competitiveness listed first.",
+   "verifica_add": ""
+  },
+  "agri-organic": {
+   "target": [
+    {
+     "v": "31 Dec 2036",
+     "t": "Eleven non-EU countries, including the United States and Canada, have organic rules recognised as equivalent to EU rules. That recognition, due to expire at end-2026, is extended by ten years."
+    }
+   ],
+   "background": [
+    "Organic products sold in the EU must meet EU organic rules. Imports enter in two ways: by complying fully with EU rules, or by coming from a country whose rules the EU recognises as equivalent.",
+    "Equivalent does not mean identical. The Court of Justice of the European Union (CJEU) ruled on this in Herbaria II (October 2024). Imports under equivalence cannot carry the EU organic logo unless they meet all EU rules. Otherwise consumers could be misled and competition distorted.",
+    "The ruling created legal uncertainty for importers, and the 11 recognitions were about to expire. The amendment clarifies how such imports may use organic terms and extends recognition to 2036.",
+    "It also lightens rules for smaller operators and groups of operators, in line with the simplification agenda."
+   ],
+   "lettura": "It keeps organic trade with partners such as the United States and Canada flowing after a disruptive court ruling. It also shows how a judgment can force targeted legislation.",
+   "verifica_add": ""
+  },
+  "agri-cap-post2027": {
+   "target": [
+    {
+     "v": "≈ €293.7 bn",
+     "t": "Inside the single national plans, about €293.7 billion would be ring-fenced for CAP income support. Ring-fencing means it cannot be shifted to other policies; the figure needs checking against the text."
+    },
+    {
+     "v": "€20,000 / €100,000",
+     "t": "Direct payments per farmer would be reduced step by step above €20,000 and capped at €100,000. The aim is to shift support from the largest farms to smaller ones."
+    },
+    {
+     "v": "€900 m/yr",
+     "t": "The agricultural reserve for market crises would double to €900 million a year, from €450 million. A larger reserve allows faster EU responses to shocks."
+    },
+    {
+     "v": "≈ €300 bn",
+     "t": "The budget proposal reserves about €300 billion for farmers' and fishers' income. It overlaps with the €293.7 billion figure; sources differ on what each covers."
+    }
+   ],
+   "background": [
+    "Today the Common Agricultural Policy (CAP) has its own budget and its own national CAP Strategic Plans. Pillar I pays income support and market measures; Pillar II funds rural development with national co-financing.",
+    "The July 2025 proposal for the Multiannual Financial Framework (MFF) changes this. Most shared-management funds, including the CAP and cohesion, merge into one fund per country, spent through one National and Regional Partnership Plan (NRPP).",
+    "To reassure farmers, a minimum for income support is ring-fenced. But the CAP loses its separate budget, and Member States gain more say on how to split money between farming and other needs.",
+    "Direct payments are mostly paid per hectare, so larger farms receive more. Degressivity and capping aim to shift support towards small and medium-sized farms."
+   ],
+   "lettura": "It decides whether the CAP stays a common EU policy or becomes one chapter of national plans. It is one of the hardest fights in the 2028-2034 budget negotiations.",
+   "verifica_add": "€293.7 bn vs ≈ €300 bn: what each figure covers (CAP only, or CAP plus fisheries) to be checked in COM(2025) 560 / 565."
+  },
+  "agri-cmo-2028": {
+   "target": [],
+   "background": [
+    "The Common Market Organisation (CMO) sets the market rules for farm products: public intervention, private storage aid, marketing standards and producer organisations. It is separate from income support.",
+    "The 2028-2034 package moves CAP spending into single national plans. The CMO must be adapted so that its market tools and sector programmes fit the new architecture.",
+    "The detailed content of this amendment is not summarised on this card."
+   ],
+   "lettura": "Market tools are the CAP's crisis safety net. How they fit the new budget structure shapes how the EU reacts to price collapses.",
+   "verifica_add": "Background describes the CMO's general role only; the proposal's specific changes were not studied."
+  },
+  "regio-restore": {
+   "target": [
+    {
+     "v": "95%",
+     "t": "The EU can pay up to 95% of the cost of reconstruction projects, leaving the Member State only 5%. Normal cohesion co-financing rates are lower, so this relieves stretched national budgets."
+    },
+    {
+     "v": "25%",
+     "t": "Member States can receive extra pre-financing of up to 25%, paid upfront. This gives quick cash before reconstruction bills arrive."
+    },
+    {
+     "v": "10%",
+     "t": "Countries can redirect at most 10% of their initial ERDF and ESF+ allocation to reconstruction. The cap protects the programmes' original development goals."
+    },
+    {
+     "v": "2024-2025",
+     "t": "Only natural disasters between 1 January 2024 and 31 December 2025 are covered. The regime is temporary, not a permanent disaster fund."
+    }
+   ],
+   "background": [
+    "Cohesion funds are planned in seven-year programmes agreed between each Member State and the Commission. They are designed for long-term development, not emergencies, and changing them normally takes time.",
+    "The EU Solidarity Fund gives emergency aid after major disasters, but its budget is limited. RESTORE (Regional Emergency Support to Reconstruction) lets countries redirect cohesion money to rebuild, on top of that aid.",
+    "It adds a reconstruction priority to programmes of the European Regional Development Fund (ERDF), Cohesion Fund and European Social Fund Plus (ESF+). 'Build back better' projects, which make infrastructure more resilient, come first.",
+    "No new money is added: funds come from existing allocations. The gain is speed, flexibility and a higher EU share of costs."
+   ],
+   "lettura": "It continues a trend, seen also during COVID-19, of using cohesion funds for crisis response. This helps in emergencies but can divert money from long-term development.",
+   "verifica_add": ""
+  },
+  "regio-mtr": {
+   "target": [
+    {
+     "v": "€34.6 bn",
+     "t": "Member States moved €34.6 billion of their 2021-2027 cohesion money to the new priorities. Reallocation was voluntary, so the amount reflects national choices."
+    },
+    {
+     "v": "≈ €12 bn",
+     "t": "About €12 billion went to defence industrial capacity and military mobility, the largest new priority. Dual-use projects, with civilian and military uses, were prioritised."
+    },
+    {
+     "v": "€3.3 bn / €3.1 bn / €1.2 bn",
+     "t": "Of the reallocated money, €3.3 billion went to affordable housing, €3.1 billion to water resilience and €1.2 billion to the energy transition."
+    },
+    {
+     "v": "+10 pp",
+     "t": "Projects under the new priorities can get an EU co-financing rate 10 percentage points higher, up to 100%. A lower national share makes switching attractive."
+    },
+    {
+     "v": "20%",
+     "t": "Member States receive 20% of the reallocated amount upfront, once. The Commission had proposed 30%; the co-legislators cut it."
+    },
+    {
+     "v": "2 of 27",
+     "t": "Austria and Luxembourg chose not to reallocate any money. This shows the review was optional."
+    }
+   ],
+   "background": [
+    "Cohesion policy funds regional development through seven-year programmes. The 2021-2027 rules foresaw a mid-term review in 2025 to adjust programmes to new needs.",
+    "Cohesion money is often spent slowly and late in the period. The review let Member States redirect not-yet-spent funds to new EU priorities: defence, housing, water, energy and strategic technologies.",
+    "Incentives made switching attractive: higher EU co-financing and extra pre-financing. The changes amend the European Regional Development Fund (ERDF) and Cohesion Fund Regulation and the Just Transition Fund (JTF) Regulation.",
+    "Parliament insisted that reducing regional disparities stays the core aim. The tension between Treaty-based cohesion and new priorities such as defence runs through the whole mandate."
+   ],
+   "lettura": "It opened cohesion funds to defence and housing on a significant scale. It previews the more flexible, priority-driven approach of the 2028-2034 plans.",
+   "verifica_add": ""
+  },
+  "regio-cities": {
+   "target": [
+    {
+     "v": "80+",
+     "t": "The new EU Cities portal gathers more than 80 EU initiatives that support cities. Cities can find funding and programmes in one place instead of many."
+    },
+    {
+     "v": "Annual",
+     "t": "The Commission and cities will hold a high-level political dialogue every year. It gives cities a direct channel to EU policymaking."
+    }
+   ],
+   "background": [
+    "Most Europeans live in cities, but cities have no formal role in EU law-making. Their national governments represent them in the Council.",
+    "EU support for cities is scattered across many funds and programmes. Cohesion policy already reserves part of the European Regional Development Fund (ERDF) for sustainable urban development.",
+    "The Urban Agenda for the EU dates from 2016. It created partnerships of cities, Member States and the Commission on themes such as housing and mobility. The new Agenda for Cities builds on this method.",
+    "The Agenda is non-legislative. It adds dialogue, information and a platform for 2028-2034 rather than new money."
+   ],
+   "lettura": "Housing, mobility and climate problems concentrate in cities. A stronger city voice matters for the 2028-2034 plans, which regions and cities fear will be run from national capitals.",
+   "verifica_add": ""
+  },
+  "regio-eastern": {
+   "target": [
+    {
+     "v": "9",
+     "t": "Nine Member States, from Finland to Bulgaria, have regions bordering Russia, Belarus or Ukraine. These regions bear much of the economic cost of the security situation in the east."
+    },
+    {
+     "v": "-2.6% vs +1.2%",
+     "t": "Between 2016 and 2025, population in eastern border regions fell by 2.6% on average, while the EU's grew by 1.2%. Depopulation weakens local economies and public services."
+    }
+   ],
+   "background": [
+    "Since 2022, regions on the EU's eastern border have lost cross-border trade and tourism. They face security risks, hybrid threats and, in places, closed border crossings.",
+    "Many were already poorer and more rural than the EU average, and young people leave. The war has turned a development problem into a security problem too.",
+    "The communication sets five priority areas, from security and preparedness to investment, services, connectivity and jobs. It promises dedicated resources in the 2028-2034 national plans and an annual political dialogue."
+   ],
+   "lettura": "It links cohesion policy to EU security. The logic is that resilient, populated border regions are also a security asset.",
+   "verifica_add": ""
+  },
+  "regio-islands": {
+   "target": [
+    {
+     "v": "4",
+     "t": "The islands strategy rests on four pillars. The first covers economic development, connectivity, competitiveness and innovation."
+    },
+    {
+     "v": "95 million",
+     "t": "About 95 million people live in EU coastal communities. A companion strategy addresses their prosperity, resilience and quality of life."
+    }
+   ],
+   "background": [
+    "Islands face a 'cost of insularity'. Goods, energy and travel cost more, markets are small, and services such as hospitals are hard to provide.",
+    "Many islands are not connected to mainland power grids and depend on imported fuels for electricity. That makes the energy transition both harder and more valuable.",
+    "Article 174 of the Treaty on the Functioning of the European Union (TFEU) names island regions among those needing particular attention. These are the first dedicated EU strategies for islands and for coastal communities.",
+    "The islands strategy invites Member States to use territorial investment tools for integrated island plans. It also sets a regular dialogue with island representatives."
+   ],
+   "lettura": "It gives islands a place in the 2028-2034 debate, when funds will flow through national plans.",
+   "verifica_add": ""
+  },
+  "regio-outermost": {
+   "target": [
+    {
+     "v": "9",
+     "t": "There are nine outermost regions: six French, two Portuguese and one Spanish. They are fully part of the EU, though located in the Caribbean, South America, the Atlantic and the Indian Ocean."
+    },
+    {
+     "v": "Art. 349",
+     "t": "Article 349 TFEU lets the EU adapt its laws to these regions. The reasons are remoteness, insularity, small size, difficult climate and dependence on few products. For example, tax or farm rules can differ there."
+    },
+    {
+     "v": "≈ 80",
+     "t": "The previous 2022 strategy contained about 80 actions. The new vision replaces it."
+    }
+   ],
+   "background": [
+    "Outermost regions are EU territory far from the continent, mostly islands. EU law applies fully, but they face permanent handicaps: distance, small markets and exposure to climate risks.",
+    "Article 349 of the Treaty on the Functioning of the European Union (TFEU) allows specific measures for them. One example is the French 'octroi de mer', a local tax on goods that the Council authorises with differentiated rates.",
+    "The new vision aims at a more systematic use of Article 349. A regulatory package adapts rules in agriculture, forestry, fisheries, migration and taxation.",
+    "It also stresses their geostrategic role: they give the EU a presence in the Atlantic, the Caribbean and the Indian Ocean."
+   ],
+   "lettura": "It shows how the single market accommodates very different territories through tailored rules. It also links cohesion to the EU's presence in the wider world.",
+   "verifica_add": ""
+  },
+  "regio-nrpp": {
+   "target": [
+    {
+     "v": "€865 bn",
+     "t": "The proposed fund totals €865 billion: €783 billion for national plans, €10.2 billion for an Interreg plan and €72 billion for an EU-level facility. It merges what are now separate funds."
+    },
+    {
+     "v": "€218 bn",
+     "t": "At least €218 billion must go to less developed regions, the same level as now. This protects the poorest regions inside the national plans."
+    },
+    {
+     "v": "≈ €450 bn",
+     "t": "About €450 billion of the fund would serve economic, social and territorial cohesion, the Treaty goal of narrowing regional gaps."
+    },
+    {
+     "v": "14%",
+     "t": "At least 14% of the plans, over €100 billion, must go to social objectives. This protects social spending once social funds sit inside the plans."
+    },
+    {
+     "v": "43%",
+     "t": "43% of plan spending is meant to count towards climate and environment goals. Each spending item is tagged by how much it contributes."
+    },
+    {
+     "v": "27",
+     "t": "Each Member State would have one plan instead of separate programmes per fund and region. This simplifies management but shifts control towards national capitals."
+    }
+   ],
+   "background": [
+    "Today each shared-management fund has its own rules and programmes. A country runs separate programmes for regional development, social policy, farming and fisheries, often region by region.",
+    "The proposal merges them into one fund per country, spent through one National and Regional Partnership Plan (NRPP). Each plan has national, sectoral and regional chapters.",
+    "Payments would follow the model of the Recovery and Resilience Facility (RRF). Money is released when agreed milestones and targets are met, not as reimbursement of costs incurred.",
+    "Regions fear losing influence, because national governments negotiate the plans. The partnership principle, which requires involving regions and civil society, becomes a central battleground."
+   ],
+   "lettura": "It is the biggest proposed change to EU spending architecture in decades. It decides who steers shared-management money: regions, national capitals or the Commission.",
+   "verifica_add": "The 43% is described as a share of plan spending counted for climate and environment; whether it is a minimum or an expected outcome is to be checked."
+  },
+  "regio-erdf-2028": {
+   "target": [
+    {
+     "v": "≈ €10 bn",
+     "t": "About €10 billion would fund Interreg, which finances projects across borders, such as joint transport links or health services. It is managed apart from national plans because projects involve several countries."
+    }
+   ],
+   "background": [
+    "The European Regional Development Fund (ERDF) finances investment in regions: infrastructure, innovation, small firms and energy. The Cohesion Fund supports environment and transport in Member States with income per head below 90% of the EU average.",
+    "Interreg funds cooperation between regions in different countries, for example across a shared border.",
+    "In the 2028-2034 proposal, the money sits inside the single national plans. This regulation keeps the fund-specific rules: what each fund can finance and how territorial cooperation works."
+   ],
+   "lettura": "It decides whether regional policy keeps its own identity and rules inside the new single-fund architecture.",
+   "verifica_add": ""
+  },
+  "regio-right-to-stay": {
+   "target": [],
+   "background": [
+    "The 'right to stay' means people can build a life where they grew up. They should not have to move for jobs or services. The idea echoes the 'freedom to stay' in Enrico Letta's 2024 report on the single market.",
+    "Behind it is the 'geography of discontent': regions in long decline lose young people and services, and support for the EU tends to fall there.",
+    "The initiative is non-legislative and expected in Q1 2027. Its content is not yet public."
+   ],
+   "lettura": "If confirmed, it would frame cohesion as a right to opportunity at home, not only as transfers between regions.",
+   "verifica_add": "Link with Letta's 'freedom to stay' is plausible but not confirmed for this initiative."
+  },
+  "housing-plan": {
+   "target": [
+    {
+     "v": "> 2 million",
+     "t": "According to the Commission, Europe needs more than 2 million new homes a year to meet demand."
+    },
+    {
+     "v": "+650,000/yr",
+     "t": "That means about 650,000 more homes a year than the roughly 1.6 million built today."
+    },
+    {
+     "v": "≈ €150 bn/yr",
+     "t": "Closing the gap would need about €150 billion of extra investment a year. EU funds are small by comparison, so national and private money must lead."
+    },
+    {
+     "v": "6-7%",
+     "t": "Social housing, rented below market price to eligible households, is only 6-7% of the EU housing stock on average. Shares differ widely between countries."
+    },
+    {
+     "v": "≈ 20%",
+     "t": "About 20% of dwellings are unoccupied. The figure may include second and holiday homes, so not all are available for rent or sale."
+    },
+    {
+     "v": "+≈70%",
+     "t": "Short-term rentals, mostly booked through online platforms, grew by about 70% between 2019 and 2024. In tourist cities they can remove homes from the long-term rental market."
+    },
+    {
+     "v": "€43 bn",
+     "t": "The EU mobilised €43 billion for housing over 2021-2027 across its programmes."
+    }
+   ],
+   "background": [
+    "Housing is mainly a national and local competence: zoning, rent rules and property taxes are decided there. The EU acts indirectly, through funding, State aid rules and the single market.",
+    "State aid rules matter because public support to housing providers can distort competition. Under the rules on services of general economic interest (SGEI), social housing can be supported without prior notification to the Commission. The revision extends this to affordable housing.",
+    "The plan also targets supply: simpler planning and permits, a construction strategy and rules on short-term rentals planned for 2027.",
+    "Since the cohesion mid-term review, cohesion funds can also finance affordable housing."
+   ],
+   "lettura": "Housing costs weigh on household budgets and labour mobility. It is the first EU plan in an area where the EU has few direct powers.",
+   "verifica_add": "Definition behind '≈ 20% unoccupied' (whether second homes are included) to be checked."
+  },
+  "ctx-cap-spr": {
+   "target": [
+    {
+     "v": "€386.6 bn",
+     "t": "Total CAP money for 2021-2027, covering direct payments, market measures and rural development. It is about a third of the EU budget."
+    },
+    {
+     "v": "≥25%",
+     "t": "Each country must spend at least 25% of direct payments on eco-schemes. These voluntary schemes pay farmers for climate- and environment-friendly practices beyond the legal baseline."
+    },
+    {
+     "v": "≥10%",
+     "t": "At least 10% of direct payments must go to a redistributive payment. It pays extra on the first hectares of each farm, shifting money towards small and medium farms."
+    },
+    {
+     "v": "≥3%",
+     "t": "At least 3% of direct payments must support young farmers, for example through extra income support or start-up grants."
+    },
+    {
+     "v": "≥€450 m/yr",
+     "t": "The CAP keeps an agricultural reserve of at least €450 million a year for market crises. It funded, for example, the 2026 fertiliser relief."
+    }
+   ],
+   "background": [
+    "Since 2023 the Common Agricultural Policy (CAP) works through one CAP Strategic Plan per Member State. The EU sets objectives and a menu of interventions; each country chooses its mix and the Commission approves the plan.",
+    "This 'new delivery model' aims to focus on results and give Member States more freedom in design.",
+    "Each plan covers both pillars. Pillar I, financed by the European Agricultural Guarantee Fund (EAGF), pays income support and is fully EU-funded. Pillar II, the European Agricultural Fund for Rural Development (EAFRD), funds rural development with national co-financing.",
+    "Payments depend on conditionality, a baseline of environmental and other standards. Eco-schemes and rural development measures pay farmers who go further."
+   ],
+   "lettura": "This is the rulebook that the simplification package amended and the post-2027 proposal would replace. Knowing it makes the later debates readable.",
+   "verifica_add": ""
+  },
+  "ctx-cmo": {
+   "target": [],
+   "background": [
+    "The Common Market Organisation (CMO) Regulation organises markets for farm products. It includes public intervention (buying products when prices collapse), private storage aid and exceptional crisis measures.",
+    "It also sets marketing standards, recognises producer organisations and runs sector programmes, for example for wine and for fruit and vegetables. Trade rules for farm products are part of it too.",
+    "Unlike direct payments, these tools act on markets and prices, not directly on farm incomes. After successive reforms, intervention works as a safety net rather than a guaranteed price."
+   ],
+   "lettura": "It is the legal home of this mandate's supply-chain, wine and crisis measures.",
+   "verifica_add": ""
+  },
+  "ctx-utp": {
+   "target": [
+    {
+     "v": "16",
+     "t": "The Directive lists 16 banned practices. Ten are banned outright, such as late payment for perishable products; six are allowed only if clearly agreed beforehand."
+    }
+   ],
+   "background": [
+    "The Unfair Trading Practices (UTP) Directive protects smaller suppliers in the agri-food chain from abuses by larger buyers. Protection depends on the relative size of supplier and buyer, measured by turnover.",
+    "Each Member State must designate an enforcement authority. Suppliers can complain confidentially, because they fear retaliation.",
+    "The list is a minimum: Member States may ban more practices, and many did."
+   ],
+   "lettura": "It is the base text on which the 2026 cross-border enforcement regulation builds.",
+   "verifica_add": ""
+  },
+  "ctx-organic": {
+   "target": [],
+   "background": [
+    "The Organic Regulation defines what can be sold as 'organic' in the EU: production rules, certification by control bodies, labelling and the EU organic logo.",
+    "It replaced the 2007 rules and applies since January 2022. It also governs imports, either through compliance with EU rules or through recognition of equivalent rules in third countries.",
+    "The Herbaria II judgment and the expiry of equivalence recognitions led to the 2025 targeted amendment."
+   ],
+   "lettura": "The organic label lets consumers pay a premium for a certified method. Its credibility depends on uniform rules for EU and imported products.",
+   "verifica_add": ""
+  },
+  "ctx-cpr": {
+   "target": [
+    {
+     "v": "≈ €378 bn",
+     "t": "Cohesion policy has about €378 billion for 2021-2027, roughly a third of the EU budget. It funds investment to reduce economic, social and territorial gaps."
+    },
+    {
+     "v": "8",
+     "t": "One rulebook covers eight funds managed jointly by the Commission and Member States. Common rules make programming, audits and reporting more consistent."
+    }
+   ],
+   "background": [
+    "'Shared management' means the Commission and Member States manage the money together. National or regional authorities select projects and pay beneficiaries; the Commission approves programmes and reimburses costs.",
+    "The Common Provisions Regulation (CPR) sets the shared rules: partnership agreements, programmes, enabling conditions, eligibility, audits and financial corrections.",
+    "It covers the ERDF, the Cohesion Fund, the Just Transition Fund (JTF) and the European Social Fund Plus (ESF+). It also covers the European Maritime, Fisheries and Aquaculture Fund (EMFAF) and three home affairs funds. The Common Agricultural Policy (CAP) has its own rules."
+   ],
+   "lettura": "It is the rulebook that the 2028-2034 NRPP regulation would replace with a single performance-based framework.",
+   "verifica_add": ""
+  },
+  "ctx-erdf": {
+   "target": [],
+   "background": [
+    "The European Regional Development Fund (ERDF) is the largest cohesion fund. It finances investment in all regions, with more money for less developed ones.",
+    "For 2021-2027, most ERDF money must go to innovation, digitalisation and small firms, and to the green transition. The required shares depend on a country's wealth.",
+    "The Cohesion Fund supports environment and transport networks in Member States whose income per head is below 90% of the EU average.",
+    "The 2025 mid-term review amended this regulation to add defence, housing, water and other new priorities."
+   ],
+   "lettura": "It is the core legal basis for regional investment, and the text the mid-term review changed.",
+   "verifica_add": ""
+  },
+  "fusion-strategy": {
+   "target": [
+    {
+     "v": "2034",
+     "t": "By 2034 the EU wants a regulatory framework that allows the first fusion power plants to be built. Rules must exist before construction can start."
+    },
+    {
+     "v": "2",
+     "t": "Two pilot facilities would test the two main fusion approaches: magnetic confinement (holding hot plasma with magnets) and inertial confinement (compressing fuel, for example with lasers). Interested Member States and industry would finance them."
+    },
+    {
+     "v": "€77 m",
+     "t": "Euratom puts €77 million into a fusion public-private partnership, matched by industry. It is seed money for coordination, not for building plants."
+    }
+   ],
+   "background": [
+    "Fusion releases energy by joining light nuclei, unlike fission, which splits heavy ones. No fusion plant has yet produced net electricity for the grid.",
+    "If it works at scale, fusion would add firm low-carbon capacity, like nuclear fission today. Its economics would depend on capital costs and availability, as for other capital-intensive plants."
+   ],
+   "lettura": "No effect on power markets this decade; relevant for long-term firm capacity and technology policy.",
+   "verifica_add": ""
+  }
+ },
+ "dg_head": {
+  "AGRI": [
+   {
+    "v": "€386.6 bn",
+    "t": "The Common Agricultural Policy (CAP) has €386.6 billion for 2021-2027, about a third of the EU budget. It pays farmers' income support, market measures and rural development."
+   },
+   {
+    "v": "≈ €300 bn",
+    "t": "The 2028-2034 budget proposal reserves about €300 billion for farmers' and fishers' income support. It is a ring-fenced floor inside each country's single plan, not a separate CAP budget."
+   },
+   {
+    "v": "57 / 12%",
+    "t": "The average EU farmer is 57 years old and only 12% are under 40. This ageing drives the push for generational renewal."
+   }
+  ],
+  "ENER": [
+   {
+    "v": "42.5%",
+    "t": "By 2030 renewables must cover at least 42.5% of EU gross final energy consumption, binding at EU level. The aim is 45%."
+   },
+   {
+    "v": "46%",
+    "t": "The Commission proposes that electricity covers 46% of final energy use by 2040, up from about 23%. The target is indicative and will be assessed in the post-2030 package."
+   },
+   {
+    "v": "End-2027",
+    "t": "All imports of Russian gas must stop by end-2027 under the 2026 phase-out regulation. Short-term contracts end earlier; long-term contracts get a transition."
+   }
+  ],
+  "REGIO": [
+   {
+    "v": "≈ €378 bn",
+    "t": "Cohesion policy has about €378 billion for 2021-2027 to narrow gaps between richer and poorer regions. Member States and regions manage it with the Commission."
+   },
+   {
+    "v": "€34.6 bn",
+    "t": "In the 2025 mid-term review, Member States voluntarily moved €34.6 billion of cohesion money to new priorities. The largest share, about €12 billion, went to defence."
+   },
+   {
+    "v": "€218 bn",
+    "t": "The 2028-2034 proposal keeps at least €218 billion for less developed regions, the same as now. This floor protects poorer regions inside the new single national plans."
+   }
+  ]
+ },
+ "acronyms": {
+  "AGRI": "Directorate-General for Agriculture and Rural Development",
+  "ENER": "Directorate-General for Energy",
+  "REGIO": "Directorate-General for Regional and Urban Policy",
+  "SANTE": "Directorate-General for Health and Food Safety",
+  "MARE": "Directorate-General for Maritime Affairs and Fisheries",
+  "DG": "Directorate-General",
+  "EU": "European Union",
+  "EC": "European Community (in older act numbers, e.g. Directive 2009/119/EC)",
+  "UE": "Unione europea / Union européenne (European Union)",
+  "CAP": "Common Agricultural Policy",
+  "CMO": "Common Market Organisation (common organisation of the markets in agricultural products)",
+  "UTP": "Unfair Trading Practices",
+  "EAGF": "European Agricultural Guarantee Fund",
+  "EAFRD": "European Agricultural Fund for Rural Development",
+  "SCA": "Special Committee on Agriculture",
+  "AGRIFISH": "Agriculture and Fisheries Council",
+  "IDDRI": "Institut du développement durable et des relations internationales",
+  "MFF": "Multiannual Financial Framework",
+  "NRP": "National and Regional Partnership",
+  "NRPP": "National and Regional Partnership Plan",
+  "RRF": "Recovery and Resilience Facility",
+  "ERDF": "European Regional Development Fund",
+  "CF": "Cohesion Fund",
+  "ESF+": "European Social Fund Plus",
+  "JTF": "Just Transition Fund",
+  "EMFAF": "European Maritime, Fisheries and Aquaculture Fund",
+  "CPR": "Common Provisions Regulation",
+  "RESTORE": "Regional Emergency Support to Reconstruction",
+  "EPRC": "European Policies Research Centre",
+  "EoRPA": "European Regional Policy Research Consortium",
+  "EPRS": "European Parliamentary Research Service",
+  "TFEU": "Treaty on the Functioning of the European Union",
+  "CJEU": "Court of Justice of the European Union",
+  "OLP": "Ordinary legislative procedure",
+  "COD": "Ordinary legislative procedure (procedure code, from 'codecision')",
+  "CWP": "Commission Work Programme",
+  "COM": "Commission document series for proposals and communications",
+  "SEC": "Commission document series (Secretariat-General)",
+  "IP": "Commission press release (IP series)",
+  "QANDA": "Questions and answers (Commission press corner)",
+  "ST": "Council of the EU document (standard series)",
+  "CM": "Council of the EU document (CM series: meetings and communications)",
+  "REV": "Revision (of a Council document)",
+  "ADD": "Addendum (to a Council document)",
+  "PGA": "Partial general approach",
+  "GAC": "General Affairs Council",
+  "EPSCO": "Employment, Social Policy, Health and Consumer Affairs Council",
+  "TTE": "Transport, Telecommunications and Energy Council",
+  "OJ": "Official Journal of the European Union",
+  "CELEX": "Communitas Europaea Lex (EUR-Lex document number)",
+  "EUR-Lex": "Access to European Union law (official online database)",
+  "OEIL": "Legislative Observatory of the European Parliament (Observatoire législatif)",
+  "EVP": "Executive Vice-President",
+  "EP": "European Parliament",
+  "PE": "Parlement européen / Parlamento europeo (European Parliament)",
+  "MEP": "Member of the European Parliament",
+  "EPP": "European People's Party",
+  "S&D": "Progressive Alliance of Socialists and Democrats",
+  "REGI": "Committee on Regional Development (European Parliament)",
+  "BUDG": "Committee on Budgets (European Parliament)",
+  "ITRE": "Committee on Industry, Research and Energy (European Parliament)",
+  "EESC": "European Economic and Social Committee",
+  "AT": "Austria",
+  "LU": "Luxembourg",
+  "FR": "France",
+  "PT": "Portugal",
+  "ES": "Spain",
+  "LNG": "Liquefied natural gas",
+  "TTF": "Title Transfer Facility (Dutch gas trading hub)",
+  "TEN-E": "Trans-European Networks for Energy",
+  "ACER": "European Union Agency for the Cooperation of Energy Regulators",
+  "ENTSO-E": "European Network of Transmission System Operators for Electricity",
+  "DSO": "Distribution system operator",
+  "RED": "Renewable Energy Directive",
+  "EED": "Energy Efficiency Directive",
+  "NECP": "National Energy and Climate Plan",
+  "PPA": "Power purchase agreement",
+  "CfD": "Contract for difference",
+  "MRV": "Monitoring, reporting and verification",
+  "SMR": "Small modular reactor",
+  "ITER": "International Thermonuclear Experimental Reactor",
+  "EIB": "European Investment Bank",
+  "EPREL": "European Product Registry for Energy Labelling",
+  "SGEI": "Services of general economic interest",
+  "ETS": "Emissions Trading System",
+  "IEA": "International Energy Agency",
+  "EV": "Electric vehicle",
+  "TWh": "Terawatt-hour",
+  "kWh": "Kilowatt-hour",
+  "pp": "Percentage points",
+  "GDP": "Gross domestic product",
+  "SMEs": "Small and medium-sized enterprises",
+  "COVID-19": "Coronavirus disease 2019",
+  "BDEW": "Bundesverband der Energie- und Wasserwirtschaft (German Association of Energy and Water Industries)",
+  "CATF": "Clean Air Task Force",
+  "WRI": "World Resources Institute",
+  "CAN Europe": "Climate Action Network Europe",
+  "OIES": "Oxford Institute for Energy Studies",
+  "CIGRE": "Conseil International des Grands Réseaux Électriques (International Council on Large Electric Systems)",
+  "S&P": "Standard & Poor's",
+  "AOL": "America Online",
+  "PV": "Photovoltaic (PV Tech, trade publication)",
+  "PDF": "Portable Document Format"
+ }
+}

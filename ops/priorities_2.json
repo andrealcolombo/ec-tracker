@@ -1,0 +1,922 @@
+{
+ "priorities": {
+  "p2": {
+   "overview": [
+    "The heading promises 'a new era' for European defence and security. Its diagnosis is stark: Russia's war against Ukraine exposed decades of low and fragmented defence spending. The Political Guidelines note that EU defence spending rose by 20% between 1999 and 2021, against almost 300% for Russia.",
+    "The flagship commitments were a Commissioner for Defence, a White Paper within 100 days, and a European Defence Union. That union means a single market for defence products, more joint procurement and bigger EU programmes. The heading also covers preparedness, internal security, borders and migration, so 'security' is read broadly.",
+    "The Commission delivered the White Paper and the ReArm Europe Plan on 19 March 2025. The plan works through national budgets first: a coordinated escape clause in the fiscal rules, plus SAFE (Security Action for Europe), €150 bn of EU-borrowed loans. EDIP (European Defence Industry Programme) adds grants, and the Readiness Roadmap 2030 sets dated targets and four flagships.",
+    "Preparedness became a policy of its own. The Preparedness Union Strategy of March 2025, built on the Niinistö report, was followed by stockpiling and medical countermeasures strategies. ProtectEU, the internal security strategy, frames a stronger Europol and the roll-out of the Entry/Exit System at Schengen borders.",
+    "On migration, the focus moved from new rules to delivery. The Pact on Migration and Asylum applies since 12 June 2026, and a Return Regulation and the first EU list of safe countries of origin were adopted. External deals with North African partners complete the picture, while the 2026 work programme lists nine new initiatives under this heading."
+   ],
+   "target": [
+    {
+     "v": "€800 bn+",
+     "t": "Extra defence spending the ReArm Europe Plan expects to enable 'in the coming years'. It is an estimate that depends on national choices, not a binding target.",
+     "fonte": {
+      "label": "DG DEFIS – White Paper for European Defence and ReArm Europe Plan",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/white-paper-future-european-defence-rearming-europe_en"
+     }
+    },
+    {
+     "v": "€150 bn",
+     "t": "Maximum envelope of SAFE loans to Member States for joint defence procurement, financed by EU borrowing. Set in an adopted Council regulation.",
+     "fonte": {
+      "label": "DG DEFIS – White Paper for European Defence and ReArm Europe Plan",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/white-paper-future-european-defence-rearming-europe_en"
+     }
+    },
+    {
+     "v": "1.5% of GDP",
+     "t": "Maximum extra defence spending allowed under the national escape clause of the Stability and Growth Pact, for at least four years. Legally activated by the Council at Member States' request.",
+     "fonte": {
+      "label": "DG DEFIS – White Paper for European Defence and ReArm Europe Plan",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/white-paper-future-european-defence-rearming-europe_en"
+     }
+    },
+    {
+     "v": "≥ 40%",
+     "t": "Share of defence procurement to be done jointly by the end of 2027. A political target of the Defence Readiness Roadmap 2030, not binding law.",
+     "fonte": {
+      "label": "DG DEFIS – Defence Readiness Roadmap 2030",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/readiness-roadmap-2030_en"
+     }
+    },
+    {
+     "v": "≥ 55%",
+     "t": "Share of defence investment to be procured from the European defence industrial base, within the 2030 readiness horizon. A political target of the Roadmap.",
+     "fonte": {
+      "label": "DG DEFIS – Defence Readiness Roadmap 2030",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/readiness-roadmap-2030_en"
+     }
+    },
+    {
+     "v": "end 2028",
+     "t": "Date by which the Eastern Flank Watch flagship should be functional; the European Drone Defence Initiative should be fully functional by end 2027. Political milestones of the Roadmap.",
+     "fonte": {
+      "label": "DG DEFIS – Defence Readiness Roadmap 2030",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/readiness-roadmap-2030_en"
+     }
+    },
+    {
+     "v": "30,000",
+     "t": "Pledge to triple the number of European Border and Coast Guards to 30,000. A political commitment in the Political Guidelines.",
+     "fonte": {
+      "label": "Political Guidelines 2024-2029",
+      "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+     }
+    },
+    {
+     "v": "12 Jun 2026",
+     "t": "Date the Pact on Migration and Asylum entered into application, with screening within 7 days at the external border. Binding EU law.",
+     "fonte": {
+      "label": "DG HOME – New migration and asylum rules enter into application (12 June 2026)",
+      "url": "https://home-affairs.ec.europa.eu/news/new-migration-and-asylum-rules-enter-application-what-changing-2026-06-12_en"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "White Paper for European Defence – Readiness 2030 and ReArm Europe Plan",
+     "data": "2025-03-19",
+     "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/white-paper-future-european-defence-rearming-europe_en"
+    },
+    {
+     "titolo": "Preserving Peace – Defence Readiness Roadmap 2030",
+     "data": "2025-10-16",
+     "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/readiness-roadmap-2030_en"
+    },
+    {
+     "titolo": "Preparedness Union Strategy, JOIN(2025) 130 (Legislative Train file)",
+     "data": "2025-03-26",
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-foreign-affairs-afet/file-preparedness-union-strategy"
+    },
+    {
+     "titolo": "New migration and asylum rules enter into application: what is changing",
+     "data": "2026-06-12",
+     "url": "https://home-affairs.ec.europa.eu/news/new-migration-and-asylum-rules-enter-application-what-changing-2026-06-12_en"
+    }
+   ],
+   "temi": [
+    {
+     "id": "defence-readiness",
+     "titolo": "Defence readiness and industry",
+     "testo": "Money and rules to rearm by 2030: fiscal flexibility, SAFE loans, EDIP grants, the Readiness Roadmap and defence simplification."
+    },
+    {
+     "id": "mobility-space",
+     "titolo": "Military mobility and space",
+     "testo": "Moving troops fast across the EU and securing space assets, from the 'military Schengen' to the Space Act and IRIS²."
+    },
+    {
+     "id": "migration",
+     "titolo": "Migration and asylum",
+     "testo": "Putting the 2024 Pact into practice, faster returns, safe-country concepts and deals with partner countries."
+    },
+    {
+     "id": "internal-security",
+     "titolo": "Internal security and borders",
+     "testo": "ProtectEU, a stronger Europol and a digital Schengen border with the Entry/Exit System."
+    },
+    {
+     "id": "preparedness",
+     "titolo": "Preparedness and supply security",
+     "testo": "An all-hazards approach to crises: preparedness, stockpiles, medical countermeasures and critical raw materials."
+    }
+   ],
+   "assegna": {
+    "ecfin-escape": "defence-readiness",
+    "defis-whitepaper": "defence-readiness",
+    "defis-safe": "defence-readiness",
+    "defis-edip": "defence-readiness",
+    "defis-omnibus": "defence-readiness",
+    "defis-roadmap": "defence-readiness",
+    "defis-milmob": "mobility-space",
+    "defis-spaceact": "mobility-space",
+    "defis-iris2": "mobility-space",
+    "home-pact-impl": "migration",
+    "home-return": "migration",
+    "home-safe": "migration",
+    "home-mig-strategy": "migration",
+    "mena-migration": "migration",
+    "home-protecteu": "internal-security",
+    "home-europol": "internal-security",
+    "home-schengen": "internal-security",
+    "echo-preparedness": "preparedness",
+    "echo-stockpiling": "preparedness",
+    "echo-mcm": "preparedness",
+    "grow-resourceeu": "preparedness"
+   },
+   "verifica": "The White Paper page says the escape clause runs 'at least' four years; cards say four years (2025-2028). The €800 bn is an expected amount, not a target. The 30,000 border guards pledge comes from the Guidelines; I did not verify a legislative follow-up. The 55% EDTIB share has no explicit date on the Roadmap page. grow-resourceeu (raw materials) is filed under p2 in data.json; I placed it under preparedness."
+  },
+  "p3": {
+   "overview": [
+    "The heading promises to support people and protect Europe's social model while the economy changes. The diagnosis is about the cost of living, housing and skills. The Commission notes that poverty affects one in five Europeans and one in four children, and that house prices have risen by 60% since 2013.",
+    "Flagship commitments include a first European Affordable Housing Plan, a first EU Anti-Poverty Strategy and a Quality Jobs Roadmap. The Guidelines also let Member States double planned cohesion investment in affordable housing and promise a revision of State aid rules for housing. A Commissioner for housing and one for intergenerational fairness signal the political weight.",
+    "Delivery started with skills. The Union of Skills of 5 March 2025 set 2030 targets on basic skills and STEM (science, technology, engineering and mathematics). The cohesion mid-term review of April 2025 let regions redirect funds to housing, water, energy and defence. The Housing Plan followed on 16 December 2025, with easier State aid through a revised SGEI (services of general economic interest) Decision.",
+    "In 2026 the social agenda broadened. The Anti-Poverty Strategy of May 2026 aims to eradicate poverty by 2050, and a Fair Labour Mobility package and an education package followed. Work on a Quality Jobs Act, covering algorithmic management and telework, is under way after social partner consultations.",
+    "The tracker also files health and territorial policy here. On health, the pharmaceutical package was adopted and the Critical Medicines Act reached a provisional agreement. On territories, new strategies cover cities, islands, coastal communities, outermost regions and eastern border regions. The 2027 work programme adds a European care deal, a skills guarantee and a 'right to stay' initiative."
+   ],
+   "target": [
+    {
+     "v": "-15 million",
+     "t": "Cut in the number of people at risk of poverty or social exclusion by 2030. A political target restated in the Anti-Poverty Strategy, not binding law.",
+     "fonte": {
+      "label": "European Commission – Anti-Poverty Strategy news (6 May 2026)",
+      "url": "https://commission.europa.eu/news-and-media/news/commission-proposes-new-measures-address-poverty-and-housing-crisis-2026-05-06_en?prefLang=it"
+     }
+    },
+    {
+     "v": "2050",
+     "t": "Longer-term goal of eradicating poverty in the EU, set out with the Anti-Poverty Strategy. A political aim.",
+     "fonte": {
+      "label": "European Commission – Anti-Poverty Strategy news (6 May 2026)",
+      "url": "https://commission.europa.eu/news-and-media/news/commission-proposes-new-measures-address-poverty-and-housing-crisis-2026-05-06_en?prefLang=it"
+     }
+    },
+    {
+     "v": "< 15%",
+     "t": "Share of underachievement in literacy, mathematics, science and digital skills by 2030. A non-binding EU target set in the Union of Skills (March 2025).",
+     "fonte": {
+      "label": "DG EMPL – Union of Skills news (5 March 2025)",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/union-skills-strategy-equip-people-competitive-europe-2025-03-05_en"
+     }
+    },
+    {
+     "v": "≥ 45%",
+     "t": "Share of initial medium-level VET (vocational education and training) students in STEM by 2030, at least one in four female. A non-binding EU target.",
+     "fonte": {
+      "label": "DG EMPL – Union of Skills news (5 March 2025)",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/union-skills-strategy-equip-people-competitive-europe-2025-03-05_en"
+     }
+    },
+    {
+     "v": "≥ 32%",
+     "t": "Share of tertiary students in STEM fields by 2030, at least two in five female. A non-binding EU target.",
+     "fonte": {
+      "label": "DG EMPL – Union of Skills news (5 March 2025)",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/union-skills-strategy-equip-people-competitive-europe-2025-03-05_en"
+     }
+    },
+    {
+     "v": "x2",
+     "t": "Member States may double planned cohesion investment in affordable housing. A political commitment of the Political Guidelines, implemented via the cohesion mid-term review.",
+     "fonte": {
+      "label": "Political Guidelines 2024-2029",
+      "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+     }
+    },
+    {
+     "v": "100% / 30%",
+     "t": "EU co-financing rate and 2026 pre-financing proposed for cohesion money moved to new priorities such as housing and water. Commission proposal of April 2025; the final deal changed these figures.",
+     "fonte": {
+      "label": "COM(2025) 163 – A modernised Cohesion policy: the mid-term review",
+      "url": "https://ec.europa.eu/regional_policy/sources/communication/mid-term-review-2025/communication-mid-term-review-2025_en.pdf"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "The Union of Skills (Commission news)",
+     "data": "2025-03-05",
+     "url": "https://employment-social-affairs.ec.europa.eu/news/union-skills-strategy-equip-people-competitive-europe-2025-03-05_en"
+    },
+    {
+     "titolo": "A modernised Cohesion policy: the mid-term review, COM(2025) 163",
+     "data": "2025-04-01",
+     "url": "https://ec.europa.eu/regional_policy/sources/communication/mid-term-review-2025/communication-mid-term-review-2025_en.pdf"
+    },
+    {
+     "titolo": "European Affordable Housing Plan",
+     "data": "2025-12-16",
+     "url": "https://housing.ec.europa.eu/european-affordable-housing-plan_en"
+    },
+    {
+     "titolo": "Commission proposes new measures to address poverty and housing crisis (Anti-Poverty Strategy)",
+     "data": "2026-05-06",
+     "url": "https://commission.europa.eu/news-and-media/news/commission-proposes-new-measures-address-poverty-and-housing-crisis-2026-05-06_en?prefLang=it"
+    }
+   ],
+   "temi": [
+    {
+     "id": "skills-education",
+     "titolo": "Skills, education and youth",
+     "testo": "Union of Skills, basic skills and STEM, the 2026 education package, university alliances, culture and youth."
+    },
+    {
+     "id": "jobs-mobility",
+     "titolo": "Quality jobs and fair mobility",
+     "testo": "Job quality, the Quality Jobs Act, traineeships, worker health and safety, and cross-border labour mobility."
+    },
+    {
+     "id": "social-housing",
+     "titolo": "Housing, poverty and social rights",
+     "testo": "Affordable housing, the anti-poverty strategy, the Pillar of Social Rights, care and supplementary pensions."
+    },
+    {
+     "id": "health",
+     "titolo": "Health and medicines",
+     "testo": "Reform of medicines law, security of supply of critical medicines, cardiovascular health and the European Health Data Space."
+    },
+    {
+     "id": "cohesion-territories",
+     "titolo": "Cohesion and territories",
+     "testo": "Reprogramming of cohesion funds and strategies for cities, islands, coasts, outermost and eastern border regions."
+    },
+    {
+     "id": "consumers-daily",
+     "titolo": "Consumers and everyday life",
+     "testo": "Rules that touch citizens directly: the 2030 Consumer Agenda and new driving licence rules."
+    }
+   ],
+   "assegna": {
+    "empl-union-skills": "skills-education",
+    "eac-edu-package": "skills-education",
+    "eac-basic-stem": "skills-education",
+    "eac-universities": "skills-education",
+    "eac-culture-compass": "skills-education",
+    "eac-youth-strategy": "skills-education",
+    "empl-qj-roadmap": "jobs-mobility",
+    "empl-qj-act": "jobs-mobility",
+    "empl-flm": "jobs-mobility",
+    "empl-traineeships": "jobs-mobility",
+    "empl-cmrd": "jobs-mobility",
+    "housing-plan": "social-housing",
+    "comp-sgei": "social-housing",
+    "empl-antipoverty": "social-housing",
+    "empl-pillar-2026": "social-housing",
+    "empl-care-deal": "social-housing",
+    "fisma-pensions": "social-housing",
+    "sante-cma": "health",
+    "sante-pharma": "health",
+    "sante-safe-hearts": "health",
+    "sante-ehds": "health",
+    "regio-restore": "cohesion-territories",
+    "regio-mtr": "cohesion-territories",
+    "regio-cities": "cohesion-territories",
+    "regio-eastern": "cohesion-territories",
+    "regio-islands": "cohesion-territories",
+    "regio-outermost": "cohesion-territories",
+    "regio-right-to-stay": "cohesion-territories",
+    "mare-coastal": "cohesion-territories",
+    "just-consumer-agenda": "consumers-daily",
+    "move-driving-licences": "consumers-daily"
+   },
+   "verifica": "The -15 million poverty target dates from the 2021 Pillar Action Plan (Porto); the May 2026 news restates it. The Union of Skills page set top performers at >= 15%, but the eac-edu-package card (Nov 2026) cites >= 12%: check which applies. The mid-term review figures are the April 2025 proposal; the regio-mtr card says the final deal set +10 pp co-financing and 20% pre-financing. The Housing Plan page gives no homes-needed figure, so I left the card's figures out of the targets. I did not confirm that the Guidelines name the Union of Skills, so the overview does not say so."
+  },
+  "p4": {
+   "overview": [
+    "The heading links quality of life to food security, water and nature. Its starting point was the farmer protests of 2024 and the Strategic Dialogue on the Future of EU Agriculture. The Guidelines speak of Europe's 9 million farms and promise an EU income policy and protection against unfair trading practices.",
+    "The flagship was a Vision for Agriculture and Food within the first 100 days. It came on 19 February 2025, with a horizon to 2040. Its priorities are an attractive sector with fair income, competitiveness and resilience, a future-proof sector and fair rural living. The Guidelines also announced a Water Resilience Strategy, a European Ocean Pact and a climate adaptation plan.",
+    "Delivery for farmers came in three blocks. Simplification of the CAP (Common Agricultural Policy) cut checks and raised small-farmer payments. A stronger position in the supply chain came through written contracts and cross-border action on unfair trading practices. Sector strategies covered young farmers in October 2025 and livestock and protein in July 2026.",
+    "On water, oceans and nature, the Commission adopted the Water Resilience Strategy and the Ocean Pact in June 2025. The Soil Monitoring Law entered into force on 16 December 2025. The Deforestation Regulation was postponed twice and simplified, while a European Climate Resilience Law was proposed in October 2026.",
+    "The political emphasis has shifted from new green rules to simplification and competitiveness. Food and feed safety rules face an omnibus, and the 2027 work programme announces a review of the Birds and Habitats Directives. The same programme adds a European water initiative and a heatwave plan."
+   ],
+   "target": [
+    {
+     "v": "≥ 10%",
+     "t": "Improvement in water efficiency in the EU by 2030. Set in a Commission Recommendation attached to the Water Resilience Strategy, so not legally binding.",
+     "fonte": {
+      "label": "European Commission – Water Resilience Strategy news (4 June 2025)",
+      "url": "https://cyprus.representation.ec.europa.eu/news/commission-launches-strategy-enhance-water-security-people-economy-and-environment-2025-06-04_en"
+     }
+    },
+    {
+     "v": "x2 by 2040",
+     "t": "Doubling of the share of young farmers in the EU by 2040, from 12% of farmers under 40 today. A political aim of the generational renewal strategy.",
+     "fonte": {
+      "label": "European Commission – Generational renewal strategy news (21 October 2025)",
+      "url": "https://commission.europa.eu/news-and-media/news/building-future-eu-agriculture-young-farmers-focus-2025-10-21_en"
+     }
+    },
+    {
+     "v": "≥ 6%",
+     "t": "Share of agricultural spending the Commission urges Member States to devote to generational renewal. A recommendation, not binding.",
+     "fonte": {
+      "label": "European Commission – Generational renewal strategy news (21 October 2025)",
+      "url": "https://commission.europa.eu/news-and-media/news/building-future-eu-agriculture-young-farmers-focus-2025-10-21_en"
+     }
+    },
+    {
+     "v": "25% → 35%",
+     "t": "EU-grown share of oilseeds and protein crops used in animal feed, from 2025 to 2035. A political aim of the Protein Action Plan.",
+     "fonte": {
+      "label": "European Commission – Livestock Strategy and Protein Action Plan news (7 July 2026)",
+      "url": "https://commission.europa.eu/news-and-media/news/setting-sustainable-livestock-farming-strong-footing-2026-07-07_en"
+     }
+    },
+    {
+     "v": "2050",
+     "t": "Aim of healthy soils across the EU, with 60-70% of soils unhealthy today. The Soil Monitoring Law is binding, with transposition by 16 December 2028.",
+     "fonte": {
+      "label": "DG ENV – Soil Monitoring Law",
+      "url": "https://environment.ec.europa.eu/topics/soil-health/soil-monitoring-law_en"
+     }
+    },
+    {
+     "v": "2027",
+     "t": "Deadline for the Commission to propose a European Ocean Act, as announced in the Ocean Pact. A political commitment.",
+     "fonte": {
+      "label": "DG MARE – European Ocean Pact",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/european-ocean-pact_en"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "A Vision for Agriculture and Food, COM(2025) 75",
+     "data": "2025-02-19",
+     "url": "https://agriculture.ec.europa.eu/vision-overview/vision-agriculture-and-food_en"
+    },
+    {
+     "titolo": "European Water Resilience Strategy (Commission news)",
+     "data": "2025-06-04",
+     "url": "https://cyprus.representation.ec.europa.eu/news/commission-launches-strategy-enhance-water-security-people-economy-and-environment-2025-06-04_en"
+    },
+    {
+     "titolo": "European Ocean Pact",
+     "data": "2025-06-05",
+     "url": "https://oceans-and-fisheries.ec.europa.eu/european-ocean-pact_en"
+    },
+    {
+     "titolo": "Strategy for generational renewal in agriculture (Commission news)",
+     "data": "2025-10-21",
+     "url": "https://commission.europa.eu/news-and-media/news/building-future-eu-agriculture-young-farmers-focus-2025-10-21_en"
+    },
+    {
+     "titolo": "EU Livestock Strategy and Protein Action Plan (Commission news)",
+     "data": "2026-07-07",
+     "url": "https://commission.europa.eu/news-and-media/news/setting-sustainable-livestock-farming-strong-footing-2026-07-07_en"
+    }
+   ],
+   "temi": [
+    {
+     "id": "farm-income",
+     "titolo": "Farm income, simplification and the supply chain",
+     "testo": "The Vision's core: fewer burdens under the current CAP, fairer contracts, action on unfair trading practices and young farmers."
+    },
+    {
+     "id": "farm-sectors",
+     "titolo": "Sector strategies and crisis response",
+     "testo": "Targeted measures for livestock, wine and organic farming, plus relief during the 2026 fertiliser price shock."
+    },
+    {
+     "id": "food-safety",
+     "titolo": "Food safety and animal welfare",
+     "testo": "Simpler food and feed safety rules, new genomic techniques and new animal welfare rules."
+    },
+    {
+     "id": "water-climate",
+     "titolo": "Water and climate resilience",
+     "testo": "Water resilience, adaptation to a warming climate, wildfire management and CO2 standards for trucks."
+    },
+    {
+     "id": "nature",
+     "titolo": "Nature, soil and forests",
+     "testo": "Soil health, deforestation-free supply chains, nature credits and the review of nature directives."
+    },
+    {
+     "id": "oceans-fisheries",
+     "titolo": "Oceans and fisheries",
+     "testo": "The Ocean Pact, the future Ocean Act, fishing quotas and the long-term vision for fisheries and aquaculture."
+    }
+   ],
+   "assegna": {
+    "agri-vision": "farm-income",
+    "agri-cap-simpl": "farm-income",
+    "agri-cmo-farmers": "farm-income",
+    "agri-utp": "farm-income",
+    "agri-genren": "farm-income",
+    "agri-wine": "farm-sectors",
+    "agri-organic": "farm-sectors",
+    "agri-livestock": "farm-sectors",
+    "agri-fert": "farm-sectors",
+    "agri-cap-fert": "farm-sectors",
+    "sante-food-omnibus": "food-safety",
+    "sante-ngt": "food-safety",
+    "sante-animal-welfare": "food-safety",
+    "env-water": "water-climate",
+    "clima-resilience": "water-climate",
+    "echo-wildfire": "water-climate",
+    "clima-hdv": "water-climate",
+    "env-eudr": "nature",
+    "env-nature-credits": "nature",
+    "env-nature-review": "nature",
+    "env-soil": "nature",
+    "mare-oceans-pact": "oceans-fisheries",
+    "mare-fishing-opps": "oceans-fisheries",
+    "mare-vision-2040": "oceans-fisheries",
+    "mare-cfp-evaluation": "oceans-fisheries",
+    "mare-ocean-act": "oceans-fisheries"
+   },
+   "verifica": "The Ocean Pact card cites 30%/10% protected sea area by 2030, but the DG MARE page I opened did not show it, so I left it out. The 'farmer protests of 2024' context is general knowledge, not from a source I opened. clima-hdv (truck CO2 standards) fits poorly here; it sits under p4 in data.json, so I put it under climate."
+  },
+  "p5": {
+   "overview": [
+    "The heading commits the Commission to protect democracy and uphold EU values. The diagnosis is that foreign interference, disinformation and rule-of-law backsliding threaten elections and trust. The Guidelines treat the rule of law also as an economic issue, linked to the single market and investment.",
+    "The flagship is a European Democracy Shield against foreign information manipulation, with a network of fact-checkers and pre-bunking. The Guidelines also promise a single market dimension in the Rule of Law Report, its extension to accession countries, and a link between EU funding and its recommendations. Full use of the European Media Freedom Act and of infringement procedures completes the toolbox.",
+    "The Shield was presented on 12 November 2025 as JOIN(2025) 791, together with an EU Strategy for Civil Society. It creates a European Centre for Democratic Resilience, which started work in February 2026, and plans a crisis protocol under the DSA (Digital Services Act). Its actions are to be rolled out by 2027, and the European Parliament set up a special committee on it.",
+    "The annual Rule of Law Report now covers Albania, Montenegro, North Macedonia and Serbia alongside the Member States. On equality, the Commission adopted a Roadmap for Women's Rights in March 2025, an LGBTIQ Equality Strategy in October 2025 and a Gender Equality Strategy in March 2026.",
+    "The tracker also files consumer protection online here. The Digital Fairness Act, proposed on 11 November 2026, would replace the Unfair Commercial Practices Directive and ban dark patterns. The 2027 work programme adds recommendations on banning conversion practices and on safety in politics."
+   ],
+   "target": [
+    {
+     "v": "by 2027",
+     "t": "Deadline to roll out the actions of the European Democracy Shield. A political commitment, not binding law.",
+     "fonte": {
+      "label": "European Parliament Legislative Train – European Democracy Shield",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-protecting-our-democracy-upholding-our-values/file-european-democracy-shield"
+     }
+    },
+    {
+     "v": "27 / 27",
+     "t": "Member States participating in the European Centre for Democratic Resilience, which started work in February 2026.",
+     "fonte": {
+      "label": "European Parliament Legislative Train – European Democracy Shield",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-protecting-our-democracy-upholding-our-values/file-european-democracy-shield"
+     }
+    },
+    {
+     "v": "€9 bn",
+     "t": "Proposed AgoraEU programme for 2028-2034, the main EU funding source for civil society and media. Still a proposal under the MFF negotiations.",
+     "fonte": {
+      "label": "European Commission – Democracy Shield and civil society strategy news (12 November 2025)",
+      "url": "https://commission.europa.eu/news-and-media/news/stronger-measures-protect-our-democracy-and-civil-society-2025-11-12_en"
+     }
+    },
+    {
+     "v": "4",
+     "t": "Enlargement countries covered by the 2026 Rule of Law Report: Albania, Montenegro, North Macedonia and Serbia. Fulfils a Guidelines pledge.",
+     "fonte": {
+      "label": "European Commission – 2026 Rule of Law Report news (17 July 2026)",
+      "url": "https://commission.europa.eu/news-and-media/news/rule-law-report-strengthens-eu-democracy-and-fundamental-rights-2026-07-17_en"
+     }
+    },
+    {
+     "v": "3,000+",
+     "t": "Size of the network of local councillors the Guidelines promise to strengthen. A political commitment.",
+     "fonte": {
+      "label": "Political Guidelines 2024-2029",
+      "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+     }
+    },
+    {
+     "v": "2030",
+     "t": "Aim to make the EU the most attractive place for women to work in research, innovation and startups. A political aim of the Gender Equality Strategy 2026-2030.",
+     "fonte": {
+      "label": "European Commission – Gender Equality Strategy 2026-2030",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/gender-equality/gender-equality-strategy_en"
+     }
+    },
+    {
+     "v": "55%",
+     "t": "LGBTIQ people reporting hate-motivated harassment, up 18 points since 2019 (FRA survey). A baseline for the LGBTIQ Equality Strategy, not a target.",
+     "fonte": {
+      "label": "European Commission – LGBTIQ Equality Strategy 2026-2030",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/combatting-discrimination/lesbian-gay-bi-trans-and-intersex-equality/lgbtiq-equality-strategy-2026-2030_en"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "European Democracy Shield and EU Strategy for Civil Society (Commission news)",
+     "data": "2025-11-12",
+     "url": "https://commission.europa.eu/news-and-media/news/stronger-measures-protect-our-democracy-and-civil-society-2025-11-12_en"
+    },
+    {
+     "titolo": "European Democracy Shield, JOIN(2025) 791 (Legislative Train file)",
+     "data": "2025-11",
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-protecting-our-democracy-upholding-our-values/file-european-democracy-shield"
+    },
+    {
+     "titolo": "2026 Rule of Law Report (Commission news)",
+     "data": "2026-07-17",
+     "url": "https://commission.europa.eu/news-and-media/news/rule-law-report-strengthens-eu-democracy-and-fundamental-rights-2026-07-17_en"
+    },
+    {
+     "titolo": "Gender Equality Strategy 2026-2030",
+     "data": "2026-03-05",
+     "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/gender-equality/gender-equality-strategy_en"
+    },
+    {
+     "titolo": "Digital Fairness Act, COM(2026) 1100 (Legislative Train file)",
+     "data": "2026-11-11",
+     "url": "https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act"
+    }
+   ],
+   "temi": [
+    {
+     "id": "democracy-rol",
+     "titolo": "Democracy Shield and rule of law",
+     "testo": "Protecting elections, media and civil society from interference, and the annual rule of law cycle."
+    },
+    {
+     "id": "equality",
+     "titolo": "Equality strategies",
+     "testo": "Five-year strategies on gender equality and LGBTIQ+ equality, after the Roadmap for Women's Rights."
+    },
+    {
+     "id": "consumers-online",
+     "titolo": "Fairness for consumers online",
+     "testo": "The Digital Fairness Act against dark patterns, subscription traps and harmful design aimed at minors."
+    }
+   ],
+   "assegna": {
+    "just-democracy-shield": "democracy-rol",
+    "cnect-shield": "democracy-rol",
+    "just-rol-report": "democracy-rol",
+    "just-gender-strategy": "equality",
+    "just-lgbtiq": "equality",
+    "just-dfa": "consumers-online"
+   },
+   "verifica": "Only 6 cards: the consumers-online theme has one card. The heading has few quantified targets; most figures are baselines or pledges. The Rule of Law news page calls the four countries 'potential EU members'. The €5 m for fact-checkers on the cards was not on the pages I opened, so I left it out. The LGBTIQ strategy page says only 'October 2025' for adoption."
+  },
+  "p6": {
+   "overview": [
+    "The heading promises a Europe that uses its economic weight and partnerships in a more hostile world. The diagnosis is geopolitical: war in Ukraine, rivalry with China, trade tensions with the US and competition for influence in the Global South. The Guidelines summarise the approach as 'de-risking not decoupling'.",
+    "Flagship commitments are support for Ukraine for as long as it takes, a merit-based enlargement, a new Pact for the Mediterranean and a stronger Global Gateway. The Guidelines also call for an economic foreign policy that combines economic security, trade and partnerships. New Commissioners for enlargement and for the Mediterranean underline the regional focus.",
+    "Trade became the main delivery tool. The interim EU-Mercosur agreement applies provisionally since 1 May 2026, talks with India concluded in January 2026, and an agreement with Indonesia was signed in November 2026. The EU-US framework deal was implemented through tariff regulations, and the revised investment screening rule makes screening mandatory everywhere.",
+    "Ukraine and enlargement absorb much of the money and politics. A €90 bn loan for 2026-2027, financed by EU borrowing, was finalised in April 2026. The first negotiating clusters with Ukraine and Moldova opened in June 2026, and the 2026 enlargement package sets roadmaps to close talks with frontrunners.",
+    "Partnerships fill the rest of the agenda. The Pact for the Mediterranean of October 2025 rests on people, economies, and security and migration. Global Gateway passed its €300 bn target in 2025. The 2026 work programme listed only three new initiatives here, all non-legislative, because external action relies mostly on negotiations and funding."
+   ],
+   "target": [
+    {
+     "v": "€300 bn → €400 bn",
+     "t": "Global Gateway investment target for 2021-2027 (€300 bn), passed with over €306 bn mobilised by October 2025; the Commission expects to exceed €400 bn by 2027. A political target.",
+     "fonte": {
+      "label": "European Commission – Team Europe reaches €300 billion Global Gateway target (9 October 2025)",
+      "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/team-europe-reaches-eu300-billion-target-global-gateway-investments-ahead-time-2025-10-09_en"
+     }
+    },
+    {
+     "v": "€90 bn",
+     "t": "EU loan to Ukraine for 2026-2027: €60 bn for defence industrial capacity and €30 bn for macro-financial support. Adopted law, with 24 Member States in enhanced cooperation.",
+     "fonte": {
+      "label": "EEAS – Council finalises €90 billion support loan to Ukraine",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/council-finalises-€90-billion-support-loan-ukraine_en"
+     }
+    },
+    {
+     "v": "end 2028",
+     "t": "Ukraine's objective to close accession negotiations; Moldova aims for early 2028 and Albania for 2027. Objectives noted in the 2026 enlargement package, not binding.",
+     "fonte": {
+      "label": "EEAS – 2026 Enlargement package (4 November 2026)",
+      "url": "https://www.eeas.europa.eu/delegations/kosovo/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership_en"
+     }
+    },
+    {
+     "v": "21",
+     "t": "Chapters Montenegro had provisionally closed by November 2026, the most advanced candidate.",
+     "fonte": {
+      "label": "EEAS – 2026 Enlargement package (4 November 2026)",
+      "url": "https://www.eeas.europa.eu/delegations/kosovo/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership_en"
+     }
+    },
+    {
+     "v": "90%",
+     "t": "Share of tariffs eliminated or reduced under the EU-India FTA (free trade agreement), worth about €4 bn a year in duty savings. Concluded in January 2026; not yet in force.",
+     "fonte": {
+      "label": "European Commission – EU-India trade agreement",
+      "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+     }
+    },
+    {
+     "v": "27 / 27",
+     "t": "Member States that must run a foreign investment screening mechanism under the revised regulation, with 18 months to implement. Binding EU law.",
+     "fonte": {
+      "label": "DG TRADE – EU strengthens its foreign investment screening framework (26 June 2026)",
+      "url": "https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "Pact for the Mediterranean (Commission news)",
+     "data": "2025-10-16",
+     "url": "https://commission.europa.eu/news-and-media/news/pact-mediterranean-enhancing-jobs-energy-and-security-2025-10-16_en"
+    },
+    {
+     "titolo": "Team Europe reaches €300 billion target for Global Gateway investments ahead of time",
+     "data": "2025-10-09",
+     "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/team-europe-reaches-eu300-billion-target-global-gateway-investments-ahead-time-2025-10-09_en"
+    },
+    {
+     "titolo": "Council finalises €90 billion support loan to Ukraine",
+     "data": "2026-04-23",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/council-finalises-€90-billion-support-loan-ukraine_en"
+    },
+    {
+     "titolo": "2026 Enlargement package",
+     "data": "2026-11-04",
+     "url": "https://www.eeas.europa.eu/delegations/kosovo/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership_en"
+    },
+    {
+     "titolo": "EU-India trade agreement",
+     "data": "2026-01",
+     "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+    }
+   ],
+   "temi": [
+    {
+     "id": "ukraine-enlargement",
+     "titolo": "Ukraine and enlargement",
+     "testo": "Financing Ukraine and moving candidates towards membership: the €90 bn loan, accession clusters, Montenegro's end-game and Moldova's growth plan."
+    },
+    {
+     "id": "trade-deals",
+     "titolo": "Trade agreements",
+     "testo": "New and modernised trade deals with Mercosur, Mexico, India and Indonesia, and the framework deal with the US."
+    },
+    {
+     "id": "economic-security",
+     "titolo": "Economic security",
+     "testo": "Tools to manage risks from openness: mandatory investment screening and the next phase of the economic security strategy."
+    },
+    {
+     "id": "mediterranean-gulf",
+     "titolo": "Mediterranean, Middle East and Gulf",
+     "testo": "The Pact for the Mediterranean and partnerships with Jordan, Lebanon, Syria, Palestine and the Gulf countries."
+    },
+    {
+     "id": "global-gateway",
+     "titolo": "Global Gateway and development finance",
+     "testo": "EU investment offer to partners and summits with Africa and Latin America, plus the Sevilla financing for development conference."
+    },
+    {
+     "id": "humanitarian",
+     "titolo": "Humanitarian aid",
+     "testo": "The annual humanitarian budget and the reform of EU humanitarian action."
+    }
+   ],
+   "assegna": {
+    "ecfin-ukraine-loan": "ukraine-enlargement",
+    "budg-ukraine": "ukraine-enlargement",
+    "enest-enl-package": "ukraine-enlargement",
+    "enest-ukr-mda-accession": "ukraine-enlargement",
+    "enest-montenegro": "ukraine-enlargement",
+    "enest-moldova-rgf": "ukraine-enlargement",
+    "trade-mercosur": "trade-deals",
+    "trade-us": "trade-deals",
+    "trade-mexico": "trade-deals",
+    "trade-india": "trade-deals",
+    "trade-indonesia": "trade-deals",
+    "trade-fdi": "economic-security",
+    "trade-ecosec": "economic-security",
+    "mena-pact-med": "mediterranean-gulf",
+    "mena-palestine": "mediterranean-gulf",
+    "mena-syria": "mediterranean-gulf",
+    "mena-gulf-spa": "mediterranean-gulf",
+    "mena-jordan": "mediterranean-gulf",
+    "mena-lebanon": "mediterranean-gulf",
+    "intpa-global-gateway": "global-gateway",
+    "intpa-au-eu-summit": "global-gateway",
+    "intpa-ffd4": "global-gateway",
+    "intpa-eu-celac": "global-gateway",
+    "echo-hum-2026": "humanitarian",
+    "echo-hum-comm": "humanitarian"
+   },
+   "verifica": "The enlargement dates are the partners' own objectives as reported by the EEAS, not Commission deadlines. The EU-India page says negotiations concluded in 'January 2026' (the card says 27 January). The Mercosur, Indonesia and US facts in the overview come from the cards; I did not reopen their sources. The FDI page does not give the adoption date, only publication on 26 June 2026."
+  },
+  "p7": {
+   "overview": [
+    "The heading is about how the Union delivers: money, rules and readiness for enlargement. Its diagnosis is that the EU budget is rigid and split into many programmes. NextGenerationEU (NGEU) debt also falls due from 2028, and enlargement will strain policies and decision-making.",
+    "The Guidelines promised a long-term budget that is policy-based rather than programme-based. It would have fewer programmes, one plan per country with reforms and investments, a European Competitiveness Fund and new own resources. They also promised pre-enlargement policy reviews, simpler laws and a better partnership with the European Parliament.",
+    "The Commission tabled the MFF (multiannual financial framework) package for 2028-2034 on 16 July 2025. It proposes €1,763.1 bn in commitments, 1.26% of EU GNI (gross national income), in 2025 prices. Cohesion, agriculture, fisheries and social spending merge into one National and Regional Partnership Plan per Member State. Five new own resources would help repay NGEU.",
+    "Negotiations are hard. The Parliament adopted its mandate in April 2026, asking for more money. In November 2026 European Council President Costa proposed €1,442 bn excluding NGEU repayment, 10.6% below the Commission, and the November summit ended without a deal. Meanwhile the RRF (Recovery and Resilience Facility) closes, with financed reforms and investments running until 31 December 2026.",
+    "Simplification is the other pillar of this heading. The mission letters set burden cuts of 25% for all firms and 35% for SMEs (small and medium-sized enterprises) by the end of the mandate, delivered through omnibus packages. The 2027 work programme estimates €22.3 bn a year in savings once all measures apply, and an April 2026 Communication revamped better regulation."
+   ],
+   "target": [
+    {
+     "v": "€1,763.1 bn",
+     "t": "Commitments ceiling proposed for the MFF 2028-2034, in 2025 prices, equal to 1.26% of EU GNI. A Commission proposal; it needs unanimity in the Council and Parliament's consent.",
+     "fonte": {
+      "label": "European Parliament Legislative Train – Post-2027 MFF",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-budgets-budg/file-post-2027-mff"
+     }
+    },
+    {
+     "v": "€1,442 bn",
+     "t": "Total excluding NGEU repayment proposed by European Council President Costa in November 2026, 10.6% below the Commission. A negotiating proposal, not agreed.",
+     "fonte": {
+      "label": "European Parliament Legislative Train – Post-2027 MFF",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-budgets-budg/file-post-2027-mff"
+     }
+    },
+    {
+     "v": "5",
+     "t": "New own resources proposed in July 2025: ETS, CBAM, e-waste, tobacco excise (TEDOR) and CORE. Under the Costa box of November 2026 they would raise about €60 bn a year. Still a proposal; unanimity and national ratification needed.",
+     "fonte": {
+      "label": "European Parliament Legislative Train – Own resources 2028-2034",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-budgets-budg/file-nr-1"
+     }
+    },
+    {
+     "v": "-25% / -35%",
+     "t": "Cut in administrative burden for all businesses and for SMEs by the end of the mandate. A political target confirmed in the mission letters.",
+     "fonte": {
+      "label": "European Commission – Simplification and implementation",
+      "url": "https://commission.europa.eu/law/law-making-process/better-regulation/simplification-and-implementation_en"
+     }
+    },
+    {
+     "v": "€22.3 bn/yr",
+     "t": "Recurrent administrative cost savings the Commission expects from the omnibus packages and other simplification measures once fully implemented. A Commission estimate in the 2027 work programme.",
+     "fonte": {
+      "label": "Commission work programme 2027, COM(2026) 710 (Council register)",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-15343-2026-INIT/en/pdf"
+     }
+    },
+    {
+     "v": "€573 bn",
+     "t": "Size of the RRF, about €360 bn in grants and €213 bn in loans; financed reforms and investments run until 31 December 2026. Binding under the RRF Regulation.",
+     "fonte": {
+      "label": "European Commission – Recovery and Resilience Facility",
+      "url": "https://reforms-investments.ec.europa.eu/recovery-and-resilience-facility-1_en"
+     }
+    }
+   ],
+   "documenti": [
+    {
+     "titolo": "Europe's Choice: Political Guidelines for the next European Commission 2024-2029",
+     "data": "2024-07-18",
+     "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en"
+    },
+    {
+     "titolo": "Commission work programme 2025 'Moving forward together', COM(2025) 45 (EPRS briefing)",
+     "data": "2025-02-11",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/765797/EPRS_BRI(2025)765797_EN.pdf"
+    },
+    {
+     "titolo": "Commission work programme 2026 'Europe's Independence Moment' (EPRS briefing)",
+     "data": "2025-10-21",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/774680/EPRS_BRI(2025)774680_EN.pdf"
+    },
+    {
+     "titolo": "Commission work programme 2027, COM(2026) 710",
+     "data": "2026-11-04",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15343-2026-INIT/en/pdf"
+    },
+    {
+     "titolo": "Post-2027 Multiannual Financial Framework (Legislative Train file)",
+     "data": "2025-07-16",
+     "url": "https://www.europarl.europa.eu/legislative-train/theme-budgets-budg/file-post-2027-mff"
+    },
+    {
+     "titolo": "A simpler, clearer and better enforced EU rulebook",
+     "data": "2026-04-28",
+     "url": "https://commission.europa.eu/law/law-making-process/better-regulation/simplification-implementation-enforcement/simpler-clearer-and-better-enforced-eu-rulebook_en"
+    }
+   ],
+   "temi": [
+    {
+     "id": "mff-revenue",
+     "titolo": "MFF ceilings, own resources and borrowing",
+     "testo": "The overall budget deal: MFF ceilings, new own resources, the tobacco excise base, the annual budget and EU bond issuance."
+    },
+    {
+     "id": "partnership-plans",
+     "titolo": "National and Regional Partnership Plans",
+     "testo": "One fund and one plan per Member State for cohesion, agriculture, fisheries and social spending from 2028."
+    },
+    {
+     "id": "eu-programmes",
+     "titolo": "EU-level programmes 2028-2034",
+     "testo": "Programmes run at EU level: research, Erasmus+, culture and values, transport networks, external action and civil protection."
+    },
+    {
+     "id": "delivery-simplification",
+     "titolo": "Delivery, simplification and reform support",
+     "testo": "Work programmes, better regulation, the RRF end-game and technical support for national reforms."
+    }
+   ],
+   "assegna": {
+    "budg-mff": "mff-revenue",
+    "budg-own-resources": "mff-revenue",
+    "taxud-tobacco": "mff-revenue",
+    "budg-annual": "mff-revenue",
+    "ecfin-eubonds": "mff-revenue",
+    "regio-nrpp": "partnership-plans",
+    "regio-erdf-2028": "partnership-plans",
+    "agri-cap-post2027": "partnership-plans",
+    "agri-cmo-2028": "partnership-plans",
+    "mare-fisheries-funding": "partnership-plans",
+    "empl-esf": "partnership-plans",
+    "reform-tsi-next": "partnership-plans",
+    "rtd-fp10": "eu-programmes",
+    "eac-erasmus": "eu-programmes",
+    "eac-agoraeu": "eu-programmes",
+    "intpa-global-europe": "eu-programmes",
+    "echo-ucpm-2028": "eu-programmes",
+    "move-cef": "eu-programmes",
+    "sg-cwp": "delivery-simplification",
+    "sg-betterreg": "delivery-simplification",
+    "sg-rrf-end": "delivery-simplification",
+    "reform-tsi": "delivery-simplification"
+   },
+   "verifica": "The Legislative Train page on the MFF was updated before the 26-27 November summit; the budg-mff card says that summit ended without a deal. The RRF page gives 31 December 2026 as the end date but not the 31 August 2026 milestone deadline cited on the sg-rrf-end card. The simplification page states the 25%/35% targets; the EPRS briefing attributes them to the mission letters. The CWP 2025 date and COM number come from the EPRS briefing. 'Policy-based rather than programme-based' paraphrases the Guidelines."
+  }
+ },
+ "acronyms": {
+  "EU": "European Union",
+  "GDP": "gross domestic product",
+  "SAFE": "Security Action for Europe",
+  "EDIP": "European Defence Industry Programme",
+  "EDTIB": "European defence technological and industrial base",
+  "IRIS²": "Infrastructure for Resilience, Interconnectivity and Security by Satellite",
+  "STEM": "science, technology, engineering and mathematics",
+  "VET": "vocational education and training",
+  "SGEI": "services of general economic interest",
+  "CAP": "Common Agricultural Policy",
+  "DSA": "Digital Services Act",
+  "FRA": "European Union Agency for Fundamental Rights",
+  "LGBTIQ": "lesbian, gay, bisexual, trans, non-binary, intersex and queer",
+  "FTA": "free trade agreement",
+  "MFF": "multiannual financial framework",
+  "NGEU": "NextGenerationEU",
+  "GNI": "gross national income",
+  "RRF": "Recovery and Resilience Facility",
+  "SMEs": "small and medium-sized enterprises",
+  "ETS": "Emissions Trading System",
+  "CBAM": "Carbon Border Adjustment Mechanism",
+  "TEDOR": "Tobacco Excise Duty Own Resource",
+  "CORE": "Corporate Resource for Europe",
+  "CO2": "carbon dioxide",
+  "JOIN": "Joint Communication (of the Commission and the High Representative)",
+  "COM": "Commission document (communication or proposal)",
+  "EEAS": "European External Action Service",
+  "EPRS": "European Parliamentary Research Service",
+  "CWP": "Commission work programme",
+  "DG": "Directorate-General",
+  "DEFIS": "Directorate-General for Defence Industry and Space",
+  "HOME": "Directorate-General for Migration and Home Affairs",
+  "EMPL": "Directorate-General for Employment, Social Affairs and Inclusion",
+  "AGRI": "Directorate-General for Agriculture and Rural Development",
+  "ENV": "Directorate-General for Environment",
+  "MARE": "Directorate-General for Maritime Affairs and Fisheries",
+  "TRADE": "Directorate-General for Trade"
+ }
+}

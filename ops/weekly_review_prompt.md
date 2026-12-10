@@ -16,6 +16,11 @@ The weekly review adds the judgement: substance, targets, status, new initiative
      DG prefix), with `aggiornato` and `nuovo` set to today;
    - append one `novita` entry per change: {data, id, tipo "new"/"upd", testo, fonte {label, url}};
    - ENER cards also keep `lettura`, `background`, `concetti` (ids from `primer`).
+   - every card (new or materially changed) must teach, not just list: `background` (2-4 short
+     paragraphs on how the instrument works and the problem it solves), `lettura` (why it
+     matters, 1-2 sentences), and each `target` `t` written as full sentences explaining what
+     the figure measures and why. See `ops/PEDAGOGY_BRIEF.md`.
+   - add any new acronym to `acronimi` {ACR: official expansion}; the page spells it out at first use.
    - set `meta.aggiornato`, increment `meta.versione`, add a `meta.changelog` entry.
 4. Mark every reviewed candidate in `data/candidates.json` with `"reviewed": "<today>"`;
    delete reviewed candidates older than 60 days. Re-run `python scripts/digest.py`.

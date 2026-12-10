@@ -25,6 +25,7 @@ a{color:var(--blue)}.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-w
 :root[data-theme=dark] .dgt{color:#0d0e18}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dgt{color:#0d0e18}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>abbr[title]{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}</style>
 </head>
 <body>
 
@@ -57,7 +58,6 @@ a{color:var(--blue)}.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-w
 .dgb i{width:10px;height:10px;border-radius:50%;background:var(--c)}.dgb[aria-pressed=false]{opacity:.45}
 </style>
 <nav class="tabs" aria-label="Sections"><div class="wrap" id="tabs">
-  <a href="#agenda" data-v="agenda">Overview</a>
   <a href="#updates" data-v="updates">Latest updates</a>
   <a href="#priorities" data-v="priorities">By priority</a>
   <a href="#dgs" data-v="dgs">By DG</a>
@@ -94,7 +94,7 @@ a{color:var(--blue)}.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-w
 .seg{display:inline-flex;border:1px solid var(--rail);border-radius:6px;overflow:hidden}.seg button{height:42px;padding:0 14px;border:0;background:var(--bg);cursor:pointer;font-size:14px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.note{font-size:13px;color:var(--mute);margin:10px 0 0}
 </style>
-<div class="view" id="v-agenda"><section class="band" style="padding-top:28px"><div class="wrap">
+<div class="view" id="v-agenda" hidden><section class="band" style="padding-top:28px"><div class="wrap">
   <div class="tlctl" style="margin-top:0"><h2 class="h2" style="margin:0">Overview</h2>
     <div class="ovctl"><div class="seg" role="group" aria-label="Read the overview" id="modeSeg"><button data-m="dg" aria-pressed="true">By DG</button><button data-m="prio" aria-pressed="false">By political priority</button></div>
     <select id="selOv" aria-label="Choose"></select></div></div>
@@ -131,9 +131,8 @@ a{color:var(--blue)}.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-w
 </div></section></div>
 
 <div class="view" id="v-priorities" hidden><section class="band"><div class="wrap">
-  <h2 class="h2">The seven headings of the 2024-2029 Political Guidelines</h2>
-  <p class="note" style="margin:0 0 16px;max-width:76ch">Each initiative sits under the heading where a Commission work programme lists it. Where it is not in a work programme, I assigned it by analogy: those cards say so.</p>
-  <div class="dgf" id="dgfP"></div>
+  <div class="tlctl" style="margin-top:0"><h2 class="h2" style="margin:0">Priority by priority</h2><select id="selPr" class="dgsel" aria-label="Choose a political priority"></select></div>
+  <p class="note" style="margin:0 0 20px;max-width:76ch">The seven headings of the Political Guidelines 2024-2029. For each: the political logic, the main targets, the reference documents and the initiatives grouped by theme. Each initiative sits where a Commission work programme lists it; where it is not in one, I assigned it by analogy and the card says so.</p>
   <div id="prios"></div>
 </div></section></div>
 
@@ -212,6 +211,10 @@ a{color:var(--blue)}.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-w
   <h2 class="h2" style="margin-top:40px">Energy market primer</h2>
   <p class="note" style="margin:0 0 16px;max-width:76ch">How electricity, gas and carbon markets work: the mechanisms behind the energy files. Open a concept to read it in full and see which initiatives depend on it.</p>
   <div id="kgs"></div>
+  <h2 class="h2" style="margin-top:40px">Acronyms</h2>
+  <p class="note" style="margin:0 0 16px;max-width:76ch">Every acronym used in the tracker. In each card, an acronym is spelled out the first time it appears; afterwards, hover or tap it to see the full name.</p>
+  <input id="acq" type="search" placeholder="Filter acronyms" style="height:44px;border:1px solid var(--rail);border-radius:6px;padding:0 12px;font-size:16px;width:min(100%,360px);margin-bottom:12px">
+  <dl id="acl" style="display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;font-size:15px;margin:0"></dl>
 </div></section></div>
 
 <style>
@@ -301,6 +304,17 @@ document.getElementById('upd').textContent='Updated '+fd(D.meta.aggiornato)+'.';
  const soon=mand.filter(i=>{const n=days(i.prossimo.data);return n!==null&&n>=0&&n<=90}).length;
  document.getElementById('figs').innerHTML=[[mand.length,`initiatives of the mandate, ${DGS.length} DGs`],[neg,'proposals still in the legislative process'],[soon,'known dates in the next 90 days']].map(f=>`<div class="fg"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');}
 let MODE='dg';try{MODE=localStorage.getItem('clt-mode')||'dg'}catch(e){}
+/* acronyms: spell out at first use in each container, abbr title afterwards */
+const ACR=D.acronimi||{};const ACK=Object.keys(ACR).sort((a,b)=>b.length-a.length);
+const ACRX=ACK.length?new RegExp('(?<![\\w-])('+ACK.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\w-])','g'):null;
+function expand(root){if(!ACRX||!root)return;const full=root.textContent.toLowerCase();const seen=new Set(ACK.filter(k=>full.includes(ACR[k].toLowerCase())));
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,abbr,select,option,script,style,.dgt,.pill,.dgc>h3')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  for(const n of nodes){const t=n.nodeValue;ACRX.lastIndex=0;if(!ACRX.test(t))continue;ACRX.lastIndex=0;
+    const f=document.createDocumentFragment();let last=0,m;
+    while((m=ACRX.exec(t))){const k=m[1];f.append(t.slice(last,m.index));const a=document.createElement('abbr');a.title=ACR[k];a.textContent=k;f.append(a);
+      if(!seen.has(k)&&!/^\s*\(/.test(t.slice(m.index+k.length))&&!(t[m.index-1]==='('&&t[m.index+k.length]===')')&&!/[\/\d]$/.test(t.slice(0,m.index))){seen.add(k);f.append(' ('+ACR[k]+')')}else seen.add(k);last=m.index+k.length}
+    f.append(t.slice(last));n.replaceWith(f)}}
 const kt=L=>L.length?`<ul class="kt">${L.map(x=>`<li><b>${esc(x.v)}</b><span>${esc(x.t)}</span></li>`).join('')}</ul>`:'';
 const AG=D.agenzie||[];
 let SEL={dg:DGS[0].id,prio:'p1'};try{Object.assign(SEL,JSON.parse(localStorage.getItem('clt-sel')||'{}'))}catch(e){}
@@ -311,14 +325,14 @@ function drawOverview(){const Q=D.quadro,sel=document.getElementById('selOv');
   if(!opts.some(o=>o[0]===SEL[MODE]))SEL[MODE]=opts[0][0];
   sel.innerHTML=MODE==='dg'?dgOptions(SEL.dg,false):opts.map(o=>`<option value="${esc(o[0])}" ${o[0]===SEL[MODE]?'selected':''}>${esc(o[1])}</option>`).join('');
   if(MODE==='dg'){const d=DGB[SEL.dg];
-    document.getElementById('qd').innerHTML=`<div class="ovone" style="--c:${col(d.id)}"><h3>${esc(d.nome)}</h3><div>${Q.dg[d.id].map(p=>`<p>${esc(p)}</p>`).join('')}</div><div><div class="hf" style="flex-direction:column">${d.head.map(h=>`<div><b>${esc(h.v)}</b><span>${esc(h.t)}</span></div>`).join('')}</div><p style="font-size:14px;color:var(--mute)">${esc(d.commissario)}</p></div></div>
+    document.getElementById('qd').innerHTML=`<div class="ovone" style="--c:${col(d.id)}"><h3>${esc(d.nome)}</h3><div>${Q.dg[d.id].map(p=>`<p>${esc(p)}</p>`).join('')}</div><div><h4 class="agh" style="margin-top:0">Headline figures</h4><div class="hf" style="flex-direction:column">${d.head.map(h=>`<div><b>${esc(h.v)}</b><span>${esc(h.t)}</span></div>`).join('')}</div><p style="font-size:14px;color:var(--mute)">${esc(d.commissario)}</p></div></div>
      <h4 class="agh">Agencies and bodies that implement DG ${esc(d.id)} policies</h4>${agCards(AG.filter(x=>x.dgs.includes(d.id)))}`;
     document.getElementById('tlh').textContent='DG '+d.id+': December 2024 – 2027 by political priority'}
   else{const p=PB[SEL.prio];const dgs=[...new Set(mand.filter(i=>i.prio===p.id).map(i=>i.dg))];
     document.getElementById('qd').innerHTML=`<div class="ovone" style="--c:var(--ink)"><h3>${esc(p.titolo)}</h3><div><p style="color:var(--mute);font-size:14px">Guidelines heading: “${esc(p.full)}”</p>${Q.prio[p.id].map(x=>`<p>${esc(x)}</p>`).join('')}</div><div><h4 class="agh" style="margin-top:0">What each DG contributes</h4><ul class="fl">${(Q.contrib[p.id]||[]).map(c=>`<li style="grid-template-columns:auto minmax(0,1fr)">${tag(c.dg)}<span>${esc(c.t)}</span></li>`).join('')}</ul></div></div>
      <h4 class="agh">Agencies and bodies that implement this priority</h4>${agCards(AG.filter(x=>x.prio.includes(p.id)))}`;
     document.getElementById('tlh').textContent=p.titolo+': December 2024 – 2027 by DG'}
-  document.getElementById('qdn').textContent=Q.nota}
+  document.getElementById('qdn').textContent=Q.nota;expand(document.getElementById('qd'))}
 document.getElementById('selOv').addEventListener('change',e=>{SEL[MODE]=e.target.value;try{localStorage.setItem('clt-sel',JSON.stringify(SEL))}catch(err){}
   if(MODE==='dg'){document.getElementById('selDg').value=SEL.dg;drawDGs()}drawOverview();lanesHTML()});
 function setMode(m){MODE=m;try{localStorage.setItem('clt-mode',m)}catch(e){}
@@ -326,7 +340,7 @@ function setMode(m){MODE=m;try{localStorage.setItem('clt-mode',m)}catch(e){}
 ['modeSeg','modeSeg2'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)}));
 
 /* shared DG filter */
-const FILTERS=['dgfP','dgfS','dgfA','dgfT','dgfU'];
+const FILTERS=['dgfS','dgfA','dgfT','dgfU'];
 const GRP=[...new Set(DGS.map(d=>d.grp))];
 const dgOptions=(sel,all)=>(all?`<option value="">All DGs</option>`:'')+GRP.map(g=>`<optgroup label="${esc(g)}">${DGS.filter(d=>d.grp===g).map(d=>`<option value="${esc(d.id)}" ${d.id===sel?'selected':''}>${esc(d.nome)}</option>`).join('')}</optgroup>`).join('');
 function drawFilters(){FILTERS.forEach(id=>{document.getElementById(id).innerHTML=`<span>DG</span><select class="dgsel" data-f aria-label="Filter by DG">${dgOptions(DGF,true)}</select>`})}
@@ -363,18 +377,36 @@ const sepTxt=()=>`Files led by other DGs, with ${DGF} involved`;
 const split=(L,render,sepHTML)=>{const a=L.filter(lead),b=L.filter(i=>!lead(i));return a.map(render).join('')+(b.length?sepHTML(sepTxt())+b.map(render).join(''):'')};
 const sortI=L=>L.sort((a,b)=>ORD.indexOf(a.stato)-ORD.indexOf(b.stato)||lastDate(b).localeCompare(lastDate(a)));
 
-function drawPrios(){document.getElementById('prios').innerHTML=PR.map(p=>{const L=sortI(mand.filter(i=>i.prio===p.id&&dgOk(i)));
-  return `<article class="th"><div><h3>${esc(p.titolo)}</h3><p>${esc(p.testo)}</p><small>Guidelines heading: “${esc(p.full)}”</small></div><div>${L.length?split(L,row,s=>`<p class="sep">${esc(s)}</p>`):'<p class="empty">No initiatives of the selected DGs under this heading.</p>'}</div></article>`}).join('')}
+function drawPrios(){const p=PB[SEL.prio]||PR[0];const sel=document.getElementById('selPr');
+  sel.innerHTML=PR.map(x=>`<option value="${esc(x.id)}" ${x.id===p.id?'selected':''}>${esc(x.titolo)}</option>`).join('');
+  const L=sortI(mand.filter(i=>i.prio===p.id));const T=p.temi||[];const TB=Object.fromEntries(T.map(t=>[t.id,t]));
+  const groups=T.map(t=>[t,L.filter(i=>i.tema===t.id)]).filter(g=>g[1].length);const rest=L.filter(i=>!TB[i.tema]);
+  const dgc=[...new Set(L.map(i=>i.dg))].map(d=>[d,L.filter(i=>i.dg===d).length]).sort((a,b)=>b[1]-a[1]);
+  const tgt=(p.target||[]).length?`<ul class="kt">${p.target.map(x=>`<li><b>${esc(x.v)}</b><span>${esc(x.t)}${x.fonte&&x.fonte.url?` <a href="${esc(x.fonte.url)}" target="_blank" rel="noopener">${esc(x.fonte.label||'Source')}</a>`:''}</span></li>`).join('')}</ul>`:'<p class="empty">Targets being compiled.</p>';
+  document.getElementById('prios').innerHTML=`<article class="dgc" style="--c:var(--ink)"><h3>${esc(p.titolo)}</h3>
+  <p class="note" style="margin:6px 0 0">Guidelines heading: “${esc(p.full)}” · ${L.length} initiatives</p>
+  <div class="dgg"><div><h4>Overview</h4>${(p.overview||[p.testo]).map(x=>`<p class="tx" style="margin:0 0 10px">${esc(x)}</p>`).join('')}
+   ${(p.documenti||[]).length?`<h4>Reference documents</h4><ul class="fo">${p.documenti.map(d=>`<li>${d.url?`<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.titolo)}</a>`:esc(d.titolo)}${d.data?` <small style="color:var(--mute)">(${esc(d.data)})</small>`:''}</li>`).join('')}</ul>`:''}</div>
+   <div><div class="lens" style="margin-top:0"><b>Main targets</b>${tgt}</div>
+   <h4>DGs that deliver it</h4><div class="lk">${dgc.map(([d,n])=>`<span>${tag(d)} <small>${n}</small></span>`).join(' ')}</div></div></div>
+  ${p.verifica?`<div class="warn"><b>To be verified.</b> ${esc(p.verifica)}</div>`:''}
+  <h2 class="h2" style="margin-top:32px">Initiatives by theme</h2>
+  ${groups.map(([t,G])=>`<section class="tsec"><h3>${esc(t.titolo)} <small style="font:500 14px Inter,sans-serif;color:var(--mute)">${G.length}</small></h3>${t.testo?`<p class="note" style="margin:0 0 8px;max-width:76ch">${esc(t.testo)}</p>`:''}${G.map(row).join('')}</section>`).join('')}
+  ${rest.length?`<section class="tsec"><h3>${groups.length?'Other initiatives':'All initiatives'}</h3>${rest.map(row).join('')}</section>`:''}
+  <h4 class="agh" style="margin-top:32px">Agencies and bodies that implement this priority</h4>${agCards(AG.filter(x=>x.prio.includes(p.id)))}
+  </article>`;expand(document.getElementById('prios'))}
+document.getElementById('selPr').addEventListener('change',e=>{SEL.prio=e.target.value;try{localStorage.setItem('clt-sel',JSON.stringify(SEL))}catch(err){}drawPrios();if(MODE==='prio'){drawOverview();lanesHTML()}});
 
 /* DG view */
 function drawDGs(){document.getElementById('dgs').innerHTML=DGS.filter(d=>d.id===SEL.dg).map(d=>{const items=sortI(mand.filter(i=>i.dg===d.id));const wt=items.filter(i=>(i.target||[]).length);
   return `<article class="dgc" style="--c:${col(d.id)}"><h3><i></i>${esc(d.nome)}</h3>
   <dl class="idc"><div><dt>Commissioner</dt><dd>${esc(d.commissario)}</dd></div><div><dt>Executive Vice-President</dt><dd>${esc(d.vp)}</dd></div><div><dt>Council</dt><dd>${esc(d.consiglio)}</dd></div><div><dt>Parliament</dt><dd>${esc(d.pe)}</dd></div><div><dt>Legal basis</dt><dd>${esc(d.base)}</dd></div></dl>
-  <div class="hf">${d.head.map(h=>`<div><b>${esc(h.v)}</b><span>${esc(h.t)}</span></div>`).join('')}</div>
+  ${(D.quadro.dg[d.id]||[]).length?`<h4 class="agh">Overview</h4>${D.quadro.dg[d.id].map(x=>`<p class="tx" style="margin:0 0 10px;max-width:76ch">${esc(x)}</p>`).join('')}`:''}
+  <h4 class="agh">Headline figures: three numbers that show the DG's weight</h4><div class="hf">${d.head.map(h=>`<div><b>${esc(h.v)}</b><span>${esc(h.t)}</span></div>`).join('')}</div>
   <h4 class="agh">Agencies and bodies that implement its policies</h4>${agCards(AG.filter(x=>x.dgs.includes(d.id)))}
   ${d.id==='ENER'&&KO.length?`<h4 class="agh">Energy market primer</h4><div class="lk">${KO.map(k=>`<button data-k="${esc(k.id)}">${esc(k.title)}</button>`).join('')}</div>`:''}
   <div class="dgg"><div><h4>Key targets by initiative</h4>${wt.map(i=>`<div class="tgi"><button data-id="${esc(i.id)}">${esc(i.titolo)}</button><small>${esc(i.stato)}${i.com?' · '+esc(i.com):''}</small>${kt(i.target)}</div>`).join('')}</div>
-  <div><h4>All initiatives (${items.length})</h4>${items.map(row).join('')}</div></div></article>`}).join('')}
+  <div><h4>All initiatives (${items.length})</h4>${items.map(row).join('')}</div></div></article>`}).join('');expand(document.getElementById('dgs'))}
 
 /* targets cheat sheet */
 function drawTargets(){const L=mand.filter(i=>dgOk(i)&&(i.target||[]).length);
@@ -417,6 +449,8 @@ document.getElementById('st').addEventListener('change',e=>{S=e.target.value;dra
 document.getElementById('fp').addEventListener('change',e=>{P=e.target.value;drawCards()});
 document.getElementById('log').innerHTML=(D.meta.changelog||[]).slice().reverse().map(c=>`<li><b>${esc(fd(c.data))}</b> · ${esc(c.testo)}</li>`).join('');
 
+function drawAcr(f){f=(f||'').toLowerCase();document.getElementById('acl').innerHTML=Object.keys(ACR).sort((a,b)=>a.localeCompare(b)).filter(k=>!f||(k+' '+ACR[k]).toLowerCase().includes(f)).map(k=>`<dt><b>${esc(k)}</b></dt><dd style="margin:0">${esc(ACR[k])}</dd>`).join('')}
+drawAcr();document.getElementById('acq').addEventListener('input',e=>drawAcr(e.target.value));
 function drawUpdates(){const L=NV.filter(u=>BY[u.id]&&dgOk(BY[u.id])).sort((a,b)=>b.data.localeCompare(a.data));const ds=[...new Set(L.map(u=>u.data))];
   document.getElementById('upds').innerHTML=ds.length?ds.map(d=>`<div class="upd"><time>${esc(fd(d))}</time><ul>${L.filter(u=>u.data===d).map(u=>{const i=BY[u.id];return `<li>${tag(i.dg)} <button data-id="${esc(i.id)}">${esc(i.titolo)}</button><span class="nb ${u.tipo==='new'?'':'u'}">${u.tipo==='new'?'NEW':'UPDATED'}</span><p>${esc(u.testo)}${u.fonte&&u.fonte.url?` · <a href="${esc(u.fonte.url)}" target="_blank" rel="noopener">${esc(u.fonte.label||'Source')}</a>`:''}</p></li>`}).join('')}</ul></div>`).join(''):'<p class="empty">No updates for this selection.</p>'}
 function redraw(){drawUpdates();drawPrios();drawMap();drawCards();drawTargets()}
@@ -435,13 +469,13 @@ function open(id){const i=BY[id];if(!i)return;const c=col(i.dg);dr.style.setProp
   <p class="meta"><b>${esc(i.stato)}</b> · ${esc(i.tipo)}${i.responsabile?' · '+esc(i.responsabile):''}<br>${esc([i.com,i.procedura].filter(Boolean).join(' · '))}</p>
   ${i.ruolo!=='contesto'?`<p class="sy">${esc(i.sintesi)}</p>`:''}
   ${(()=>{const u=NV.filter(x=>x.id===i.id).sort((a,b)=>b.data.localeCompare(a.data));return u.length?`<div class="warn" style="background:var(--new);border-left-color:var(--ink)"><b>Tracker updates.</b> ${u.map(x=>`${esc(fd(x.data))}: ${esc(x.testo)}${x.fonte&&x.fonte.url?` (<a href="${esc(x.fonte.url)}" target="_blank" rel="noopener">${esc(x.fonte.label||'source')}</a>)`:''}`).join(' · ')}</div>`:''})()}
-  ${(i.target||[]).length?`<div class="lens"><b>Key targets and figures</b>${kt(i.target)}</div>`:''}
+  ${(i.background||[]).length?`<h4>How it works</h4>${i.background.map(p=>`<p class="tx" style="margin-bottom:8px">${esc(p)}</p>`).join('')}`:''}
+  ${(i.target||[]).length?`<div class="lens"><b>Key targets and figures, explained</b>${kt(i.target)}</div>`:''}
   ${sc.problema||sc.cambia?`<h4>At a glance</h4><dl class="pur">${sc.problema?`<div><dt>Problem</dt><dd>${esc(sc.problema)}</dd></div>`:''}${sc.cambia?`<div><dt>${i.ruolo==='contesto'?'What it sets':'What changes'}</dt><dd>${esc(sc.cambia)}</dd></div>`:''}</dl>`:''}
   ${i.perche?`<h4>Why now</h4><p class="tx">${esc(i.perche)}</p>`:''}
   ${(i.contenuti||[]).length?`<h4>Key content</h4><ul class="ct">${i.contenuti.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
   ${i.dibattito?`<h4>The debate</h4><p class="tx">${esc(i.dibattito)}</p>`:''}
-  ${i.lettura?`<div class="lens" style="--c:${col('ENER')}"><b>Why it matters for markets</b>${esc(i.lettura)}</div>`:''}
-  ${(i.background||[]).length?`<h4>How the market works</h4>${i.background.map(p=>`<p class="tx" style="margin-bottom:8px">${esc(p)}</p>`).join('')}`:''}
+  ${i.lettura?`<div class="lens"><b>Why it matters</b>${esc(i.lettura)}</div>`:''}
   ${(i.concetti||[]).filter(k=>KB[k]).length?`<h4>Key market concepts</h4><div class="lk">${i.concetti.filter(k=>KB[k]).map(k=>`<button data-k="${esc(k)}">${esc(KB[k].title)}</button>`).join('')}</div>`:''}
   ${ev.length||fut?`<h4>Timeline</h4><ul class="ev">${ev.map(e=>`<li><time>${esc(fd(e.data))}</time><span><em>${esc(LBL[e.fase]||e.fase)}</em>${esc(e.testo)}</span></li>`).join('')}${fut}</ul>`:''}
   ${rel.length?`<h4>Amends or relates to</h4><div class="lk">${rel.map(k=>`<button data-id="${esc(k)}">${esc(BY[k].titolo)}</button>`).join('')}</div>`:''}
@@ -449,23 +483,23 @@ function open(id){const i=BY[id];if(!i)return;const c=col(i.dg);dr.style.setProp
   ${pr.length?`<h4>Procedure reference</h4><div class="lk">${pr.map(k=>`<button data-c="${esc(k)}">${esc(POB[k].title)}</button>`).join('')}</div>`:''}
   ${i.verifica?`<div class="warn"><b>To be verified.</b> ${esc(i.verifica)}</div>`:''}
   <h4>Sources</h4><ol class="fo">${i.fonti.map(f=>`<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.label)}</a></li>`).join('')}</ol>`;
-  openDr();if(location.hash!=='#'+id)history.replaceState(null,'','#'+id)}
+  expand(dc);openDr();if(location.hash!=='#'+id)history.replaceState(null,'','#'+id)}
 function openK(id){const c=KB[id];if(!c)return;dr.style.setProperty('--c',col('ENER'));const u=usedK(id);
   dc.innerHTML=`<p class="meta" style="margin:8px 0 0">Energy market primer · ${esc(c.group)}</p><h2>${esc(c.title)}</h2>${c.text.map(p=>`<p class="tx" style="margin-bottom:10px">${esc(p)}</p>`).join('')}
   ${u.length?`<h4>Initiatives where this matters</h4><div class="lk">${u.map(o=>`<button data-id="${esc(o.id)}">${tag(o.dg)} ${esc(o.titolo)}</button>`).join('')}</div>`:''}`;
-  openDr();if(location.hash!=='#k-'+id)history.replaceState(null,'','#k-'+id)}
+  expand(dc);openDr();if(location.hash!=='#k-'+id)history.replaceState(null,'','#k-'+id)}
 function openC(id){const c=POB[id];if(!c)return;dr.style.setProperty('--c','var(--ink)');const u=usedBy(id);
   dc.innerHTML=`<p class="meta" style="margin:8px 0 0">Procedures</p><h2>${esc(c.title)}</h2>${c.text.map(p=>`<p class="tx" style="margin-bottom:10px">${esc(p)}</p>`).join('')}
   ${u.length?`<h4>Files where it applies</h4><div class="lk">${u.map(o=>`<button data-id="${esc(o.id)}">${tag(o.dg)} ${esc(o.titolo)}</button>`).join('')}</div>`:''}`;
-  openDr();if(location.hash!=='#p-'+id)history.replaceState(null,'','#p-'+id)}
+  expand(dc);openDr();if(location.hash!=='#p-'+id)history.replaceState(null,'','#p-'+id)}
 function close(keep){dr.classList.remove('open');ov.classList.remove('open');dr.setAttribute('aria-hidden','true');if(!keep)history.replaceState(null,'','#'+cur)}
 document.addEventListener('click',e=>{if(e.target.closest('.dgb'))return;const t=e.target.closest('[data-id],[data-c],[data-k]');if(!t)return;if(t.dataset.k)openK(t.dataset.k);else if(t.dataset.c)openC(t.dataset.c);else open(t.dataset.id)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open'))close();if(e.key==='Enter'&&e.target.matches('.dli'))open(e.target.dataset.id)});
 document.getElementById('x').addEventListener('click',()=>close());ov.addEventListener('click',()=>close());
 
-const VIEWS=['agenda','updates','priorities','dgs','targets','status','all','procedures'];let cur='agenda';
-{const tb=document.querySelectorAll('#tabs a');const sp=(a,n)=>{const s=document.createElement('span');s.textContent=n;a.appendChild(s)};sp(tb[6],IT.length);sp(tb[1],NV.filter(u=>recent(u.data)).length);}
-function show(v){if(!VIEWS.includes(v))v='agenda';cur=v;VIEWS.forEach(x=>{document.getElementById('v-'+x).hidden=x!==v});
+const VIEWS=['updates','priorities','dgs','targets','status','all','procedures'];let cur='updates';
+{const tb=document.querySelectorAll('#tabs a');const sp=(a,n)=>{const s=document.createElement('span');s.textContent=n;a.appendChild(s)};sp(document.querySelector('#tabs a[data-v=all]'),IT.length);sp(document.querySelector('#tabs a[data-v=updates]'),NV.filter(u=>recent(u.data)).length);}
+function show(v){if(!VIEWS.includes(v))v='updates';cur=v;VIEWS.forEach(x=>{document.getElementById('v-'+x).hidden=x!==v});
   document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.v===v?'page':'false'));
   try{localStorage.setItem('clt-view',v)}catch(e){}if(v==='agenda')requestAnimationFrame(drawTL)}
 const fromHash=()=>{const h=location.hash.slice(1);if(VIEWS.includes(h)){close(true);show(h);window.scrollTo(0,0);return}
@@ -474,7 +508,7 @@ document.getElementById('tabs').addEventListener('click',e=>{const a=e.target.cl
 {const s=document.getElementById('selDg');s.innerHTML=dgOptions(SEL.dg,false);s.value=SEL.dg;
  s.addEventListener('change',e=>{SEL.dg=e.target.value;try{localStorage.setItem('clt-sel',JSON.stringify(SEL))}catch(err){}drawDGs();if(MODE==='dg'){drawOverview();lanesHTML()}})}
 drawFilters();drawOverview();lanesHTML();drawPrios();drawDGs();drawMap();drawCards();drawTargets();drawUpdates();setMode(MODE);
-{let v0='agenda';try{v0=localStorage.getItem('clt-view')||'agenda'}catch(e){}const h=location.hash.slice(1);show(VIEWS.includes(h)?h:v0);}
+{let v0='updates';try{v0=localStorage.getItem('clt-view')||'updates'}catch(e){}const h=location.hash.slice(1);show(VIEWS.includes(h)?h:v0);}
 window.addEventListener('hashchange',fromHash);fromHash();
 }
 </script>

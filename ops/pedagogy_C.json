@@ -1,0 +1,1310 @@
+{
+ "cards": {
+  "clima-2040": {
+   "target": [
+    {
+     "v": "-90%",
+     "t": "The EU as a whole must cut net greenhouse gas emissions by 90% by 2040 compared with 1990. 'Net' means emissions minus what forests, soils and technologies remove from the air."
+    },
+    {
+     "v": "≤ 5%",
+     "t": "From 2036, international carbon credits worth up to 5% of 1990 net emissions may count towards the target. Credits pay for verified cuts in other countries; the cap limits how much effort can be moved abroad."
+    },
+    {
+     "v": "≈ -85%",
+     "t": "If the full 5% of credits is used, emissions inside the EU must still fall by about 85%. This is an implied figure, not a separate legal target."
+    },
+    {
+     "v": "2031-2035",
+     "t": "Before credits count from 2036, a pilot phase may test them in 2031-2035. The aim is to build quality checks and a supply of credible projects in time."
+    },
+    {
+     "v": "2027 → 2028",
+     "t": "The carbon market for heating and road fuels (ETS2) starts one year later than planned. Governments feared a jump in household energy bills."
+    },
+    {
+     "v": "every 2 years",
+     "t": "The Commission checks progress every two years, looking at competitiveness, energy prices and removals. If conditions change, it may propose to adjust the target: a political safety valve."
+    }
+   ],
+   "background": [
+    "The European Climate Law turned the EU's climate goals into binding law. It already fixed a 55% net cut by 2030 and climate neutrality by 2050. Neutrality means remaining emissions are balanced by removals.",
+    "The 2040 target fills the 20-year gap between those two points. Investors in long-lived assets, such as steel plants or power grids, need to know the path after 2030. The target will steer the next sectoral laws, such as the Emissions Trading System (ETS).",
+    "The target binds the EU collectively, not each Member State. Sectoral laws then share out the effort. Flexibilities were the price of agreement: international credits under Article 6 of the Paris Agreement, a role for permanent removals and a one-year delay of ETS2.",
+    "The two-yearly review lets the Commission propose changes if prices or competitiveness worsen. It offers a way to correct course, but also creates some doubt about how stable the target is."
+   ],
+   "lettura": "The 2040 target is the anchor for all EU climate law after 2030. Its flexibilities show how the EU now balances climate ambition against cost and competitiveness.",
+   "verifica_add": ""
+  },
+  "clima-ets-review": {
+   "target": [
+    {
+     "v": "3.7% → 1.7%",
+     "t": "The cap on total ETS emissions falls each year by a fixed share: 3.7% in 2031-2035, then 1.7% from 2036. This is slower than today's 4.3-4.4%, so allowances last into the 2040s; Parliament's ENVI committee wants a steeper early path (3.8/3.7/2.7/1.7%)."
+    },
+    {
+     "v": "2.7%",
+     "t": "If international credits cannot be bought, the cap would fall by 2.7% a year from 2036 instead of 1.7%. The steeper path keeps the overall effort when cuts abroad are not available."
+    },
+    {
+     "v": "260 m",
+     "t": "Up to 260 million extra allowances would be auctioned in 2036-2040 to buy up to 260 million tonnes of international credits. Firms get more allowances, while the matching cut happens abroad; Parliament's ENVI committee wants only 140 million."
+    },
+    {
+     "v": "+250 m",
+     "t": "The system makes room for 250 million extra allowances linked to permanent carbon removals in the EU, certified under the CRCF. Removals, such as storing CO2 captured from biomass or the air, balance emissions that are very hard to cut. A further 10 million are a contingency."
+    },
+    {
+     "v": "400 m",
+     "t": "400 million allowances are set aside in 2028-2031 for the Industrial Decarbonisation Bank's 'Investment Booster'. Their value funds clean industrial projects early, when firms need capital most."
+    },
+    {
+     "v": "80% / 20%",
+     "t": "From 2031, free allowances depend on a verified decarbonisation plan. A firm gets 80% when the plan is approved, and the last 20% only if it actually cuts emissions. Free allocation becomes a reward for transition, not a right."
+    },
+    {
+     "v": "15%",
+     "t": "Industries covered by the carbon border levy (CBAM), such as steel and cement, are losing free allowances step by step. The proposal gives back 15% of the amount phased out, from 2028, and stretches the phase-out to 2038."
+    },
+    {
+     "v": "24% → 12%",
+     "t": "Each year the reserve absorbs a share of the surplus allowances in circulation. Halving that intake rate from 2028 withdraws fewer allowances, so the market tightens less and prices rise less."
+    },
+    {
+     "v": "≥ 50%",
+     "t": "At least half of what Member States earn from auctioning allowances must go to defined climate priorities. Parliament's ENVI committee wants 75%; the rest can go to general budgets."
+    }
+   ],
+   "background": [
+    "The EU Emissions Trading System (ETS) is a 'cap-and-trade' market. The EU caps total emissions from power plants, industry, aviation and shipping. Firms surrender one allowance per tonne of CO2 and can buy or sell allowances.",
+    "The cap falls every year by the linear reduction factor, so allowances become scarcer and dearer. The carbon price then pushes firms to cut emissions where it is cheapest. Current rules run only to 2030, so a new phase is needed for the 2040 target.",
+    "The review balances two goals. It keeps a falling cap, but eases the path with a slower decline, international credits and removals. Free allowances, given to industries at risk of moving production abroad, stay until 2040 but become conditional.",
+    "Companion proposals update the benchmarks for free allocation in 2026-2030 and the rules on monitoring, reporting and verification (MRV). Parliament's ENVI committee wants more ambition; parts of industry want more relief."
+   ],
+   "lettura": "The ETS is the EU's main climate tool and a large source of national revenue. This review decides what carbon will cost European industry until 2040.",
+   "verifica_add": "The mechanics of the 2.7% fallback, the 250 m removals allowances and the Investment Booster are explained from the card's summary, not from the legal text."
+  },
+  "clima-msr": {
+   "target": [
+    {
+     "v": "400 m → 700 m",
+     "t": "Allowances held in the reserve above a ceiling are cancelled for good. The deal raises that ceiling from 400 to 700 million, so up to 300 million more allowances stay available as a buffer."
+    },
+    {
+     "v": "> 3 bn",
+     "t": "Since 2023, more than 3 billion allowances held in the reserve have been cancelled. This shows how large the past surplus was, and how much invalidation has tightened the market."
+    }
+   ],
+   "background": [
+    "The Market Stability Reserve (MSR) is the Emissions Trading System's (ETS) automatic stabiliser for quantities. When too many allowances circulate, part of the surplus goes into the reserve. When too few circulate, allowances are released back to the market.",
+    "Allowances in the reserve above a fixed ceiling are invalidated, that is, cancelled permanently. This made the cap effectively tighter and supported prices after years of surplus.",
+    "In 2026 the Commission proposed to stop invalidation above 400 million and keep those allowances as a buffer. The aim was to have supply ready if the market became tight in the mid-2030s. Council and Parliament kept invalidation but raised the ceiling to 700 million."
+   ],
+   "lettura": "The file shows that the EU will adjust carbon-market supply under pressure from energy prices. A small technical change has a direct effect on the carbon price.",
+   "verifica_add": ""
+  },
+  "clima-ets2": {
+   "target": [
+    {
+     "v": "2028",
+     "t": "The second carbon market (ETS2) puts a carbon price on fuels for buildings, road transport and small industry from 2028. Fuel suppliers, not households, surrender allowances and pass the cost into prices."
+    },
+    {
+     "v": "-42%",
+     "t": "Emissions in ETS2 sectors must fall 42% by 2030 compared with 2005. The ETS2 cap is set to deliver this cut."
+    },
+    {
+     "v": "€45/t",
+     "t": "If the ETS2 price rises above €45 per tonne, extra allowances are released. The trigger is set in 2020 prices, so it rises with inflation."
+    },
+    {
+     "v": "20 → 40 m",
+     "t": "When the price trigger applies, the reserve now releases 40 million allowances instead of 20 million. More supply brakes the price rise faster."
+    },
+    {
+     "v": "600 m",
+     "t": "The ETS2 reserve holds 600 million allowances for release during price spikes. They now stay valid after 2030, so the whole stock remains usable."
+    },
+    {
+     "v": "≤ €3 bn",
+     "t": "The European Investment Bank can advance up to €3 billion to Member States in 2026-2027. The money supports measures before ETS2 starts; the figure was first announced as €6 billion."
+    }
+   ],
+   "background": [
+    "ETS2 is a separate emissions trading system for fuels used in buildings, road transport and small industry. It works 'upstream': fuel suppliers buy allowances, and the cost reaches consumers through fuel and heating prices. It was created by the 2023 revision of the Emissions Trading System (ETS).",
+    "The political risk is a visible jump in household bills. Many governments and MEPs feared price spikes at the start. The reform delays the start to 2028 and strengthens the ETS2 Market Stability Reserve (MSR), which releases allowances when prices rise.",
+    "Auctions still begin in 2027, so revenue arrives before the price bites. The Social Climate Fund and a frontloading facility with the European Investment Bank (EIB) support the switch. They help vulnerable households move early to cleaner heating and transport."
+   ],
+   "lettura": "ETS2 brings carbon pricing directly to citizens' heating and fuel bills. Its design tests whether the EU can price emissions without a social backlash.",
+   "verifica_add": ""
+  },
+  "clima-cars": {
+   "target": [
+    {
+     "v": "2025-2027",
+     "t": "Carmakers may meet their CO2 targets on average over 2025, 2026 and 2027, not year by year. A weak year can be offset by a better one, which avoids fines for 2025 alone."
+    },
+    {
+     "v": "-100% → -90%",
+     "t": "The Commission proposes that new cars in 2035 emit on average 90% less CO2 than the 2021 fleet, instead of 100% less. This leaves room for some plug-in hybrid or combustion-engine cars after 2035."
+    },
+    {
+     "v": "≈ 11 g/km",
+     "t": "A 90% cut means the average new car in 2035 may emit about 11 grams of CO2 per km. The figure is approximate, derived from the 2021 baseline."
+    },
+    {
+     "v": "10%",
+     "t": "Carmakers must offset the remaining 10% with credits for low-carbon steel made in the EU or for sustainable fuels. The extra emissions are compensated elsewhere, and EU green steel gets a market."
+    },
+    {
+     "v": "-50% → -40%",
+     "t": "Vans would have to cut CO2 by 40% by 2030 instead of 50%, compared with 2021. This gives van makers more time."
+    },
+    {
+     "v": "87.5%",
+     "t": "Parliament's ENVI text sets -95% for cars in 2035, but allows up to 7.5 points from steel credits. The real tailpipe cut can therefore be as low as 87.5%."
+    }
+   ],
+   "background": [
+    "The EU regulates CO2 from new cars and vans through fleet-wide targets for each manufacturer. The average emissions of all new vehicles a carmaker sells must stay below its limit. Exceeding it triggers a fine per gram of excess and per vehicle sold.",
+    "The 2023 law required a 100% cut by 2035, which in practice meant only zero-emission new cars. With slow electric-car sales, carmakers warned of large fines from 2025.",
+    "The Commission answered in two steps. In 2025 it allowed three-year averaging for 2025-2027. In December 2025 it proposed a -90% target for 2035, with the gap offset by green steel or sustainable fuels.",
+    "It also proposes super-credits for small, affordable EU-made electric cars. A super-credit counts a car as more than one vehicle in the fleet average. Parliament's committees want a looser text; Germany and France back 90% without compensation."
+   ],
+   "lettura": "This file is the main test of the EU's choice to end new combustion-engine car sales in 2035. It sits where climate policy meets industrial policy for a key EU manufacturing sector.",
+   "verifica_add": ""
+  },
+  "clima-hdv": {
+   "target": [
+    {
+     "v": "2025-2029",
+     "t": "The amendment changes how truck makers earn emission credits in reporting years 2025 to 2029. They can collect more credits before 2030 and use them to comply with the 2030 target."
+    },
+    {
+     "v": "Q3 2027",
+     "t": "The Commission plans a full review of truck CO2 standards, with an impact assessment, in the third quarter of 2027. It may revisit the targets themselves, not only the credits."
+    }
+   ],
+   "background": [
+    "Heavy-duty vehicles (HDV), such as lorries and coaches, have their own CO2 standards under Regulation (EU) 2019/1242. As for cars, each manufacturer must cut the average emissions of its new vehicles. Targets become much stricter from 2030.",
+    "The system includes emission credits: a maker that beats its reduction path before 2030 earns credits it can use later. The 2025 proposal lets makers collect more credits before 2030, while keeping the targets unchanged. Urban buses are excluded.",
+    "The stated reason is the slow roll-out of charging points for trucks along motorways. Without chargers, hauliers buy few zero-emission trucks, so makers struggle to meet targets. The 2027 review will reassess the standards as a whole."
+   ],
+   "lettura": "Road freight is a large and hard-to-decarbonise source of emissions. The file shows how vehicle standards depend on infrastructure that the standards themselves cannot deliver.",
+   "verifica_add": "Credits mechanism summarised from the Parliament OEIL summary of procedure 2025/0423(COD); exact formulas not checked."
+  },
+  "clima-resilience": {
+   "target": [
+    {
+     "v": "≈ €50 bn/yr",
+     "t": "Climate extremes such as floods, storms and droughts cost the EU about €50 billion a year in the last four years. In the 1980s the figure was €8.6 billion a year, so losses are rising fast."
+    },
+    {
+     "v": "≈ 25%",
+     "t": "Only about a quarter of losses from natural disasters are insured. The rest falls on households, firms and public budgets: the 'protection gap'."
+    },
+    {
+     "v": "≈ €70 bn/yr",
+     "t": "The EU would need to invest roughly €70 billion a year to adapt to climate change. It is the yardstick for judging public and private funding."
+    },
+    {
+     "v": "4 → 1",
+     "t": "Four planning documents required under the Climate Law and the Governance Regulation merge into one national resilience plan. This cuts duplication and reporting."
+    },
+    {
+     "v": "≥ €30 bn",
+     "t": "The European Investment Bank will provide at least €30 billion for adaptation in 2026-2030. The law brings no new EU money, so this is the main financing signal."
+    },
+    {
+     "v": "Q3 2028",
+     "t": "The Commission is to adopt an EU-level strategic plan on climate resilience in the third quarter of 2028. It is the EU counterpart of the national plans."
+    }
+   ],
+   "background": [
+    "Climate policy has two sides: mitigation, which cuts emissions, and adaptation, which prepares for warming that will happen anyway. EU law has been much stronger on mitigation. Adaptation was mostly left to strategies and national plans.",
+    "The proposed Climate Resilience Law sets common rules. All planning uses one reference warming path: 1.5°C by 2030, 2°C by 2050, 3°C by 2100. No country can plan for a mild scenario to save money.",
+    "Regular risk assessments identify the main threats, such as heat, floods or drought. Each major risk gets a public 'risk owner', the authority accountable for managing it. This tackles a common problem: no one is clearly in charge.",
+    "The law creates duties but no new EU funding. Money must come from national budgets, the European Investment Bank (EIB) and insurance. A Climate Insurance Alliance aims to narrow the gap between insured and total losses."
+   ],
+   "lettura": "Rising climate damage is now a fiscal and financial-stability issue, not only an environmental one. The law moves adaptation from voluntary planning to legal obligations.",
+   "verifica_add": ""
+  },
+  "clima-scf": {
+   "target": [
+    {
+     "v": "€86.7 bn",
+     "t": "The Social Climate Fund can provide up to €86.7 billion in 2026-2032, including national co-financing. It is financed mainly by carbon pricing, so carbon revenue pays for its own social side effects."
+    },
+    {
+     "v": "≥ 25%",
+     "t": "Each Member State must co-finance at least 25% of its Social Climate Plan. This gives governments a stake in using the money well."
+    },
+    {
+     "v": "2026-2032",
+     "t": "The fund runs for seven years and starts before ETS2 prices reach households in 2028. Early money lets people invest in cleaner heating and transport before costs rise."
+    }
+   ],
+   "background": [
+    "ETS2 will raise the price of heating fuels, petrol and diesel. Poorer households spend a larger share of income on these and often cannot afford a heat pump or an electric car. Without support, carbon pricing would be regressive.",
+    "The Social Climate Fund (SCF) channels carbon revenue back to vulnerable households, transport users and micro-enterprises. It finances renovation, clean heating, zero-emission transport and temporary direct income support.",
+    "Each Member State drafts a Social Climate Plan with measures, costs and milestones. The Commission assesses and endorses it; payments then depend on progress. The logic is close to the Recovery and Resilience Facility (RRF): money against agreed milestones.",
+    "Plans were due by 30 June 2025, but many arrived late. By August 2026 five plans had been endorsed."
+   ],
+   "lettura": "The fund is the social counterpart of ETS2 and a test of public acceptance of carbon pricing for households. It also extends performance-based EU funding beyond the RRF.",
+   "verifica_add": ""
+  },
+  "ctx-climate-law": {
+   "target": [
+    {
+     "v": "-55%",
+     "t": "EU net greenhouse gas emissions must fall by at least 55% by 2030 compared with 1990. This target drove the 'Fit for 55' package of laws."
+    },
+    {
+     "v": "2050",
+     "t": "By 2050 the EU must reach climate neutrality: remaining emissions equal removals by forests, soils and technology. The goal binds the EU as a whole."
+    },
+    {
+     "v": "-90%",
+     "t": "The 2026 amendment adds a 90% net cut by 2040 compared with 1990. It bridges the 2030 and 2050 goals."
+    }
+   ],
+   "background": [
+    "The European Climate Law made the EU's climate goals legally binding in 2021. It does not regulate sectors itself. It sets the destination; other laws, such as the Emissions Trading System (ETS), set the route.",
+    "'Net' targets count removals by sinks, such as forests, against emissions. The law also created the European Scientific Advisory Board on Climate Change, an independent body that advises on targets and policy consistency.",
+    "The Commission assesses progress and can recommend action to Member States. The law was amended in 2026 to add the 2040 target."
+   ],
+   "lettura": "It is the legal backbone of EU climate policy: every sectoral climate law must serve its targets.",
+   "verifica_add": ""
+  },
+  "ctx-ets": {
+   "target": [
+    {
+     "v": "-62%",
+     "t": "The 2023 revision requires ETS sectors to cut emissions by 62% by 2030 compared with 2005. The cap path is set to deliver this."
+    },
+    {
+     "v": "≈ -50%",
+     "t": "By 2024, emissions covered by the ETS had already fallen by about half since 2005. The system has delivered large cuts."
+    },
+    {
+     "v": "4.3% / 4.4%",
+     "t": "The cap falls by 4.3% of a reference amount each year in 2024-2027, and by 4.4% from 2028. This linear reduction factor sets how fast allowances become scarce."
+    },
+    {
+     "v": "-42%",
+     "t": "Buildings, road transport and small industry, covered by ETS2, must cut emissions by 42% by 2030 compared with 2005. ETS2 has its own cap."
+    }
+   ],
+   "background": [
+    "The Emissions Trading System (ETS), launched in 2005, caps emissions from power, industry, aviation and maritime shipping. Firms surrender one allowance per tonne of CO2. Allowances are auctioned or, for industries at risk of relocating abroad, partly given free.",
+    "The 2023 revision tightened the cap for the 'Fit for 55' goals. It also phases out free allocation in 2026-2034 for sectors covered by the Carbon Border Adjustment Mechanism (CBAM). CBAM instead charges a carbon price on imports.",
+    "The Market Stability Reserve (MSR) manages the surplus. It absorbs allowances when too many circulate and releases them when too few do. Allowances in the reserve above 400 million are invalidated.",
+    "The revision also created ETS2 for buildings, road transport and small industry, from 2028. ETS2 has a separate cap and is linked to the Social Climate Fund."
+   ],
+   "lettura": "The ETS prices most EU power and industrial emissions and funds national climate spending. Understanding it is key to most energy and industry files.",
+   "verifica_add": ""
+  },
+  "ctx-co2-cars": {
+   "target": [
+    {
+     "v": "-100%",
+     "t": "Under the 2023 law, new cars and vans sold from 2035 must emit zero CO2 from the tailpipe. In practice this ends sales of new petrol and diesel cars."
+    },
+    {
+     "v": "-50%",
+     "t": "New vans must emit on average 50% less CO2 in 2030 than in 2021. The Commission now proposes to lower this to 40%."
+    }
+   ],
+   "background": [
+    "The regulation sets CO2 limits for the average of each manufacturer's new cars and vans sold in the EU. Targets are percentage cuts from the 2021 fleet average. A maker can still sell some high-emission models if others are clean.",
+    "Makers above their target pay an excess emissions premium for each gram over and each vehicle sold. They can also pool with other makers to meet a common target.",
+    "Because emissions are measured at the tailpipe, the 2035 target allows only battery-electric or hydrogen cars. That choice is now under review: the December 2025 proposal would set -90%."
+   ],
+   "lettura": "The law shapes the future of Europe's car industry and its jobs. It is also central to cutting transport emissions, which have fallen less than other sectors.",
+   "verifica_add": ""
+  },
+  "env-water": {
+   "target": [
+    {
+     "v": "≥ 10%",
+     "t": "Member States should use water at least 10% more efficiently by 2030. This is a recommendation, not binding law; each country sets its own national target."
+    },
+    {
+     "v": "8%-57%",
+     "t": "Between 8% and 57% of drinking water is lost through leaking pipes, depending on the Member State. Repairing networks offers large savings."
+    },
+    {
+     "v": "> €15 bn",
+     "t": "The European Investment Bank plans over €15 billion of water lending in 2025-2027. It finances projects such as networks, treatment and reuse."
+    },
+    {
+     "v": "€3.1 bn",
+     "t": "In the 2026 cohesion mid-term review, €3.1 billion of cohesion funds moved to water resilience. This is reprogramming of existing money, not new money."
+    },
+    {
+     "v": "2.4%",
+     "t": "Only 2.4% of EU wastewater is reused, for example to irrigate crops. Reuse can ease shortages in dry regions."
+    },
+    {
+     "v": "> 30",
+     "t": "The strategy lists over 30 actions, of which 7 were completed by October 2026. This gives a rough measure of delivery."
+    }
+   ],
+   "background": [
+    "Water stress is no longer limited to southern Europe. About 30% of EU land faces scarcity each year, and most surface waters are not in good ecological status. Pollution, leaks and over-abstraction all play a role.",
+    "EU water law already exists, notably the Water Framework Directive. The strategy adds no new law. It pushes implementation, efficiency and investment through a recommendation, funding and structured dialogues with each Member State.",
+    "It has three aims: restore the natural water cycle, build a 'water-smart' economy that uses less and reuses more, and secure clean, affordable water. A follow-up European water initiative is planned for 2027."
+   ],
+   "lettura": "Water is a constraint for farming, industry and energy. The strategy frames water as a competitiveness and security issue, not only an environmental one.",
+   "verifica_add": ""
+  },
+  "env-omnibus": {
+   "target": [
+    {
+     "v": "≈ €1 bn/yr",
+     "t": "The Commission estimates the package saves firms about €1 billion a year in administrative costs. These are costs of reporting and paperwork, not of meeting environmental standards."
+    },
+    {
+     "v": "6",
+     "t": "The package contains six separate legislative proposals. They amend different laws, so Council and Parliament negotiate each one on its own track."
+    },
+    {
+     "v": "≈ €11 bn/yr",
+     "t": "All omnibus and simplification proposals together would save about €11 billion a year. This total covers all policy areas, not only environment."
+    },
+    {
+     "v": "€37.5 bn/yr",
+     "t": "The Commission aims to cut annual administrative costs by €37.5 billion by the end of 2029. Each omnibus contributes a share of this goal."
+    },
+    {
+     "v": "-25% / -35%",
+     "t": "The horizontal goal is to cut administrative burden by 25% for all firms and 35% for SMEs by 2029. Small firms get a higher target because fixed paperwork costs weigh more on them."
+    }
+   ],
+   "background": [
+    "An 'omnibus' is one package that amends several laws at once. Since 2025 the Commission has used omnibuses to cut reporting and permitting burdens in many fields. This one, the eighth, covers environmental law.",
+    "For example, the Industrial Emissions Directive (IED) no longer requires transformation plans. The SCIP database (Substances of Concern In articles as such or in complex objects (Products)) is repealed; its information moves to the Digital Product Passport. A Regulation on speeding up environmental assessments (RSEA) sets deadlines and single contact points for permits.",
+    "Extended producer responsibility (EPR) makes producers pay for managing their products' waste. Firms selling in several countries must appoint an authorised representative in each. The omnibus suspended this duty pending the Circular Economy Act; the Council dropped that suspension.",
+    "The Commission says environmental targets do not change, only procedures. Non-governmental organisations (NGOs) and trade unions argue that less reporting and faster permits weaken protection in practice."
+   ],
+   "lettura": "The file tests the simplification agenda: can the EU cut costs for firms without lowering environmental outcomes?",
+   "verifica_add": ""
+  },
+  "env-cea": {
+   "target": [
+    {
+     "v": "12% → 24%",
+     "t": "The circularity rate is the share of materials used in the EU that comes from recycled waste. It was 12.2% in 2024; the Clean Industrial Deal aims to double it by 2030."
+    },
+    {
+     "v": "≈ 40%",
+     "t": "Construction and demolition produce about 40% of all EU waste. This is why the Act starts with construction materials."
+    },
+    {
+     "v": "≈ 1%",
+     "t": "Only about 1% of materials from demolition are typically reused. The gap shows how much material value is lost."
+    },
+    {
+     "v": "x2",
+     "t": "Global demand for critical raw materials is expected to double by 2040. Recovering them from waste, such as old electronics, reduces dependence on imports."
+    }
+   ],
+   "background": [
+    "A circular economy keeps materials in use through repair, reuse and recycling. EU progress has been slow: the circularity rate rose only from 10.7% in 2010 to 12.2% in 2024.",
+    "Two problems explain this. Virgin materials are often cheaper than recycled ones, partly because their environmental costs are not priced. And national rules differ on when waste stops being waste, which blocks cross-border trade in recycled materials.",
+    "The Act aims to create a single market for secondary raw materials. It would set EU-wide 'end-of-waste' criteria, starting with construction, plastics and textiles. Firms could meet extended producer responsibility (EPR) duties once, for the whole EU.",
+    "The proposal is delayed. The Regulatory Scrutiny Board (RSB), the Commission's internal quality check, questioned the impact assessment. Adoption is now expected in 2027."
+   ],
+   "lettura": "The Act links environmental and industrial policy: more recycling cuts waste and raw-material imports. It also extends the single market to waste flows.",
+   "verifica_add": ""
+  },
+  "env-chemicals": {
+   "target": [
+    {
+     "v": "≥ €363 m/yr",
+     "t": "The Commission estimates industry will save at least €363 million a year. Savings come from simpler labelling, cosmetics and fertiliser rules."
+    },
+    {
+     "v": "1.2 / 0.9 mm",
+     "t": "Hazard labels must use letters at least 1.2 mm high, or 0.9 mm on packs up to 125 ml. A fixed minimum keeps warnings readable without forcing oversized labels on small packs."
+    },
+    {
+     "v": "15 months",
+     "t": "When a chemical is classified as more hazardous, suppliers have 15 months to update labels. This balances quick warnings for users against the cost of relabelling stock."
+    },
+    {
+     "v": "6 / 12 months",
+     "t": "Cosmetics with newly classified CMR substances must leave the market within 6 months (new placing on the market) and 12 months (existing stock). The deal made this faster than the Commission proposed."
+    }
+   ],
+   "background": [
+    "EU chemicals law rests on two pillars. REACH (Registration, Evaluation, Authorisation and Restriction of Chemicals) requires firms to register substances and show safe use. CLP (Classification, Labelling and Packaging) sets how hazards are classified and shown on labels.",
+    "The omnibus makes targeted changes to CLP, cosmetics and fertiliser rules. It allows more digital labelling and fixes minimum font sizes. Substances that are carcinogenic, mutagenic or toxic for reproduction (CMR) must still leave cosmetics.",
+    "The bigger change is political. The Commission had promised a full REACH revision in its 2020 Chemicals Strategy. In April 2026 it dropped it, choosing smaller annex changes by comitology instead.",
+    "Comitology means measures adopted by the Commission with a committee of Member State experts, without a full legislative procedure. The choice reflects the sector's crisis: high energy costs and plant closures."
+   ],
+   "lettura": "The file shows the shift from regulatory ambition to competitiveness in EU chemicals policy. It affects a large industry and the protection of health and the environment.",
+   "verifica_add": ""
+  },
+  "env-eudr": {
+   "target": [
+    {
+     "v": "30 Dec 2026",
+     "t": "Large and medium operators must comply from 30 December 2026. They must show their products do not come from recently deforested land."
+    },
+    {
+     "v": "30 Jun 2027",
+     "t": "Micro and small operators get six more months, until 30 June 2027. Those already covered by the EU Timber Regulation do not get this extra time."
+    },
+    {
+     "v": "2",
+     "t": "The application date was postponed twice, each time by one year. Regulation 2024/3234 made the first delay and Regulation 2025/2650 the second."
+    },
+    {
+     "v": "≈ -75%",
+     "t": "The Commission estimates that simplification cuts yearly compliance costs by about 75% versus the original law. Savings come from lighter duties for downstream firms and small producers."
+    },
+    {
+     "v": "30 Dec 2027",
+     "t": "From 30 December 2027, new products such as soluble coffee and palm-oil derivatives come into scope. Others, such as leather, leave it."
+    },
+    {
+     "v": "1 Dec 2029",
+     "t": "National customs systems must be linked to TRACES NT, the Commission's trade-control platform, by 1 December 2029. Customs can then check due diligence statements electronically."
+    }
+   ],
+   "background": [
+    "EU consumption of products such as soy, palm oil, cocoa and beef drives deforestation abroad. The EU Deforestation Regulation (EUDR) bans placing such products on the EU market unless they are deforestation-free and legally produced.",
+    "It covers seven commodities (cattle, cocoa, coffee, oil palm, rubber, soya and wood) and products made from them. Operators must run due diligence: collect the location of the plot of production, assess the risk and file a statement.",
+    "Firms, trading partners and some Member States said supply chains and the IT system were not ready. The EU delayed the law twice and simplified it. Downstream firms now mainly pass on data; micro and small primary producers file a one-off simplified declaration.",
+    "The core ban was kept. A 'no-risk' country category, requested by some Member States, was not created."
+   ],
+   "lettura": "The EUDR is a landmark attempt to regulate global supply chains through access to the EU market. Its delays show the tension between ambition, trade relations and feasibility.",
+   "verifica_add": ""
+  },
+  "env-nature-credits": {
+   "target": [
+    {
+     "v": "2027",
+     "t": "By 2027 the Commission plans EU governance principles and a certification framework for nature credits. Certification is what makes a credit trustworthy for buyers."
+    },
+    {
+     "v": "mid-2026",
+     "t": "An expert group was due to deliver technical criteria and a method outline by mid-2026. These are the building blocks for certification."
+    },
+    {
+     "v": "$200 bn/yr",
+     "t": "Under the Convention on Biological Diversity, countries aim to mobilise $200 billion a year for biodiversity by 2030. The EU cites it to show the size of the finance gap."
+    }
+   ],
+   "background": [
+    "A nature credit is a certificate for a measured improvement in nature, for example a restored wetland. A company or investor buys it and so pays for the action.",
+    "Voluntary nature markets exist but are small, and their quality varies. Buyers cannot easily tell whether a credit reflects real gains. The roadmap aims to set common EU methods so credits become credible and investable.",
+    "It builds on the CRCF (the Union certification framework for permanent carbon removals, carbon farming and carbon storage in products). An expert group designs criteria; a certification framework follows by 2027, and possibly an EU registry after 2028."
+   ],
+   "lettura": "Public budgets cannot pay for all nature restoration. Nature credits are the EU's attempt to bring in private money without greenwashing.",
+   "verifica_add": ""
+  },
+  "env-nature-review": {
+   "target": [],
+   "background": [
+    "The Birds Directive and the Habitats Directive are the core of EU nature law. They protect listed species and habitats. Sites designated under both form the Natura 2000 network of protected areas.",
+    "Inside Natura 2000, plans or projects that may harm a site need an 'appropriate assessment'. They can go ahead only if they do not damage the site, or for overriding public interest with compensation. Farmers, builders and energy developers often see this as a source of delay.",
+    "The Commission work programme for 2027 (CWP 2027) announces a review for the third quarter of 2027. Its form is still open: legislative or not. It is part of the wider simplification drive."
+   ],
+   "lettura": "Any change would touch the EU's strongest environmental protections. It will show how far simplification reaches into nature law.",
+   "verifica_add": ""
+  },
+  "env-soil": {
+   "target": [
+    {
+     "v": "60-70%",
+     "t": "An estimated 60-70% of EU soils are unhealthy, for example through erosion, compaction, pollution or loss of organic matter. Unhealthy soils produce less and store less carbon and water."
+    },
+    {
+     "v": "2050",
+     "t": "The long-term aim is for all EU soils to be healthy by 2050. It is a goal, not a binding obligation on landowners."
+    },
+    {
+     "v": "≥ €50 bn/yr",
+     "t": "The Commission estimates that soil degradation costs the EU at least €50 billion a year. Costs include lower yields, flood damage and clean-up of contaminated land."
+    },
+    {
+     "v": "16 Dec 2028",
+     "t": "Member States must transpose the directive into national law by 16 December 2028, three years after entry into force."
+    },
+    {
+     "v": "18 months",
+     "t": "Within 18 months, the Commission must publish a watch list of emerging soil contaminants, such as PFAS and pesticides. A watch list tracks substances of concern before any limits are set."
+    },
+    {
+     "v": "10 years",
+     "t": "Member States have 10 years to set up a public register of potentially contaminated sites. Mapping comes first, so that risks can then be addressed."
+    },
+    {
+     "v": "16 Dec 2031",
+     "t": "Member States report on soil health for the first time by 16 December 2031. The first data will set the baseline for later assessments."
+    }
+   ],
+   "background": [
+    "Before this directive, the EU had laws on water and air but none on soil. Soil degradation is slow and invisible, so it was rarely a priority. Yet healthy soil underpins farming, stores carbon and absorbs water.",
+    "The Soil Monitoring Law sets a common method. Member States measure soil health with shared indicators ('descriptors') and an EU sampling method. The Commission strengthens LUCAS Soil, the soil module of the Land Use/Cover Area frame statistical Survey (LUCAS).",
+    "The final law is mainly about data. It sets no new obligations for farmers or landowners, and its sustainability targets are non-binding. The strongest duty concerns contaminated sites: unacceptable risks must be addressed.",
+    "Parliament and Council removed binding obligations for farmers from the 2023 proposal. Non-governmental organisations (NGOs) say the law is weaker than planned. Per- and polyfluoroalkyl substances (PFAS) are among the emerging contaminants to be watched."
+   ],
+   "lettura": "Soil is the basis of food security and a large carbon store. This law gives the EU its first comparable soil data, needed for any later policy.",
+   "verifica_add": ""
+  },
+  "ctx-ppwr": {
+   "target": [
+    {
+     "v": "-5% / -10% / -15%",
+     "t": "Each Member State must cut packaging waste per person by 5% by 2030, 10% by 2035 and 15% by 2040, compared with 2018. Prevention comes before recycling in the waste hierarchy."
+    },
+    {
+     "v": "65% → 70%",
+     "t": "At least 65% of all packaging waste must be recycled by 2025, rising to 70% by 2030."
+    },
+    {
+     "v": "50% → 55%",
+     "t": "Plastic packaging has lower targets: 50% recycled by 2025 and 55% by 2030. Plastics are harder to recycle than glass or paper."
+    },
+    {
+     "v": "90%",
+     "t": "By 2029, 90% of single-use plastic bottles and metal drink containers must be collected separately. In practice this usually requires deposit-return systems."
+    },
+    {
+     "v": "2030",
+     "t": "From 2030, all packaging must be recyclable in an economically viable way. Designs that cannot be recycled at scale will lose access to the market."
+    },
+    {
+     "v": "12 Aug 2026",
+     "t": "The Regulation applies from 12 August 2026. From that date, PFAS ('forever chemicals') above set limits are banned in food-contact packaging."
+    }
+   ],
+   "background": [
+    "Packaging waste was growing fast. Without action, it was projected to rise 19% by 2030, and plastic packaging waste by up to 46%. The old directive left much to national choice, which fragmented the single market.",
+    "The Packaging and Packaging Waste Regulation (PPWR) replaces the directive with a regulation, which applies directly in all Member States. This means one set of rules on design, labelling and recyclability across the EU.",
+    "It works along the whole chain: less packaging, more reuse, recyclable design, recycled content and separate collection. Measures phase in from 2026 to 2040.",
+    "Producers finance waste management through extended producer responsibility (EPR). The environmental omnibus proposed suspending some EPR representative rules; the outcome is still open. Per- and polyfluoroalkyl substances (PFAS) are restricted in food-contact packaging."
+   ],
+   "lettura": "Packaging touches nearly every product sold in the single market. The PPWR shows the shift from directives to directly applicable regulations for product rules.",
+   "verifica_add": ""
+  },
+  "ctx-nrl": {
+   "target": [
+    {
+     "v": "≥ 20%",
+     "t": "By 2030, restoration measures must cover at least 20% of EU land and sea areas. The target is EU-wide; national plans share the effort."
+    },
+    {
+     "v": "2050",
+     "t": "By 2050, all ecosystems in need of restoration must be restored. This is the long-term end point."
+    },
+    {
+     "v": "25,000 km",
+     "t": "By 2030, at least 25,000 km of rivers must be restored to a free-flowing state, for example by removing obsolete barriers."
+    },
+    {
+     "v": "30%",
+     "t": "By 2030, Member States must restore at least 30% of listed habitats not in good condition. Higher shares follow in later years."
+    }
+   ],
+   "background": [
+    "Protecting nature is not enough when much of it is already degraded. The Nature Restoration Regulation sets binding targets to restore ecosystems: forests, wetlands, rivers, farmland, seas and urban areas.",
+    "Each Member State drafts a national restoration plan, listing areas and measures. Drafts were due on 1 September 2026, with final plans within a year.",
+    "It was one of the most contested Green Deal laws and was adopted narrowly in 2024. Farming interests feared limits on land use."
+   ],
+   "lettura": "It is the first EU law with binding restoration targets across ecosystems. National plans will shape land use, farming and infrastructure for decades.",
+   "verifica_add": ""
+  },
+  "move-corporate-fleets": {
+   "target": [
+    {
+     "v": "69% / 55%",
+     "t": "By 2030, 69% of new cars registered by large companies EU-wide should be zero- or low-emission, and 55% fully zero-emission. These are EU averages; each Member State has its own target in an annex."
+    },
+    {
+     "v": "40% / 36%",
+     "t": "For new company vans, the 2030 shares are 40% zero- or low-emission and 36% zero-emission. Van targets are lower because the clean-van market is less mature."
+    },
+    {
+     "v": "250 / €50 m",
+     "t": "Only companies with at least 250 employees and €50 million turnover are covered. Small and medium-sized enterprises are excluded."
+    },
+    {
+     "v": "2028",
+     "t": "From 2028, national subsidies would go only to clean vehicles made in the EU, according to the Council progress report. The rule ties climate goals to support for EU car production."
+    }
+   ],
+   "background": [
+    "Company cars matter more than their numbers suggest. They make up a high share of new registrations and are replaced quickly. They then feed the second-hand market, where many households buy their cars.",
+    "The proposal sets national targets for the share of zero- and low-emission vehicles in new cars and vans registered by large companies. Member States choose the tools, for example company-car taxation or purchase incentives. Targets differ by country, reflecting each economy's ability to absorb higher upfront costs.",
+    "It complements the CO2 standards for carmakers, which act on supply. This law acts on demand, by fleet buyers. Public support would be limited to EU-made clean vehicles.",
+    "Resistance is strong. Nine Member States proposed a non-binding framework instead, and Parliament's committees backed only 'aspirational' targets."
+   ],
+   "lettura": "The file shifts part of the electric-vehicle transition from carmakers to buyers. It also tests 'made in EU' conditions on subsidies.",
+   "verifica_add": "The proposal's definition of 'low-emission' vehicle was not checked; the Parliament OEIL summary gives none."
+  },
+  "move-stip": {
+   "target": [
+    {
+     "v": "≈ 20 Mt",
+     "t": "To meet EU mandates, aviation and shipping will need about 20 million tonnes (Mt) of sustainable fuels by 2035. That means 13.2 Mt of biofuels and 6.8 Mt of e-fuels. E-fuels are synthetic fuels made from renewable hydrogen and captured CO2."
+    },
+    {
+     "v": "€100 bn",
+     "t": "Building the plants to produce these fuels needs about €100 billion of investment by 2035. The plan seeks to mobilise this from public and private sources."
+    },
+    {
+     "v": "≥ €2.9 bn",
+     "t": "The plan aims to mobilise at least €2.9 billion of EU funding by end-2027. This is small against the needs; its role is to lower risk for private money."
+    },
+    {
+     "v": "≥ €2 bn",
+     "t": "InvestEU, the EU budget guarantee programme, should support at least €2 billion for these fuels to 2027. Guarantees reduce investors' risk."
+    },
+    {
+     "v": "€300 m",
+     "t": "The Hydrogen Bank supports hydrogen used in aviation and maritime fuels with €300 million. Clean hydrogen is the key input for e-fuels."
+    }
+   ],
+   "background": [
+    "ReFuelEU Aviation and FuelEU Maritime oblige fuel suppliers and ship operators to use growing shares of clean fuels. But these fuels barely exist at scale. Producers will not build costly plants without long-term buyers.",
+    "This is a classic coordination problem: buyers wait for supply, producers wait for guaranteed demand. The Sustainable Transport Investment Plan (STIP) tries to break the deadlock.",
+    "In the short term, it pools existing EU funds: InvestEU, the Innovation Fund, the Hydrogen Bank and Horizon Europe. In the medium term, it plans an intermediary to match fuel producers and buyers. This would reduce 'offtake' risk: the risk that no one buys a plant's output."
+   ],
+   "lettura": "Without these fuels, the EU's aviation and shipping climate laws cannot be met. The plan tests whether EU de-risking can trigger private investment in new technologies.",
+   "verifica_add": ""
+  },
+  "move-hsr": {
+   "target": [
+    {
+     "v": "2040",
+     "t": "By 2040 the EU wants a fast, well-functioning high-speed network, with the planned trans-European high-speed lines completed. This matches the TEN-T deadline for the extended core network."
+    },
+    {
+     "v": "€345 bn",
+     "t": "Finishing the planned high-speed lines of the trans-European network would cost about €345 billion by 2040. EU funds can cover only part of it."
+    },
+    {
+     "v": "4 h",
+     "t": "Berlin–Copenhagen should take 4 hours by train by 2030, against about 7 hours today. It illustrates the plan's aim of cutting journey times sharply."
+    },
+    {
+     "v": "6 h",
+     "t": "Sofia–Athens should take 6 hours by train by 2035. It is one of the flagship connections cited in the plan."
+    },
+    {
+     "v": "12,128 km",
+     "t": "The EU had 12,128 km of high-speed track in operation at the end of 2023. Gaps are concentrated at borders, where national networks meet."
+    }
+   ],
+   "background": [
+    "Europe has many high-speed lines, but they were built as national networks. At borders, trains face missing links, different signalling systems and scarce rolling stock. Ticketing is fragmented by operator.",
+    "The plan has four pillars: investment and interoperability, competitive rail services, innovation and harmonisation, and EU-level governance. It would set binding timelines for cross-border bottlenecks through corridor implementing decisions in 2027.",
+    "A central tool is the European Rail Traffic Management System (ERTMS), the common EU signalling system. It lets one train cross borders without switching equipment. National signalling should be replaced by ERTMS on the trans-European transport network (TEN-T) by 2040.",
+    "Follow-ups include the ticketing package, an ERTMS deployment plan and a revised mandate for the European Union Agency for Railways (ERA)."
+   ],
+   "lettura": "High-speed rail is a single-market and a climate project at once. Its delivery depends heavily on the next EU budget.",
+   "verifica_add": ""
+  },
+  "move-booking": {
+   "target": [
+    {
+     "v": "≥ 50%",
+     "t": "A rail operator with at least 50% of national passenger-km has 'significant market presence'. Such dominant operators face extra duties, because their sales platforms reach most passengers."
+    },
+    {
+     "v": "12 months",
+     "t": "Dominant operators' ticket platforms must sell all rail services, including competitors', within 12 months. This stops incumbents from using their sales channel to shut out new entrants."
+    },
+    {
+     "v": "5 months",
+     "t": "Tickets must go on sale at least 5 months before travel. Early sales help passengers plan cross-border trips and compare offers."
+    },
+    {
+     "v": "2 / 8 months",
+     "t": "When a ticket vendor asks, an operator must conclude a distribution agreement within 2 months, or 8 if both agree. Deadlines prevent operators from delaying access."
+    }
+   ],
+   "background": [
+    "A cross-border rail trip with several operators often means buying separate tickets. If one train is late and you miss the next, you may have no right to rerouting or compensation. This deters rail travel.",
+    "The package has three proposals. One requires operators to share their tickets with independent vendors, and dominant operators to sell everyone's tickets. Another extends passenger rights to single tickets that combine several operators.",
+    "The third replaces the 2009 code of conduct for computerised reservation systems with a multimodal booking regulation. It requires neutral display of offers, sorted by emissions where feasible."
+   ],
+   "lettura": "Easy cross-border ticketing is a precondition for rail to compete with flights. The file applies competition logic to digital sales platforms in transport.",
+   "verifica_add": ""
+  },
+  "move-driving-licences": {
+   "target": [
+    {
+     "v": "17",
+     "t": "Young people may drive a car from 17 if accompanied by an experienced driver. Supervised practice aims to make them safer once they drive alone."
+    },
+    {
+     "v": "≥ 2 years",
+     "t": "New drivers face a probation period of at least two years with stricter rules. Novice drivers are over-represented in crashes."
+    },
+    {
+     "v": "end-2030",
+     "t": "A mobile driving licence on a phone will be available EU-wide by the end of 2030. It becomes the main format; a physical card stays available on request."
+    },
+    {
+     "v": "15 / 5 years",
+     "t": "Licences for cars and motorcycles are valid 15 years (10 if used as ID), and 5 years for trucks and buses. Shorter validity for professional drivers means more frequent checks."
+    },
+    {
+     "v": "26/11/2028",
+     "t": "Member States must transpose the directive into national law by 26 November 2028."
+    },
+    {
+     "v": "−50% by 2030",
+     "t": "The EU aims to halve road deaths and serious injuries by 2030, and to get close to zero by 2050 ('Vision Zero'). Progress has been too slow, which motivated the package."
+    }
+   ],
+   "background": [
+    "EU driving licence rules are harmonised so that licences are recognised across Member States. This recast updates them for road safety and digitalisation.",
+    "Key changes: accompanied driving from 17, a probation period for novices and a digital licence on mobile phones. Holders of a car licence (category B) may drive alternatively fuelled vans up to 4.25 tonnes, which are heavier because of batteries.",
+    "A companion directive, (EU) 2025/2206, gives certain driving disqualifications effect across the EU. A driver banned for a serious offence in another Member State can no longer escape the ban at home."
+   ],
+   "lettura": "Road safety is an area where EU rules touch daily life directly. The file also shows the EU's push towards digital public documents.",
+   "verifica_add": ""
+  },
+  "move-fuels": {
+   "target": [
+    {
+     "v": "20 m",
+     "t": "The ETS review reserves 20 million emission allowances to support sustainable aviation fuel made in Europe. It links the carbon market to the fuel mandate."
+    },
+    {
+     "v": "2% / 70%",
+     "t": "Fuel supplied at EU airports must contain at least 2% sustainable aviation fuel from 2025, rising to 70% by 2050. The share rises in steps in between."
+    },
+    {
+     "v": "1.2% / 35%",
+     "t": "Within that, synthetic fuels made from hydrogen and captured CO2 must reach 1.2% in 2030 and 35% in 2050. A separate sub-target is needed because synthetic fuels cost more than biofuels."
+    },
+    {
+     "v": "−2% / ≈ −6% / −80%",
+     "t": "Ships above 5,000 gross tonnes must cut the greenhouse gas intensity of the energy they use. The cut is 2% in 2025, about 6% in 2030 and 80% in 2050. Intensity means emissions per unit of energy, so ships comply by switching fuels; the 2030 figure still needs checking."
+    }
+   ],
+   "background": [
+    "Aviation and shipping are hard to electrify, so they need low-carbon fuels. Two 2023 laws create the demand. ReFuelEU Aviation obliges fuel suppliers to blend minimum shares of sustainable aviation fuel (SAF) at EU airports. FuelEU Maritime caps the greenhouse gas (GHG) intensity of energy used by large ships.",
+    "The approach is a mandate, not a subsidy: it forces demand and lets the market find supply. Its weakness is cost. SAF is scarce and much dearer than kerosene, so airlines fear higher fares and loss of competitiveness.",
+    "The Commission work programme for 2027 announces a review of ReFuelEU Aviation for the second quarter of 2027. Its legal basis is Article 100(2) of the Treaty on the Functioning of the European Union (TFEU). Airlines want flexibility; fuel producers want stable demand."
+   ],
+   "lettura": "These mandates decide whether aviation and shipping cut emissions this decade. They also create the market for a new European clean-fuel industry.",
+   "verifica_add": ""
+  },
+  "move-simplification": {
+   "target": [],
+   "background": [
+    "The transport simplification package is one of the Commission's omnibuses: a single proposal amending several laws to cut burden. The Commission work programme for 2027 (CWP 2027) plans it for the first quarter of 2027.",
+    "Its only confirmed content is the repeal of Council Regulation (EEC) No 3916/90. That 1990 law allowed temporary measures in a serious crisis on the road haulage market and is now considered obsolete.",
+    "Other content is not yet public. Follow the proposal when it is adopted."
+   ],
+   "lettura": "It is part of the cross-cutting simplification agenda. Its real weight will depend on content not yet known.",
+   "verifica_add": ""
+  },
+  "move-cef": {
+   "target": [
+    {
+     "v": "€81.4 bn",
+     "t": "The Commission proposes €81.4 billion for the Connecting Europe Facility in 2028-2034. It funds cross-border transport and energy networks."
+    },
+    {
+     "v": "€51.5 bn",
+     "t": "Transport, including military mobility, gets €51.5 billion. CEF Transport had €25.8 billion in 2021-2027."
+    },
+    {
+     "v": "€17.65 bn",
+     "t": "Within transport, €17.65 billion would go to dual-use infrastructure usable by civilians and the military. That is about ten times the 2021-2027 amount; sources give slightly different figures (€17.5-17.7 bn)."
+    },
+    {
+     "v": "€29.9 bn",
+     "t": "Energy networks, such as cross-border electricity grids, get €29.9 billion."
+    }
+   ],
+   "background": [
+    "The Connecting Europe Facility (CEF) is the EU's main fund for trans-European networks in transport and energy. It co-finances projects with clear EU added value, such as cross-border rail links or power interconnectors.",
+    "The logic is a positive externality. A border link benefits both countries and the single market, but each government weighs only its own benefit. EU money closes the gap, so these projects get built.",
+    "The 2028-2034 proposal is part of the next Multiannual Financial Framework (MFF), the EU's long-term budget. Its novelty is a large military mobility strand. Final amounts will be settled only in the overall MFF deal."
+   ],
+   "lettura": "CEF is the money behind the TEN-T and high-speed rail goals. Its size, and the military share, show how defence is reshaping EU budget priorities.",
+   "verifica_add": ""
+  },
+  "ctx-tent": {
+   "target": [
+    {
+     "v": "2030 / 2040 / 2050",
+     "t": "The network has three layers with deadlines: core by 2030, extended core by 2040, comprehensive by 2050. The most important links come first."
+    },
+    {
+     "v": "≥ 160 km/h",
+     "t": "Passenger lines on the core and extended core must allow at least 160 km/h by 2040. This helps rail compete with cars and planes over medium distances."
+    },
+    {
+     "v": "740 m",
+     "t": "Freight lines and terminals must accommodate trains 740 metres long. Longer trains carry more goods per train, cutting rail freight costs."
+    },
+    {
+     "v": "9",
+     "t": "Nine European Transport Corridors structure the network across borders. They focus planning and funding on the main cross-border axes."
+    }
+   ],
+   "background": [
+    "The trans-European transport network (TEN-T) is the EU's plan for a connected network of railways, roads, waterways, ports and airports. The 2024 Regulation sets which links belong to it, their technical standards and deadlines.",
+    "Member States build and finance most projects; the EU coordinates and co-funds through the Connecting Europe Facility (CEF). Common standards, like train length and speed, make the network work as one.",
+    "The 2024 revision added an extended core layer for 2040 and military mobility requirements. Dual-use infrastructure must be able to carry military transport."
+   ],
+   "lettura": "TEN-T is the physical backbone of the single market. It is the yardstick for EU transport funding.",
+   "verifica_add": ""
+  },
+  "mare-oceans-pact": {
+   "target": [
+    {
+     "v": "30% / 10%",
+     "t": "By 2030, 30% of EU seas should be protected and 10% strictly protected. Only 12.3% is protected today, so the gap is large."
+    },
+    {
+     "v": "> €1 bn",
+     "t": "BlueInvest, the EU's investment support for the blue economy, should mobilise over €1 billion by 2028. It targets innovative ocean businesses that struggle to raise finance."
+    },
+    {
+     "v": "€40 m",
+     "t": "The EU gives €40 million to help developing countries implement the High Seas Treaty (BBNJ). The treaty protects marine life outside national waters."
+    },
+    {
+     "v": "2030",
+     "t": "The Digital Twin of the Ocean, a virtual model of the ocean built from data, should work by 2030. It lets policymakers test scenarios, for example on fishing or offshore wind."
+    },
+    {
+     "v": "2027",
+     "t": "The Pact announces a European Ocean Act, to be proposed by 2027. It would put key ocean goals into law."
+    }
+   ],
+   "background": [
+    "EU ocean policy was spread over many instruments: fisheries, environment, transport, energy and research. The European Ocean Pact puts them in one framework with six priorities, from ocean health to maritime security and ocean diplomacy.",
+    "It is a communication, so it creates no legal obligations. It sets priorities and announces follow-ups, chief among them a European Ocean Act and a revision of maritime spatial planning rules.",
+    "Maritime spatial planning decides which sea areas are used for what: fishing, wind farms, shipping or protection. As uses of the sea grow, this planning becomes a central coordination tool.",
+    "Several follow-ups have already come: the evaluation of the Common Fisheries Policy (CFP), OceanEye, the coastal and islands strategies and Vision 2040. A European Ocean Board met for the first time in March 2026."
+   ],
+   "lettura": "The Pact gives the EU a single ocean agenda that joins economic, environmental and security goals. It is the umbrella for most DG MARE files.",
+   "verifica_add": ""
+  },
+  "mare-fisheries-funding": {
+   "target": [
+    {
+     "v": "100%",
+     "t": "EU support for small-scale coastal fishing can cover up to 100% of eligible costs. Small boats have thin margins and are central to coastal communities."
+    },
+    {
+     "v": "≈ 75%",
+     "t": "About three quarters of EU fishing vessels are small-scale coastal boats. That is why national plans must address them specifically."
+    },
+    {
+     "v": "≥ €2 bn",
+     "t": "Vision 2040 proposes reserving at least €2 billion for core Common Fisheries Policy functions in the 2028-2034 plans. This floor is not in the legal proposal itself."
+    }
+   ],
+   "background": [
+    "Until 2027, fisheries have their own fund, the European Maritime, Fisheries and Aquaculture Fund (EMFAF). For 2028-2034, the Commission proposes to merge most shared-management funds into one National and Regional Partnership (NRP) plan per Member State.",
+    "Shared management means the EU sets rules and budgets, while national authorities select and pay projects. NRP plans resemble Recovery and Resilience Plans: one negotiated plan per country covering many policies.",
+    "The fisheries part sets conditions inside these plans. Plans must address fisheries, aquaculture and coastal communities, especially small-scale coastal fishing. Beneficiaries must respect Common Fisheries Policy (CFP) rules for five years.",
+    "Fishing organisations and Parliament's fisheries committee (PECH) fear less visible and less secure funding. Inside a large national plan, fisheries could lose out to bigger priorities."
+   ],
+   "lettura": "The file is part of the wider move to single national plans in the next EU budget. For fisheries, the question is whether a small sector keeps secure funding.",
+   "verifica_add": ""
+  },
+  "mare-fishing-opps": {
+   "target": [
+    {
+     "v": "+44% / +71%",
+     "t": "Ministers raised the 2027 Baltic catch limits for sprat by 44% and for central Baltic herring by 71%. Limits follow scientific advice on each stock's state."
+    },
+    {
+     "v": "430 t / 266 t",
+     "t": "Eastern and western Baltic cod may only be caught as by-catch, within limits of 430 and 266 tonnes. The limits stay unchanged because both stocks are in poor condition."
+    },
+    {
+     "v": "−20%",
+     "t": "The Commission proposes cutting the 2027 catch limit for southern hake by 20%. Ministers set the final figure on 14-15 December 2026."
+    },
+    {
+     "v": "81%",
+     "t": "In the December 2025 deal, 81% of 2026 fishing opportunities in the Atlantic and Skagerrak-Kattegat were set at maximum sustainable yield. That is the largest catch a stock can sustain over time."
+    }
+   ],
+   "background": [
+    "Each year the Council sets total allowable catches (TACs): the maximum tonnes of each fish stock that may be caught. TACs are then split into national quotas using fixed keys, a principle called 'relative stability'.",
+    "Under Article 43(3) of the Treaty on the Functioning of the European Union (TFEU), the Council decides alone, without Parliament, on a Commission proposal. The proposal follows scientific advice, mainly from the International Council for the Exploration of the Sea (ICES).",
+    "The rule is to fish at maximum sustainable yield (MSY), meaning a fishing mortality rate (FMSY) that keeps the stock productive over time. Ministers weigh this against short-term income for fleets, so the December Council is a political bargain.",
+    "Many stocks are shared with the United Kingdom and Norway, so their TACs need international consultations first. Until then, the proposal marks them 'pm' (pro memoria), a placeholder."
+   ],
+   "lettura": "The annual TAC decision is one of the few cases where the Council legislates alone. It shows the trade-off between short-term fishing income and long-term stock health.",
+   "verifica_add": "The statement that both Baltic cod stocks are in poor condition reflects the by-catch-only regime on the card; the latest scientific advice was not checked."
+  },
+  "mare-coastal": {
+   "target": [
+    {
+     "v": "95 million",
+     "t": "About 95 million people, a fifth of the EU population, live in coastal communities in 22 countries. Their economic and social conditions are the strategy's focus."
+    },
+    {
+     "v": "up to €1 bn",
+     "t": "A blue economy investment instrument should mobilise up to €1 billion of equity by 2028. Equity is ownership capital, which young ocean firms often find hard to raise."
+    },
+    {
+     "v": "> €450 m",
+     "t": "The Sustainable Blue Economy Partnership, a joint research programme, will fund over €450 million by 2027."
+    },
+    {
+     "v": "124,000",
+     "t": "An offshore renewables skills partnership aims to train 124,000 people by 2030. Offshore wind can bring skilled jobs to coastal regions."
+    },
+    {
+     "v": "3",
+     "t": "The strategy rests on three priorities: prosperity, resilience and liveability. Liveability covers housing and services, not only the economy."
+    }
+   ],
+   "background": [
+    "Coastal areas face a mix of pressures: climate change and floods, pollution, overtourism, housing shortages and seasonal jobs. Coastal flood damage already costs about €1.25 billion a year.",
+    "This first EU strategy for coastal communities groups actions under three headings. Prosperity means a diversified blue economy, worth about €263 billion a year in gross value added (GVA). Resilience means adaptation and early warning; liveability means housing, culture and heritage.",
+    "It was adopted together with an islands strategy. It relies mainly on existing instruments and links to the Affordable Housing Act and the planned European Ocean Act."
+   ],
+   "lettura": "The strategy treats coasts as places where climate, housing and jobs problems meet. It brings a territorial, cohesion-style approach to ocean policy.",
+   "verifica_add": ""
+  },
+  "ctx-cfp": {
+   "target": [
+    {
+     "v": "2020",
+     "t": "All stocks had to be fished at maximum sustainable yield by 2020 at the latest. The deadline was missed for many stocks."
+    },
+    {
+     "v": "50% → 63%",
+     "t": "The share of stocks fished at sustainable levels rose from 50% in 2014 to 63% in 2022. Progress is real but slower than the law intended."
+    }
+   ],
+   "background": [
+    "Fish stocks are a common resource: each fisher gains from catching more, but overfishing harms all. The Common Fisheries Policy (CFP) addresses this by setting catch limits at EU level. Conserving marine biological resources is an exclusive EU competence.",
+    "The 2013 reform set the goal of fishing at maximum sustainable yield (MSY), the largest catch a stock can sustain over time. It introduced the landing obligation: fish caught must be landed and counted, not thrown back. Small 'de minimis' exemptions of up to 5-7% apply.",
+    "Regionalisation lets Member States sharing a sea basin propose detailed rules together. Advisory Councils, with about 60% sector and 40% other interests, advise on management."
+   ],
+   "lettura": "The CFP is one of the oldest common EU policies and a classic case of managing a shared resource. Its record shows the gap between rules and enforcement.",
+   "verifica_add": ""
+  },
+  "ctx-emfaf": {
+   "target": [
+    {
+     "v": "€6.108 bn",
+     "t": "The fund has €6.108 billion for 2021-2027. Most of it (€5.311 billion) is managed by Member States through national programmes."
+    },
+    {
+     "v": "≈ €1 bn",
+     "t": "About €1 billion goes to community-led local development. Local groups of fishers, firms and authorities choose projects for their own area."
+    }
+   ],
+   "background": [
+    "The European Maritime, Fisheries and Aquaculture Fund (EMFAF) finances the Common Fisheries Policy (CFP), aquaculture and EU maritime policy. It supports, for example, fisheries control, data collection, aquaculture and coastal communities.",
+    "Most money is under shared management, through national programmes. €797 million is managed directly by the European Climate, Infrastructure and Environment Executive Agency (CINEA). Community-led local development (CLLD) lets local partnerships design their own strategies.",
+    "For 2028-2034, the Commission proposes to fold fisheries support into national and regional partnership plans. The EMFAF would then end as a stand-alone fund."
+   ],
+   "lettura": "EMFAF is small in budget terms but vital for fishing regions. Its fate after 2027 is a test case for the single-plan budget model.",
+   "verifica_add": ""
+  },
+  "defis-milmob": {
+   "target": [
+    {
+     "v": "4",
+     "t": "Four priority corridors are identified for moving troops and equipment across the EU. Investment focuses on these routes first."
+    },
+    {
+     "v": "500",
+     "t": "500 hotspot projects are to fix bottlenecks, such as weak bridges, tunnels or rail sections. These are points where heavy military loads cannot pass easily today."
+    },
+    {
+     "v": "3 days",
+     "t": "Member States must process permits for cross-border military movements within three working days at most. Short, predictable procedures speed up deployments."
+    },
+    {
+     "v": "6 h / 12 h",
+     "t": "In a crisis, permissions should come within 6 hours on predefined routes and 12 hours on others, under a partial trilogue deal. Predefined routes can be cleared faster because they are checked in advance."
+    },
+    {
+     "v": "2028",
+     "t": "A Military Mobility Digital Information System should work by 2028 at the latest. It replaces paper procedures with a shared digital process."
+    },
+    {
+     "v": "€17.65 bn",
+     "t": "The Commission proposes €17.65 billion in 2028-2034 for transport infrastructure usable by civilians and the military. It is about ten times the 2021-2027 amount."
+    },
+    {
+     "v": "end 2027",
+     "t": "The Readiness Roadmap aims for an EU-wide military mobility area by end 2027. Troops and equipment should then move across borders with minimal delay."
+    }
+   ],
+   "background": [
+    "Moving military forces across Europe is slow. Borders require national permits, and many bridges, tunnels and rail lines cannot carry heavy equipment. After Russia's full-scale invasion of Ukraine, this became a security weakness towards the eastern flank.",
+    "The package, nicknamed 'military Schengen', harmonises procedures: one application form, short deadlines and an emergency system, the European military mobility enhanced response system (EMMERS). A solidarity pool shares transport capabilities between Member States.",
+    "It also targets infrastructure: four corridors and 500 hotspot projects, funded through the Connecting Europe Facility (CEF). Projects must be 'dual-use', serving both civilian and military transport.",
+    "Defence remains a national competence, so the EU acts through its transport powers. Negotiations are advanced, but liability, permit suspension and the digital system remain open."
+   ],
+   "lettura": "Military mobility turns EU transport policy into a defence tool. It is one of the most concrete EU contributions to European security.",
+   "verifica_add": ""
+  },
+  "mare-vision-2040": {
+   "target": [
+    {
+     "v": "38%",
+     "t": "In 2023 the EU produced only 38% of the fish and seafood it consumed. The rest came from imports."
+    },
+    {
+     "v": "> 60%",
+     "t": "More than 60% of aquatic food eaten in the EU is imported. This dependence raises food-security and competitiveness concerns."
+    },
+    {
+     "v": "≥ €2 bn",
+     "t": "The Vision proposes a minimum of €2 billion for core Common Fisheries Policy functions in the 2028-2034 national plans. It would protect essential tasks inside the merged budget."
+    },
+    {
+     "v": "2029",
+     "t": "By 2029 all aquatic products, including processed ones, should be digitally traceable. This helps fight illegal fishing and informs consumers."
+    },
+    {
+     "v": "end-2027",
+     "t": "A regulatory proposal on aquaculture is due by end-2027. It should ease licensing and give investors more certainty."
+    }
+   ],
+   "background": [
+    "EU fisheries face ageing fleets, rising fuel costs and stagnant aquaculture, while most seafood is imported. Vision 2040 sets a long-term direction for a competitive, low-emission sector.",
+    "It has four pillars: energy transition, food supply and consumer choice, conditions for success, and global action. Its 2040 goals are qualitative, not numeric targets.",
+    "Key actions include an aquaculture proposal, a Blue Generational Renewal Strategy to attract young people, and digital traceability. It also brings STCW-F (International Convention on Standards of Training, Certification and Watchkeeping for Fishing Vessel Personnel) standards into EU law.",
+    "Externally, the EU will fight illegal, unreported and unregulated (IUU) fishing and renew its sustainable fisheries partnership agreements. No revision of the Common Fisheries Policy (CFP) is announced."
+   ],
+   "lettura": "The Vision is the Commission's answer to the CFP evaluation: better implementation and competitiveness rather than new rules. It frames fisheries as a food-security issue.",
+   "verifica_add": ""
+  },
+  "mare-cfp-evaluation": {
+   "target": [
+    {
+     "v": "50% → 63%",
+     "t": "Stocks fished at sustainable levels rose from 50% in 2014 to 63% in 2022. Recovery is real but slower than expected."
+    },
+    {
+     "v": "+18%",
+     "t": "EU trade in fishery and aquaculture products grew 18% in real terms in 2015-2024. 'Real terms' means after removing inflation."
+    }
+   ],
+   "background": [
+    "An evaluation checks whether a law worked: was it effective, efficient, coherent, relevant and of EU added value? It is part of the Commission's Better Regulation cycle and usually comes before any revision.",
+    "The evaluation of the Common Fisheries Policy (CFP) found slow stock recovery and economic gains below forecasts. The landing obligation has not made fishing more selective. Small-scale fishers face ageing vessels and rising costs.",
+    "Its main conclusion: the problem is inconsistent implementation and enforcement by Member States, not the rules. Non-governmental organisations (NGOs) used this to argue for enforcement rather than reopening the CFP."
+   ],
+   "lettura": "The evaluation underpins the choice not to revise the CFP for now. It is a textbook case of 'evaluate first'.",
+   "verifica_add": ""
+  },
+  "mare-ocean-act": {
+   "target": [
+    {
+     "v": "2027",
+     "t": "The Ocean Pact set 2027 as the deadline for proposing the Act. The timing has already slipped from end-2026 to early 2027."
+    }
+   ],
+   "background": [
+    "EU ocean targets and rules sit in many acts: on nature, climate, fisheries, energy and maritime planning. The planned European Ocean Act would bring the targets into one framework.",
+    "Its core is modernising maritime spatial planning, which today Member States carry out for their own waters under a 2014 directive. The Act would strengthen planning across whole sea basins, where wind farms, fishing, shipping, defence and nature compete for space.",
+    "It would also give a legal basis to OceanEye, the EU ocean observation initiative. It would be aligned with the revision of the Marine Strategy Framework Directive. The legal form, regulation or directive, is not yet known."
+   ],
+   "lettura": "As offshore wind and defence uses grow, sea space becomes scarce. The Act would set how the EU arbitrates between competing uses at sea.",
+   "verifica_add": ""
+  }
+ },
+ "dg_head": {
+  "CLIMA": [
+   {
+    "v": "-90%",
+    "t": "The EU must cut net greenhouse gas emissions by 90% by 2040 versus 1990; this is now law. Up to 5 points may come from international credits, so domestic cuts must reach about 85%."
+   },
+   {
+    "v": "-39% / +71%",
+    "t": "Between 1990 and 2024, EU emissions fell 39% while GDP grew 71%, according to the Commission. Emissions can fall while the economy grows: this is called 'decoupling'."
+   },
+   {
+    "v": "€86.7 bn",
+    "t": "The Social Climate Fund has €86.7 billion for 2026-2032 to help vulnerable households and micro-enterprises with ETS2 costs. It is financed by carbon pricing and national co-financing."
+   }
+  ],
+  "ENV": [
+   {
+    "v": "≥ 10%",
+    "t": "The Commission recommends that Member States improve water efficiency by at least 10% by 2030. It is a recommendation; each country sets its own target."
+   },
+   {
+    "v": "12% → 24%",
+    "t": "Only about 12% of materials used in the EU come from recycled waste. The goal is to double this circularity rate to 24% by 2030."
+   },
+   {
+    "v": "≥ €363 m/yr",
+    "t": "The chemicals simplification omnibus is estimated to save industry at least €363 million a year. Savings come from simpler labelling, cosmetics and fertiliser rules."
+   }
+  ],
+  "MOVE": [
+   {
+    "v": "69% / 55%",
+    "t": "The proposed clean corporate vehicles regulation aims for 69% of new company cars to be zero- or low-emission by 2030, and 55% zero-emission. These are EU-wide averages of national targets."
+   },
+   {
+    "v": "COM(2025) 847",
+    "t": "The military mobility regulation, proposed on 19 November 2025, aims to let troops and equipment cross EU borders within days. It also creates an emergency system for urgent large-scale moves."
+   },
+   {
+    "v": "€345 bn",
+    "t": "Completing the planned high-speed rail lines of the trans-European transport network by 2040 would cost about €345 billion."
+   }
+  ],
+  "MARE": [
+   {
+    "v": "95 million",
+    "t": "About 95 million people, one fifth of the EU population, live in coastal communities. Ocean policy is therefore also regional and social policy."
+   },
+   {
+    "v": "63%",
+    "t": "In 2022, 63% of stocks were fished at sustainable levels, up from 50% in 2014, according to the 2026 evaluation of the Common Fisheries Policy. Progress is real but slower than planned."
+   },
+   {
+    "v": "€6.108 bn",
+    "t": "The fisheries fund EMFAF has €6.108 billion for 2021-2027. From 2028 it would be folded into single national and regional partnership plans."
+   }
+  ]
+ },
+ "acronyms": {
+  "AFET": "European Parliament Committee on Foreign Affairs",
+  "AGRI": "Directorate-General for Agriculture and Rural Development",
+  "AGRIFISH": "Agriculture and Fisheries Council",
+  "AI": "Artificial intelligence",
+  "AR": "Authorised representative",
+  "BBNJ": "Agreement under the United Nations Convention on the Law of the Sea on the conservation and sustainable use of marine Biological diversity of areas Beyond National Jurisdiction (High Seas Treaty)",
+  "BioCCS": "Bioenergy with carbon capture and storage",
+  "BUDG": "Directorate-General for Budget",
+  "CBAM": "Carbon Border Adjustment Mechanism",
+  "CBD": "Convention on Biological Diversity",
+  "CEA": "Circular Economy Act",
+  "CEF": "Connecting Europe Facility",
+  "CELEX": "Communitas Europaea Lex (EUR-Lex document number)",
+  "CEPF": "Confederation of European Forest Owners",
+  "CFP": "Common Fisheries Policy",
+  "CINEA": "European Climate, Infrastructure and Environment Executive Agency",
+  "CLIMA": "Directorate-General for Climate Action",
+  "CLLD": "Community-led local development",
+  "CLP": "Classification, Labelling and Packaging (Regulation (EC) No 1272/2008)",
+  "CMR": "Carcinogenic, mutagenic or toxic for reproduction",
+  "CNECT": "Directorate-General for Communications Networks, Content and Technology",
+  "CO2": "Carbon dioxide",
+  "COD": "Ordinary legislative procedure (codecision) file, in procedure numbers",
+  "COM": "European Commission document (proposal or communication)",
+  "Coreper": "Committee of Permanent Representatives",
+  "CRCF": "Union certification framework for permanent carbon removals, carbon farming and carbon storage in products (Carbon Removals and Carbon Farming Regulation)",
+  "CWP": "Commission Work Programme",
+  "DACCS": "Direct air carbon capture and storage",
+  "DEFIS": "Directorate-General for Defence Industry and Space",
+  "DG": "Directorate-General",
+  "EC": "European Community (in pre-2009 act numbers)",
+  "ECHO": "Directorate-General for European Civil Protection and Humanitarian Aid Operations",
+  "ECR": "European Conservatives and Reformists Group",
+  "EEB": "European Environmental Bureau",
+  "EEC": "European Economic Community",
+  "EESC": "European Economic and Social Committee",
+  "EIB": "European Investment Bank",
+  "EMFAF": "European Maritime, Fisheries and Aquaculture Fund",
+  "EMMERS": "European military mobility enhanced response system",
+  "EMPL": "Directorate-General for Employment, Social Affairs and Inclusion",
+  "EMS": "Environmental management system",
+  "ENER": "Directorate-General for Energy",
+  "ENV": "Directorate-General for Environment",
+  "ENVI": "European Parliament Committee on the Environment, Climate and Food Safety; also used for the Environment Council",
+  "EP": "European Parliament",
+  "EPP": "European People's Party",
+  "EPR": "Extended producer responsibility",
+  "ERA": "European Union Agency for Railways",
+  "ERTMS": "European Rail Traffic Management System",
+  "eSAF": "Synthetic (electro-) sustainable aviation fuel",
+  "ESG": "Environmental, social and governance",
+  "ETS": "EU Emissions Trading System",
+  "ETS2": "Emissions trading system for buildings, road transport and additional sectors",
+  "EU": "European Union",
+  "EUDR": "EU Deforestation Regulation (Regulation (EU) 2023/1115)",
+  "EV": "Electric vehicle",
+  "EVP": "Executive Vice-President",
+  "EY": "EY (formerly Ernst & Young)",
+  "FAQs": "Frequently asked questions",
+  "FISMA": "Directorate-General for Financial Stability, Financial Services and Capital Markets Union",
+  "FMSY": "Fishing mortality consistent with maximum sustainable yield",
+  "GDP": "Gross domestic product",
+  "GHG": "Greenhouse gas",
+  "GROW": "Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs",
+  "GT": "Gross tonnage",
+  "GVA": "Gross value added",
+  "HDV": "Heavy-duty vehicles",
+  "HR/VP": "High Representative of the Union for Foreign Affairs and Security Policy / Vice-President of the Commission",
+  "HSF": "Herbert Smith Freehills (law firm; HSF Kramer)",
+  "ICAP": "International Carbon Action Partnership",
+  "ICES": "International Council for the Exploration of the Sea",
+  "ID": "Identity document",
+  "IED": "Industrial Emissions Directive",
+  "INSPIRE": "Infrastructure for Spatial Information in the European Community",
+  "INTPA": "Directorate-General for International Partnerships",
+  "IP": "Commission press release (IP series)",
+  "IT": "Information technology",
+  "ITRE": "European Parliament Committee on Industry, Research and Energy",
+  "IUU": "Illegal, unreported and unregulated (fishing)",
+  "JOIN": "Joint communication of the Commission and the High Representative",
+  "LUCAS": "Land Use/Cover Area frame statistical Survey",
+  "MARE": "Directorate-General for Maritime Affairs and Fisheries",
+  "MEPs": "Members of the European Parliament",
+  "MFF": "Multiannual Financial Framework",
+  "MOVE": "Directorate-General for Mobility and Transport",
+  "MRV": "Monitoring, reporting and verification",
+  "MSR": "Market Stability Reserve",
+  "MSY": "Maximum sustainable yield",
+  "Mt": "Million tonnes",
+  "NGOs": "Non-governmental organisations",
+  "NLE": "Non-legislative enactment (in procedure numbers)",
+  "NRP": "National and Regional Partnership (plans/fund)",
+  "OEIL": "Legislative Observatory of the European Parliament (Observatoire législatif)",
+  "OJ": "Official Journal of the European Union",
+  "OLP": "Ordinary legislative procedure",
+  "PECH": "European Parliament Committee on Fisheries",
+  "PFAS": "Per- and polyfluoroalkyl substances",
+  "PPWR": "Packaging and Packaging Waste Regulation",
+  "REACH": "Registration, Evaluation, Authorisation and Restriction of Chemicals",
+  "REGIO": "Directorate-General for Regional and Urban Policy",
+  "RRF": "Recovery and Resilience Facility",
+  "RSB": "Regulatory Scrutiny Board",
+  "RSEA": "Regulation on speeding up environmental assessments",
+  "RTD": "Directorate-General for Research and Innovation",
+  "SAF": "Sustainable aviation fuel",
+  "SCF": "Social Climate Fund",
+  "SCIP": "Substances of Concern In articles as such or in complex objects (Products)",
+  "SEDE": "European Parliament Subcommittee on Security and Defence",
+  "SMEs": "Small and medium-sized enterprises",
+  "ST": "Council document (standard series)",
+  "STCW-F": "International Convention on Standards of Training, Certification and Watchkeeping for Fishing Vessel Personnel",
+  "STIP": "Sustainable Transport Investment Plan",
+  "SWD": "Commission staff working document",
+  "T&E": "Transport & Environment (NGO)",
+  "TAC": "Total allowable catch",
+  "TAXUD": "Directorate-General for Taxation and Customs Union",
+  "TEN-E": "Trans-European networks for energy",
+  "TEN-T": "Trans-European transport network",
+  "TFEU": "Treaty on the Functioning of the European Union",
+  "TRACES NT": "TRAde Control and Expert System New Technology",
+  "TRAN": "European Parliament Committee on Transport and Tourism",
+  "UK": "United Kingdom",
+  "UN": "United Nations",
+  "VP": "Vice-President",
+  "WEEE": "Waste electrical and electronic equipment"
+ }
+}

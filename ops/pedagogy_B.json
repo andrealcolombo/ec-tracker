@@ -1,0 +1,1051 @@
+{
+ "cards": {
+  "taxud-ucc-reform": {
+   "target": [
+    {
+     "v": "Lille",
+     "t": "The new EU Customs Authority will sit in Lille, with about 250 staff, and should start work in 2027. It will steer risk analysis for all national customs services; it will not replace them."
+    },
+    {
+     "v": "111",
+     "t": "The single EU customs data hub will replace at least 111 separate national customs IT systems. Today each country builds and runs its own, which multiplies costs and leaves blind spots."
+    },
+    {
+     "v": "2028 / 2031 / 2034",
+     "t": "The data hub is phased in. It is compulsory for e-commerce importers from 1 July 2028, optional for others from 2031, compulsory for all from 2034. E-commerce comes first because that is where control problems are worst."
+    },
+    {
+     "v": "€2 per item",
+     "t": "Each item sent from outside the EU directly to an EU consumer carries a €2 handling fee, paid by the operator, not the buyer. It covers the cost of processing billions of small parcels; collection was due to start by 1 November 2026 at the latest."
+    },
+    {
+     "v": "1-6%",
+     "t": "Sellers or platforms that systematically break distance-sales rules face fines of 1-4% of their imports over the previous 12 months. Repeat offenders face up to 6%. Linking fines to turnover makes them bite on large platforms."
+    },
+    {
+     "v": "5.8 bn",
+     "t": "About 5.8 billion low-value parcels enter the EU each year, according to the Parliament rapporteur. At that volume, customs can check only a tiny share by hand, hence the need for data-driven controls."
+    }
+   ],
+   "background": [
+    "The EU is a customs union: no duties at internal borders and one common tariff at the external border. The rules are EU law, in the Union Customs Code (UCC). But 27 national customs administrations apply them, each with its own IT and risk methods. Importers can therefore choose the weakest entry point.",
+    "E-commerce broke the old model. Billions of small parcels arrive directly at consumers' doors, often undervalued or unsafe. Customs was built to check a few large consignments from known importers, not millions of tiny ones from distant sellers.",
+    "The reform changes who is responsible and how control works. Online platforms and non-EU sellers become the 'deemed importer': they, not the consumer, answer for duties, data and product compliance. A single EU data hub gathers shipment data, and the new European Union Customs Authority (EUCA) uses it for common risk analysis. National authorities still carry out the physical checks.",
+    "Reliable firms gain a 'Trust and Check' status, a step beyond the existing Authorised Economic Operator (AEO) label. They get fewer checks and faster release. This rewards compliance and frees customs staff to focus on risky flows."
+   ],
+   "lettura": "Customs is the EU's front door for the single market: weak controls let in unsafe goods and unfair competition. The reform also protects customs revenue, which is an EU own resource.",
+   "verifica_add": ""
+  },
+  "taxud-parcels-3eur": {
+   "target": [
+    {
+     "v": "€3",
+     "t": "A flat €3 customs duty applies per item category in a parcel worth up to €150, not per unit. Five T-shirts pay €3; three T-shirts and a watch pay €6."
+    },
+    {
+     "v": "1 Jul 2026 – 1 Jul 2028",
+     "t": "The flat duty is a bridge. It runs until normal duties can be calculated item by item through the new customs data hub."
+    },
+    {
+     "v": "4.6 bn",
+     "t": "About 4.6 billion low-value parcels entered the EU in 2024. Each one escaped customs duty under the old €150 exemption."
+    },
+    {
+     "v": "91%",
+     "t": "Some 91% of these parcels came from China. The measure therefore hits mainly large Chinese e-commerce platforms selling directly to EU consumers."
+    }
+   ],
+   "background": [
+    "Until 2026, goods worth up to €150 entered the EU free of customs duty. The rule dated from an era of rare, small shipments, when collecting the duty cost more than it raised. With e-commerce, it became a loophole: foreign sellers paid no duty, while EU shops importing in bulk did.",
+    "Value-added tax (VAT) already changed in 2021: imports now pay VAT from the first euro, often through the Import One-Stop Shop (IOSS). Customs duty lagged behind. In November 2025 the Council agreed to scrap the €150 duty relief.",
+    "Charging real duties needs each item's tariff code, origin and value, which customs cannot process at scale yet. So the EU uses a simple flat amount per tariff category until the data hub works. The declarant (the seller or the IOSS holder) pays it, not the consumer directly."
+   ],
+   "lettura": "It ends a tax advantage that let non-EU online sellers undercut EU retailers. It also adds customs revenue, which flows to the EU budget.",
+   "verifica_add": "The 'unanimity' procedure tag may be inaccurate: Art. 31 TFEU (Common Customs Tariff) lets the Council act by qualified majority. Not checked."
+  },
+  "taxud-cbam-simpl": {
+   "target": [
+    {
+     "v": "50 t",
+     "t": "An importer bringing in less than 50 tonnes a year of covered goods (steel, aluminium, cement, fertilisers) is exempt from CBAM. A weight test replaced a per-consignment value test, because emissions depend on tonnes, not euros."
+    },
+    {
+     "v": "≈ 90% / 99%",
+     "t": "The threshold exempts about 90% of importers but still covers about 99% of imported emissions. A few large importers bring in almost all the carbon, so dropping small ones costs little climate effect."
+    },
+    {
+     "v": "€1.2 bn",
+     "t": "The Commission attributes about €1.2 billion a year of administrative savings to the CBAM part of Omnibus I. Most of it comes from small importers no longer having to file."
+    }
+   ],
+   "background": [
+    "The Carbon Border Adjustment Mechanism (CBAM) charges a carbon price on certain imports. EU producers of steel or cement pay for emissions under the EU Emissions Trading System (ETS). CBAM makes importers pay a comparable price, so that production does not just move abroad ('carbon leakage').",
+    "During the transitional phase (2023-2025), importers only reported emissions. This showed that most declarants were small firms importing tiny quantities, for example a few screws. They faced complex reporting for almost no climate impact.",
+    "The simplification, part of the first 'omnibus' package, added a 50-tonne annual threshold. It also eased authorisation, emissions calculations, verification and financial liability for those still covered. It was adopted before the definitive phase began on 1 January 2026, when importers start paying."
+   ],
+   "lettura": "A test case of the Commission's simplification drive: cutting red tape without weakening the climate goal. It also makes CBAM easier to defend with trade partners and EU firms.",
+   "verifica_add": "The 90% / 99% effect is confirmed by the EP press release of 10/09/2025 on the adopted simplification."
+  },
+  "taxud-cbam-downstream": {
+   "target": [
+    {
+     "v": "417",
+     "t": "The final deal brings 417 products made of steel or aluminium (such as parts and machinery components) into CBAM. The proposal counted about 180, probably on a different basis."
+    },
+    {
+     "v": "1 Jan 2028",
+     "t": "From this date, importers of the new downstream goods must pay CBAM on the carbon embedded in their steel and aluminium content."
+    },
+    {
+     "v": "1 Jul 2028",
+     "t": "From this date, sellers, not consumers, must surrender CBAM certificates on distance sales, including via platforms. This closes the route of shipping covered goods directly to households."
+    },
+    {
+     "v": "79%",
+     "t": "In the proposal, the selected downstream products contained on average 79% steel and/or aluminium. The Commission chose goods where the metal makes up most of the carbon content."
+    },
+    {
+     "v": "50 t/yr",
+     "t": "Importers below 50 tonnes a year of covered goods stay exempt, as set by the 2025 simplification. The extension does not bring back small importers."
+    },
+    {
+     "v": "≈ 90% / 99%",
+     "t": "The 50-tonne threshold exempts about 90% of importers while about 99% of imported emissions stay covered. Small importers account for very little carbon."
+    },
+    {
+     "v": "417",
+     "t": "Same figure as above: 417 downstream products enter CBAM from 2028 under the deal."
+    },
+    {
+     "v": "1 Jul 2028",
+     "t": "Same date as above: CBAM becomes due on all distance sales of covered goods, paid by the seller."
+    },
+    {
+     "v": "≈ €0.58 bn/yr",
+     "t": "The Commission projects about €0.58 billion a year of extra CBAM revenue by 2030 from the extension. CBAM revenue is proposed as a new EU own resource."
+    }
+   ],
+   "background": [
+    "The Carbon Border Adjustment Mechanism (CBAM) puts a carbon price on imports of basic materials such as steel and aluminium. This matches what EU producers pay under the Emissions Trading System (ETS). But it covered only the raw materials, not products made from them.",
+    "That created an incentive to import finished or semi-finished goods instead. A foreign firm could ship steel bolts or aluminium frames without paying CBAM. EU firms that make those products from CBAM-priced steel lost out. Economists call this leakage 'down the value chain'.",
+    "The extension adds hundreds of downstream products and tightens anti-abuse rules. One target is 'resource shuffling': a foreign producer sends its cleanest output to the EU and its dirtiest elsewhere, so nothing changes globally. The Commission also gets power to remove goods quickly in emergencies."
+   ],
+   "lettura": "It decides whether CBAM protects EU industry as free ETS allowances are phased out. It also affects trade relations and the revenue of a proposed EU own resource.",
+   "verifica_add": "Targets 1 and 7, and 3 and 8, are duplicates from merged cards; consider removing one of each pair. The 90% / 99% figures are confirmed by the EP press release of 10/09/2025 on the simplification."
+  },
+  "taxud-tax-omnibus": {
+   "target": [
+    {
+     "v": "€7.9 bn",
+     "t": "The Commission estimates the package saves businesses €7.9 billion in total. A different Commission page gives €1.97 billion of administrative savings for Omnibus XI, on another basis."
+    },
+    {
+     "v": "9 → 1",
+     "t": "Nine successive amendments of the tax cooperation directive (DAC1 to DAC9) are merged into one text. Firms and tax offices then read one rulebook instead of nine layers."
+    },
+    {
+     "v": "> €1 bn/yr",
+     "t": "The recast should cut compliance costs by over €1 billion a year, mainly by removing overlapping reports. The same data is often reported twice under different DACs."
+    },
+    {
+     "v": "35%",
+     "t": "Reporting of cross-border tax arrangements should drop by about 35% for firms outside the Pillar Two minimum tax. The Commission considers many of those reports redundant."
+    },
+    {
+     "v": "10 m+",
+     "t": "Over 10 million small online sellers no longer have to be reported by platforms, thanks to a higher threshold. Their tiny sales gave tax offices little useful information."
+    }
+   ],
+   "background": [
+    "The Directive on Administrative Cooperation (DAC) organises the automatic exchange of tax information between Member States. It was amended nine times: financial accounts, tax rulings, multinational country-by-country reports, cross-border tax schemes, online platforms, crypto-assets and the global minimum tax. Each layer added its own forms and deadlines.",
+    "The package has two parts. The DAC recast codifies the nine layers and removes duplicate reporting. The direct-tax omnibus changes substance: it removes withholding taxes on dividends, interest and royalties paid between EU companies. A withholding tax is deducted by the source country at payment; across borders, it often means double taxation and slow refund claims.",
+    "It also aligns older anti-avoidance rules with Pillar Two, the internationally agreed minimum tax on large multinational groups. Controlled foreign company (CFC) rules tax a parent on income parked in low-tax subsidiaries; the minimum tax now partly does the same job. The interest limitation rule of the Anti-Tax Avoidance Directive (ATAD) gets a higher de minimis threshold.",
+    "Tax law needs unanimity in the Council, and Parliament is only consulted. One Member State can therefore block or reshape the package."
+   ],
+   "lettura": "Tax compliance costs and withholding taxes are a real barrier to cross-border investment in the single market. The file tests whether simplification can pass under unanimity.",
+   "verifica_add": "How the withholding-tax abolition goes beyond the existing Parent-Subsidiary and Interest-Royalties Directives was not checked. Basis of the 35% figure (number of reports or volume of data) not checked."
+  },
+  "taxud-etd": {
+   "target": [
+    {
+     "v": "0",
+     "t": "Five years after the 2021 proposal, the Council has still not agreed a general approach. Tax rules need unanimity, so one Member State's objection is enough to block."
+    },
+    {
+     "v": "2003/96/EC",
+     "t": "The directive to be replaced dates from 2003. It sets minimum tax rates by volume (per litre), not by energy content or emissions."
+    }
+   ],
+   "background": [
+    "The Energy Taxation Directive (ETD) sets minimum excise rates for fuels and electricity. Member States can tax more, but not less. The aim is to avoid a race to the bottom and distortions in the single market.",
+    "The 2003 rules tax by volume, so the tax per unit of energy differs across fuels in ways unrelated to pollution. Minimum rates are not indexed, so inflation has eroded them. Fuel for intra-EU flights, shipping and fishing is largely exempt, which favours fossil fuels.",
+    "The 2021 proposal, part of the 'Fit for 55' climate package, would tax by energy content and rank fuels by environmental performance. Fossil fuels would face the highest minima and electricity the lowest. It would also end full exemptions for intra-EU aviation, shipping and fishing.",
+    "Energy taxes touch household bills, industry costs and national revenue, so countries disagree strongly. Under unanimity, successive Presidency compromises softened the text without reaching agreement."
+   ],
+   "lettura": "Without reform, tax signals contradict the EU's climate policy. The file shows how unanimity in tax matters can block even widely shared goals.",
+   "verifica_add": ""
+  },
+  "taxud-tobacco": {
+   "target": [
+    {
+     "v": "≈ €11.2 bn/yr",
+     "t": "The Commission expects a new own resource linked to tobacco excise (TEDOR) to bring about €11.2 billion a year to the EU budget. That makes the tax file part of the 2028-2034 budget deal."
+    },
+    {
+     "v": "26 of 27",
+     "t": "In November 2026, 26 Member States reportedly backed the compromise. Unanimity is required, so the one remaining objection was enough to block it."
+    },
+    {
+     "v": "181-439",
+     "t": "Parliament rejected the proposal by 181 votes for and 439 against. Its opinion is not binding, because tax laws follow the consultation procedure."
+    }
+   ],
+   "background": [
+    "The EU sets minimum excise duties on tobacco so that big tax gaps do not fuel cross-border shopping and smuggling. Member States may tax more. The minima have not changed since 2011, so inflation has eroded them.",
+    "New products such as e-cigarettes, heated tobacco and nicotine pouches fall outside the harmonised rules. Each country taxes them differently, or not at all. The proposal raises minimum rates, updates them every three years, and brings these products into the system.",
+    "The file is also a budget file. The Commission proposed a Tobacco Excise Duty Own Resource (TEDOR): each Member State would pay the EU a share based on its tobacco excise. This would help fund the next budget and repay NextGenerationEU (NGEU) debt.",
+    "Health arguments favour higher taxes; some countries worry about consumer prices or illicit trade. With unanimity needed, any one of them can block."
+   ],
+   "lettura": "Links public health, the single market and EU revenue. Its fate partly decides whether the EU budget gets new own resources after 2027.",
+   "verifica_add": ""
+  },
+  "trade-mercosur": {
+   "target": [
+    {
+     "v": ">700 m",
+     "t": "The EU and the four Mercosur countries together have over 700 million people. That makes it one of the largest free trade areas in the world."
+    },
+    {
+     "v": "1 May 2026",
+     "t": "The EU-only interim trade agreement has applied provisionally since this date, with the Mercosur countries that had ratified. Provisional application lets tariff cuts start before all approvals are complete."
+    },
+    {
+     "v": ">91%",
+     "t": "Mercosur removes duties on over 91% of EU exports, mostly within 10 years and up to 15 years for sensitive goods. Long phase-outs give its industries time to adjust."
+    },
+    {
+     "v": ">€4 bn/yr",
+     "t": "EU firms should save over €4 billion a year in Mercosur duties on industrial goods. Mercosur tariffs on these goods were high."
+    },
+    {
+     "v": "99,000 t",
+     "t": "Mercosur beef enters the EU at a reduced 7.5% tariff only up to 99,000 tonnes a year, about 1.5% of EU beef output. A quota limits the shock to EU farmers."
+    },
+    {
+     "v": "334-324",
+     "t": "Parliament voted 334 to 324 to ask the EU Court of Justice whether the deal is lawful. Until the Court answers, Parliament does not give its consent."
+    }
+   ],
+   "background": [
+    "Trade policy is an exclusive EU competence: the Commission negotiates, the Council signs and concludes, and Parliament must consent. But broad agreements also cover areas shared with Member States, such as some investment issues. These 'mixed' agreements need ratification by every national parliament, which can take years.",
+    "The EU therefore split the deal. The interim trade agreement (iTA) covers only EU competences, so the Council can adopt it by qualified majority. The broader EU-Mercosur Partnership Agreement (EMPA) still needs national ratifications.",
+    "The economic logic is classic: Mercosur protects industry with high tariffs, while the EU protects agriculture. The deal opens Mercosur to EU industrial goods and opens the EU to farm goods within quotas. Bilateral safeguards let the EU suspend preferences if imports seriously harm its farmers.",
+    "Parliament asked the Court of Justice of the European Union (CJEU) for an opinion on two points: the split itself and a 'rebalancing mechanism'. That mechanism lets Mercosur respond if future EU rules cut its exports."
+   ],
+   "lettura": "A test of whether the EU can still conclude big trade deals despite farm opposition. It also diversifies EU trade at a time of US tariffs.",
+   "verifica_add": "Unit (carcass weight or not) and any phase-in of the 99,000 t beef quota not checked."
+  },
+  "trade-us": {
+   "target": [
+    {
+     "v": "15%",
+     "t": "For most EU goods, the US applies either its normal (MFN) tariff or 15%, whichever is higher; the 15% includes the normal tariff. It caps the 'reciprocal' tariffs that threatened to go higher."
+    },
+    {
+     "v": "≈ €3.6 bn/yr",
+     "t": "The EU gives up about €3.6 billion a year in customs duties by removing tariffs on US industrial goods and opening quotas. This is the EU's 'price' for the US ceiling."
+    },
+    {
+     "v": "31 Dec 2029",
+     "t": "The main EU regulation expires at the end of 2029 unless extended. The sunset limits a concession made under pressure."
+    },
+    {
+     "v": "31 Dec 2026",
+     "t": "If US tariffs on EU steel and aluminium derivatives are still above 15% by then, the EU may suspend its concessions. It is the EU's lever to obtain more."
+    }
+   ],
+   "background": [
+    "In 2025 the US imposed broad 'reciprocal' tariffs on its trading partners. The EU chose to negotiate rather than escalate. Under the Joint Statement of 21 August 2025, the US caps most tariffs on EU goods at 15%. In return, the EU cuts its own tariffs.",
+    "MFN ('most-favoured nation') duties are the normal tariffs a country applies to all World Trade Organization (WTO) members. The US ceiling is 'all-inclusive': 15% covers both the MFN rate and the extra tariff. Some goods, such as aircraft and generic medicines, pay only MFN. Section 232 tariffs, imposed on national-security grounds, are capped at 15% for pharmaceuticals, chips and lumber.",
+    "On the EU side, two regulations implement the deal through the ordinary legislative procedure (OLP). They remove remaining duties on US industrial goods and open zero-duty quotas for some farm and seafood products. Safeguards, a suspension clause and quarterly Commission reports allow the EU to react if the US does not deliver.",
+    "Parliament's trade committee (INTA) paused work twice: over US threats on Greenland and after a US Supreme Court tariff ruling. Steel and aluminium derivatives still face 50% US tariffs."
+   ],
+   "lettura": "The US is the EU's largest trade partner, so the deal limits damage to EU exporters. Critics see an asymmetric deal accepted under pressure.",
+   "verifica_add": ""
+  },
+  "trade-mexico": {
+   "target": [
+    {
+     "v": "95%",
+     "t": "Mexico removes 95% of its remaining high tariffs, notably on farm and food products. The 2000 agreement had left much of agri-food trade out."
+    },
+    {
+     "v": "568",
+     "t": "Mexico will protect 568 EU geographical indications, such as names of cheeses or wines. Producers elsewhere cannot then sell imitations under those names."
+    },
+    {
+     "v": "≈ €87 bn",
+     "t": "EU-Mexico goods trade was about €87 billion in 2025. The deal aims to raise this by removing remaining barriers."
+    }
+   ],
+   "background": [
+    "The EU and Mexico have had a trade agreement since 2000. It covered mostly industrial goods and left out much of agriculture, services and public procurement. The modernised deal fills these gaps.",
+    "As with Mercosur, the EU split the deal. The Interim Trade Agreement (ITA) covers EU-only matters and can enter into force quickly after Council and Parliament approval. The broader Modernised Global Agreement (MGA) also covers shared competences and needs ratification by all Member States. The ITA expires when the MGA enters into force.",
+    "Geographical indications (GIs) are names tied to a place and method, like 'Parmigiano Reggiano'. Protecting them abroad is a key EU offensive interest, because they carry a price premium. Opening public procurement lets EU firms bid for Mexican public contracts."
+   ],
+   "lettura": "Mexico is a gateway to North America and a partner for diversifying away from US dependence. Over 45,000 EU firms, mostly small ones, export there.",
+   "verifica_add": ""
+  },
+  "trade-india": {
+   "target": [
+    {
+     "v": "90%",
+     "t": "The deal eliminates or reduces 90% of tariffs. India's tariffs are among the highest of large economies, so the gains for EU exporters are large."
+    },
+    {
+     "v": "≈ €4 bn/yr",
+     "t": "EU exporters should save about €4 billion a year in Indian customs duties. This is the direct effect of tariff cuts, before any growth in trade."
+    },
+    {
+     "v": "+€58 bn/yr",
+     "t": "The Commission expects EU exports to India to rise by €58 billion a year. Such figures come from economic models and depend on their assumptions."
+    },
+    {
+     "v": "> €180 bn",
+     "t": "EU-India trade in goods and services already exceeds €180 billion a year. The deal builds on an existing large relationship."
+    }
+   ],
+   "background": [
+    "Talks started in 2007 and concluded only on 27 January 2026. High Indian tariffs and sensitive sectors on both sides explain the long road.",
+    "The deal is a trade agreement in EU-only competence. Investment protection and geographical indications (GIs) are negotiated in separate agreements. Keeping them apart allows the trade part to proceed without national ratifications.",
+    "After conclusion, the Commission proposes signature and conclusion to the Council. The Council authorises signature, Parliament gives consent, and India ratifies. Only then can it enter into force."
+   ],
+   "lettura": "India is a fast-growing and highly protected market. The deal diversifies EU trade and supply chains away from China and the US.",
+   "verifica_add": ""
+  },
+  "trade-indonesia": {
+   "target": [
+    {
+     "v": "98.5%",
+     "t": "Tariffs will go on 98.5% of tariff lines, the individual product codes of the customs tariff. A few sensitive lines keep protection."
+    },
+    {
+     "v": "≈ 80%",
+     "t": "About 80% of tariff lines are freed as soon as the deal enters into force; the rest within five years. Phasing gives sensitive sectors time to adjust."
+    },
+    {
+     "v": "€28.9 bn",
+     "t": "EU-Indonesia goods trade was €28.9 billion in 2025, modest for an economy of Indonesia's size. Tariff cuts aim to raise it."
+    },
+    {
+     "v": "221",
+     "t": "Indonesia will protect 221 EU geographical indications, and the EU 72 Indonesian ones."
+    }
+   ],
+   "background": [
+    "Indonesia is a large economy of the Association of Southeast Asian Nations (ASEAN) and a major producer of nickel, used in batteries. The Comprehensive Economic Partnership Agreement (CEPA) cuts tariffs and sets rules on trade. A separate Investment Protection Agreement (IPA) covers investor protection.",
+    "Investment protection is split off because it touches competences shared with Member States and needs national ratification. The IPA has no investor-state dispute settlement (ISDS), where a company can sue a state before an arbitral tribunal. Instead it relies on mediation and state-to-state disputes, with talks on ISDS within three years.",
+    "A palm oil protocol addresses a long-standing dispute. Indonesia objected to EU rules on biofuels and deforestation that affect palm oil exports."
+   ],
+   "lettura": "Secures access to critical raw materials and a growing Asian market. It is part of the EU's push to diversify trade partners.",
+   "verifica_add": "Content of the palm oil protocol not checked; the description of the dispute is general."
+  },
+  "trade-steel": {
+   "target": [
+    {
+     "v": "18.3 Mt/yr",
+     "t": "Up to 18.3 million tonnes of steel a year can enter the EU duty-free under quotas. Imports beyond that pay a high duty."
+    },
+    {
+     "v": "-47%",
+     "t": "The duty-free quota is 47% lower than in 2024. Less room for cheap imports should lift EU mills' use of capacity and prices."
+    },
+    {
+     "v": "50%",
+     "t": "Imports above the quota pay a 50% duty, double the 25% under the old safeguard. At 50%, out-of-quota imports become largely uneconomic."
+    },
+    {
+     "v": "1 Jul 2026",
+     "t": "The new measure applied from the day after the old safeguard expired. This avoided any gap in protection."
+    }
+   ],
+   "background": [
+    "Global steelmaking capacity far exceeds demand, largely because of state support in China and elsewhere. Surplus steel is exported at low prices. EU producers, also squeezed by high energy and carbon costs, lost about 100,000 jobs since 2008.",
+    "Since 2019 the EU used a safeguard: tariff quotas with a 25% out-of-quota duty. A safeguard is a temporary World Trade Organization (WTO) tool against import surges, limited in time. It had to expire on 30 June 2026.",
+    "The new regulation replaces it with a permanent tariff-quota system: lower duty-free quotas and a 50% duty above them. It adds a 'melt and pour' origin rule: steel counts as coming from where it was first melted and cast. This stops a country from relabelling steel after minor processing."
+   ],
+   "lettura": "Steel is a strategic base industry for defence, cars and construction. The measure protects it, but raises costs for EU steel users.",
+   "verifica_add": "The WTO legal basis of the permanent measure (reportedly renegotiation of tariff commitments under Article XXVIII GATT) was not checked."
+  },
+  "trade-fdi": {
+   "target": [
+    {
+     "v": "27/27",
+     "t": "All Member States must now screen foreign investments before they close. Under the 2019 rules some countries had no screening at all, a weak point for the whole Union."
+    },
+    {
+     "v": "45 days",
+     "t": "National authorities have 45 days for the first review of a notified investment. A fixed deadline gives investors legal certainty."
+    },
+    {
+     "v": "18 months",
+     "t": "Member States have 18 months, to about January 2028, to adapt their systems. Several must create or overhaul a screening authority."
+    }
+   ],
+   "background": [
+    "Foreign direct investment (FDI) brings capital and know-how, but a takeover can also give a foreign state control of sensitive assets. Examples are a port, a chip maker or an energy grid. National security stays a Member State competence, so each country decides on its own cases.",
+    "The 2019 regulation created only a cooperation mechanism. Member States and the Commission could comment on each other's cases, but having a screening system was optional. Some countries had none, and investments routed through EU subsidiaries could slip through.",
+    "The new regulation makes screening compulsory and sets a minimum list of sensitive sectors: defence, critical technologies, infrastructure, raw materials and others. It covers EU firms controlled by non-EU investors. It also gives investors procedural rights, such as being heard and getting a reasoned decision."
+   ],
+   "lettura": "Part of the EU's economic security toolbox: one open door anywhere in the single market exposes all. It balances openness to investment against security risks.",
+   "verifica_add": ""
+  },
+  "trade-ecosec": {
+   "target": [
+    {
+     "v": "6",
+     "t": "The Communication identifies six high-risk areas, such as supply chains, inbound investment and sensitive data. Each needs specific tools to limit dependencies."
+    },
+    {
+     "v": "Q1 2026",
+     "t": "The Commission planned guidance by early 2026 on excluding high-risk entities from EU funding. The EU budget should not finance actors that threaten EU security."
+    }
+   ],
+   "background": [
+    "The EU's 2023 economic security strategy rested on three ideas: promote EU competitiveness, protect against risks, and partner with like-minded countries. Since then, dependencies have been used as weapons. China restricted exports of critical raw materials and the US used tariffs as leverage.",
+    "This Joint Communication (JOIN), prepared by the Commission and the High Representative, moves to the next phase. It reviews export controls on dual-use goods, which have both civil and military uses. It also issues guidance for national screening of foreign direct investment (FDI) and proposes new coordination structures.",
+    "Other tools include EU funding restrictions for high-risk entities, a review of the Blocking Statute and European preference in public procurement. The Blocking Statute protects EU firms from foreign sanctions applied outside the sanctioning country. The new governance includes national economic security advisers and shared information hubs."
+   ],
+   "lettura": "Economic security is becoming a core EU policy beside trade openness. It changes how the EU uses trade, investment and budget tools.",
+   "verifica_add": "Follow-up assessments on IMERA (Internal Market Emergency and Resilience Act) and overcapacity tools were due in Q3 2026; outcome not checked."
+  },
+  "budg-mff": {
+   "target": [
+    {
+     "v": "€1,763 bn",
+     "t": "The Commission proposes €1,763 billion of commitments for 2028-2034, in 2025 prices, including the repayment of NextGenerationEU debt. Commitments are the legal promises to spend; payments follow later."
+    },
+    {
+     "v": "1.26%",
+     "t": "The proposal equals 1.26% of EU gross national income (GNI). Expressing the budget as a share of GNI makes it comparable across periods."
+    },
+    {
+     "v": "€865 bn",
+     "t": "About €865 billion would go to national and regional partnership plans, one per Member State. Each plan merges cohesion, farm, fisheries, migration and security funding."
+    },
+    {
+     "v": "€409 bn",
+     "t": "The Commission's €409 billion for competitiveness combines the new European Competitiveness Fund (€234 billion) and Horizon Europe (€175 billion), in current prices."
+    },
+    {
+     "v": "€1,582.5 bn",
+     "t": "The European Council President's draft ('Costa box') cuts commitments to €1,582.5 billion, of which €140.4 billion repays NGEU debt. That is about 10% below the Commission. A 'negotiating box' is the draft deal text with figures in brackets."
+    },
+    {
+     "v": "€898.3 bn / €437.7 bn",
+     "t": "The Costa box sets ceilings of €898.3 billion for Heading 1 (national plans and other items) and €437.7 billion for Heading 2 (competitiveness). Heading 1 also covers more than the plans, so it is not directly comparable with €865 billion."
+    }
+   ],
+   "background": [
+    "The Multiannual Financial Framework (MFF) sets the EU's spending ceilings for seven years, by broad 'heading'. Annual budgets must fit within it. The Council adopts it by unanimity after Parliament's consent, so every Member State has a veto.",
+    "Each MFF negotiation pits net payers, who want a smaller budget, against net receivers, who defend cohesion and farm funds. 'Friends of Cohesion' group the latter. Parliament usually asks for more money. The final deal is struck by heads of government at the European Council.",
+    "The 2028-2034 proposal changes the structure. Instead of dozens of programmes, each country gets one national and regional partnership plan (NRPP). Like the Recovery and Resilience Facility, it links money to reforms and investments. A single European Competitiveness Fund (ECF) groups EU-level investment.",
+    "A new burden comes from 2028: repaying the debt raised for NextGenerationEU (NGEU), the post-COVID recovery fund. Repayment sits inside the ceilings, so it competes with programmes unless new revenue is found."
+   ],
+   "lettura": "The MFF decides what the EU can do for seven years: cohesion, farming, defence, competitiveness and Ukraine. Its structure also shifts power between Brussels, capitals and regions.",
+   "verifica_add": "Data card says the €409 bn is the ECF alone; the Commission's ECF page says €234 bn ECF plus €175 bn Horizon Europe make €409 bn together."
+  },
+  "budg-own-resources": {
+   "target": [
+    {
+     "v": "5",
+     "t": "The Commission proposes five new revenue sources: emissions trading, CBAM, uncollected e-waste, tobacco excise and a levy on large companies. They would reduce reliance on national contributions."
+    },
+    {
+     "v": "≈ €44 bn/yr",
+     "t": "Summing the Commission's estimates gives about €44 billion a year from the five resources (in 2025 prices). That is a sizeable share of what NGEU repayment and new priorities need."
+    },
+    {
+     "v": "≈ €60 bn/yr",
+     "t": "The Costa box of November 2026 reaches about €60 billion a year, by swapping and enlarging some resources. More EU revenue means smaller national transfers for the same budget."
+    },
+    {
+     "v": "3%",
+     "t": "The Costa box replaces the corporate resource (CORE) with a 3% levy on digital services. Parliament backs the digital levy; several Member States opposed CORE."
+    }
+   ],
+   "background": [
+    "The EU budget is financed by 'own resources' defined in an Own Resources Decision. Today they are customs duties, a resource based on value added tax (VAT), a levy on non-recycled plastic packaging and a contribution based on gross national income (GNI). The GNI resource is a balancing item: it fills whatever the others do not cover.",
+    "Adopting the decision needs unanimity in the Council and ratification by every national parliament. That makes new own resources very hard to agree. In 2020 Member States committed to introduce new ones to repay the debt of NextGenerationEU (NGEU).",
+    "The proposal links revenue to EU policies. Part of Emissions Trading System (ETS) and Carbon Border Adjustment Mechanism (CBAM) revenue would go to the EU. A charge would apply per kilogram of electronic waste not collected. A Tobacco Excise Duty Own Resource (TEDOR) and a Corporate Resource for Europe (CORE) complete the list.",
+    "Without new resources, NGEU repayment must come from higher national contributions or cuts in EU programmes. That is why the file is negotiated together with the MFF."
+   ],
+   "lettura": "Decides who pays for the EU, and whether the EU gets revenue that is less dependent on national treasuries. It conditions the size of the next budget.",
+   "verifica_add": ""
+  },
+  "budg-ecf": {
+   "target": [
+    {
+     "v": "€409 bn",
+     "t": "€409 billion (current prices) is the ECF together with Horizon Europe. The Commission's ECF page splits it into €234 billion for the ECF and €175 billion for research."
+    },
+    {
+     "v": "€115.7 bn",
+     "t": "The largest window, defence, space and resilience, gets €115.7 billion in 2025 prices. It reflects the new weight of defence in EU spending."
+    },
+    {
+     "v": "€175 bn",
+     "t": "Horizon Europe, the research framework programme, gets €175 billion in current prices. It stays a separate programme but is closely linked to the ECF."
+    },
+    {
+     "v": "14",
+     "t": "The ECF groups 14 existing programmes, such as Digital Europe, the European Defence Fund and EU4Health. Fewer programmes should mean simpler access and more flexibility."
+    },
+    {
+     "v": "€234.3 bn",
+     "t": "€234.3 billion is the ECF itself, without Horizon Europe, for 2028-2034 (current prices)."
+    },
+    {
+     "v": "€125.2 bn",
+     "t": "Defence industry, space and resilience window. It appears to be the same window as €115.7 billion, expressed in current instead of 2025 prices."
+    },
+    {
+     "v": "€51.5 bn",
+     "t": "Digital leadership window, probably in current prices (it is €48.5 billion in 2025 prices)."
+    },
+    {
+     "v": "≈ €409 bn",
+     "t": "ECF plus the next research programme (FP10, Horizon Europe) together: €234.3 billion plus €175 billion."
+    }
+   ],
+   "background": [
+    "The Draghi report on EU competitiveness argued that EU funding for strategic sectors is too small and too fragmented. Firms must navigate many programmes, each with its own rules. Money cannot easily move to new priorities.",
+    "The European Competitiveness Fund (ECF) merges 14 programmes into one fund with four 'windows'. They are clean transition, digital, health and bioeconomy, and defence and space. One rulebook covers grants, loans, guarantees and equity. The InvestEU guarantee becomes part of it.",
+    "Horizon Europe, the research programme, stays separate but shares priorities with the ECF. The idea is to follow an innovation from the lab to the market. The Commission manages the fund directly, often through executive agencies.",
+    "Member States want more say on priorities; Parliament wants more money. The amounts depend on the overall deal on the Multiannual Financial Framework (MFF)."
+   ],
+   "lettura": "The ECF is the main EU-level tool to act on the Draghi diagnosis. Its size shows how far the EU budget shifts from cohesion and farming towards competitiveness and defence.",
+   "verifica_add": "Card text says the €409 bn is the ECF alone and excludes Horizon; the Commission's ECF page says €234 bn ECF + €175 bn Horizon = €409 bn. The 2025-prices window figures (€362.2 bn total, €115.7 bn defence) may also include or exclude Horizon: to check. Price basis of €125.2 bn and €51.5 bn not confirmed."
+  },
+  "budg-annual": {
+   "target": [
+    {
+     "v": "€199.7 bn",
+     "t": "Commitments for 2027 are €199.7 billion, 0.99% of GNI. These are new legal obligations to spend, which may be paid out over several years."
+    },
+    {
+     "v": "€211.5 bn",
+     "t": "Payments for 2027 are €211.5 billion, higher than commitments. Bills from cohesion programmes of 2021-2027 come due as the period ends."
+    },
+    {
+     "v": "€4.9 bn",
+     "t": "Interest on NGEU debt is €4.9 billion higher than planned. A 'cascade mechanism' covers the overrun first from unused margins and only then from special instruments."
+    }
+   ],
+   "background": [
+    "Each year the EU adopts an annual budget within the ceilings of the Multiannual Financial Framework (MFF). The Commission proposes a draft, the Council and Parliament each adopt a position, and a conciliation committee seeks a compromise. If it fails, the Commission must present a new draft.",
+    "The budget has two sets of figures. Commitments are promises to spend; payments are actual cash out. For multi-year programmes such as cohesion, payments lag commitments by years. That is why payments peak at the end of a seven-year period.",
+    "2027 is the last year of the 2021-2027 MFF. Interest rates rose after 2022, so NextGenerationEU borrowing costs exceed initial plans. The 2024 MFF revision set the rules for absorbing such overruns."
+   ],
+   "lettura": "The annual budget is where the MFF becomes real spending. The NGEU interest overrun shows how debt costs can squeeze programmes.",
+   "verifica_add": "Order of steps in the NGEU 'cascade mechanism' and its introduction in the 2024 MFF revision described from general knowledge, not checked."
+  },
+  "budg-ukraine": {
+   "target": [
+    {
+     "v": "€90 bn",
+     "t": "The EU borrows €90 billion on markets to lend to Ukraine over 2026-2027. Ukraine repays only if Russia pays reparations."
+    },
+    {
+     "v": "€60 bn / €30 bn",
+     "t": "Two thirds (€60 billion) fund defence production and procurement; one third (€30 billion) supports Ukraine's state budget. It reflects both military and fiscal needs."
+    },
+    {
+     "v": "24",
+     "t": "Only 24 Member States take part, through enhanced cooperation. This lets a group go ahead when unanimity of all 27 is impossible."
+    },
+    {
+     "v": "≈ €70 bn",
+     "t": "The Commission estimates Ukraine's financing gap at about €70 billion in 2027. This is the money Ukraine needs beyond its own revenue."
+    }
+   ],
+   "background": [
+    "Ukraine needs external money to pay salaries, pensions and its defence. In December 2025, leaders could not agree a 'reparations loan' based on immobilised Russian central bank assets. They chose EU joint borrowing instead.",
+    "The EU can borrow because its budget has 'headroom'. This is the gap between the most Member States can be asked to pay and actual spending. Lenders trust that this margin guarantees repayment. The same technique financed NextGenerationEU.",
+    "Enhanced cooperation is a Treaty procedure that lets at least nine Member States act together when others do not want to. Here 24 countries joined. The Multiannual Financial Framework (MFF) regulation was amended so that the headroom can back the borrowing.",
+    "Money is channelled through macro-financial assistance (MFA) and the Ukraine Facility for the budget part, and through defence procurement for the rest."
+   ],
+   "lettura": "Shows the EU budget used as a guarantee for large joint borrowing, now for war-time support. It raises the question of who bears the risk if reparations never come.",
+   "verifica_add": "How the non-participating Member States are treated under the MFF amendment (liability for headroom) not checked."
+  },
+  "sg-cwp": {
+   "target": [
+    {
+     "v": "70",
+     "t": "The 2026 work programme announced 70 new initiatives, 25 of them flagged as simplification. It is the Commission's to-do list for the year."
+    },
+    {
+     "v": "25%/35%",
+     "t": "The Commission aims to cut administrative burden by at least 25% for all firms and 35% for small and medium-sized enterprises (SMEs). Small firms are hit hardest because compliance costs do not scale with size."
+    },
+    {
+     "v": "€22.3 bn/yr",
+     "t": "Simplification proposals tabled so far, including 12 omnibus packages, would save firms €22.3 billion a year, per the 2027 work programme. It is a Commission estimate, not a measured outcome."
+    }
+   ],
+   "background": [
+    "The Commission Work Programme (CWP) is the annual plan that turns the President's Political Guidelines into concrete proposals. It lists new initiatives, pending files to prioritise, proposals to withdraw and laws to evaluate or simplify. The Secretariat-General (SG) coordinates it across all Directorates-General (DGs).",
+    "The CWP is discussed with Parliament and Council. The three institutions then sign a joint declaration on legislative priorities for the coming year. This follows the 2016 Interinstitutional Agreement on Better Law-Making.",
+    "Since 2025, the programmes put simplification at the centre. Each lists omnibus proposals that amend many laws at once. Withdrawals clear proposals stuck for years or no longer suited to the agenda."
+   ],
+   "lettura": "The CWP is the best single guide to what the Commission will propose next year. For a candidate, it shows the political priorities behind each DG's files.",
+   "verifica_add": ""
+  },
+  "sg-simplification": {
+   "target": [
+    {
+     "v": "12",
+     "t": "Between February 2025 and June 2026 the Commission tabled 12 omnibus packages. Each amends several existing laws in one proposal, from sustainability reporting to chemicals and taxation."
+    },
+    {
+     "v": "≈ €14 bn/yr",
+     "t": "The omnibuses would cut recurring administrative costs by about €14 billion a year. These are mainly reporting and paperwork costs, not the cost of meeting substantive standards."
+    },
+    {
+     "v": "€37.5 bn",
+     "t": "The target is €37.5 billion of annual savings by the end of the mandate in 2029. It is the Commission's headline simplification objective for the mandate."
+    },
+    {
+     "v": "25% / 35%",
+     "t": "Burden reduction targets: 25% for all firms and 35% for small and medium-sized enterprises (SMEs)."
+    }
+   ],
+   "background": [
+    "The Draghi report and the Competitiveness Compass argued that the volume and complexity of EU rules hurt competitiveness. Firms face overlapping reporting duties across many laws. The Commission answered with a simplification agenda run by the Secretariat-General.",
+    "An 'omnibus' is a single proposal that amends several laws at once in a given area. Omnibus I, for instance, limited two sustainability laws to the largest firms. These are the Corporate Sustainability Reporting Directive (CSRD) and the Corporate Sustainability Due Diligence Directive (CSDDD). It also simplified the Carbon Border Adjustment Mechanism (CBAM).",
+    "Each Commissioner must 'stress-test' the laws in their area and consult firms in 'reality checks'.",
+    "Critics, including the European Ombudsman, argue that some omnibuses skipped impact assessments and full consultations. Others fear simplification becomes deregulation of social and environmental standards."
+   ],
+   "lettura": "Simplification is the defining method of this Commission. It affects nearly every DG and changes how EU law is made and amended.",
+   "verifica_add": ""
+  },
+  "sg-betterreg": {
+   "target": [
+    {
+     "v": "12",
+     "t": "A Regulatory Deep Cleaning Action Plan reviews existing law in 12 priority areas, including customs and taxation. The aim is to remove outdated or overlapping rules systematically."
+    },
+    {
+     "v": "1",
+     "t": "Each initiative should have one public consultation, with shorter questionnaires. Fewer, simpler consultations should raise response quality and reduce stakeholder fatigue."
+    }
+   ],
+   "background": [
+    "'Better regulation' is the Commission's toolbox for making laws: impact assessments, public consultations and evaluations of existing laws. The Regulatory Scrutiny Board (RSB), an internal independent body, checks the quality of impact assessments. The idea is evidence-based law-making.",
+    "This Communication revises the toolbox to make simplification permanent ('simplicity by design'). Major files get a full impact assessment and a binding RSB opinion; targeted ones a lighter analysis. Urgent files can follow an accelerated pathway.",
+    "It also prefers regulations, which apply directly, over directives, which each Member State transposes. Transposition can lead to 'gold-plating', when a country adds rules beyond EU requirements. The Commission also promises firmer enforcement through infringement procedures.",
+    "Academics warn that broad urgency criteria could let the Commission skip impact assessments and consultations."
+   ],
+   "lettura": "Better regulation shapes every Commission proposal. Knowing its tools is basic for any EU official.",
+   "verifica_add": ""
+  },
+  "sg-oeom": {
+   "target": [
+    {
+     "v": "end-2027",
+     "t": "Parliament, Council and Commission commit to agree all listed competitiveness files by the end of 2027. A shared deadline puts pressure on the co-legislators."
+    },
+    {
+     "v": "€37.5 bn",
+     "t": "Simplification should save companies €37.5 billion a year by 2029. The roadmap adopts the Commission's own target."
+    }
+   ],
+   "background": [
+    "EU laws need agreement between Parliament and Council, often after long negotiations. Competitiveness files can take years to adopt. The Joint Roadmap is a political commitment by the three institutions to speed them up.",
+    "It covers five building blocks: simpler rules, a more integrated single market, strong trade, energy prices and decarbonisation, and digital and AI. The institutions meet every quarter to review progress and update the list. The roadmap is not legally binding."
+   ],
+   "lettura": "It turns the competitiveness agenda into joint deadlines. It shows the Commission seeking co-ownership of its priorities by Parliament and Council.",
+   "verifica_add": ""
+  },
+  "sg-rrf-end": {
+   "target": [
+    {
+     "v": "31 Aug 2026",
+     "t": "All milestones and targets had to be completed by this date. Under the RRF, money is paid only for reforms and investments actually delivered."
+    },
+    {
+     "v": "30 Sep 2026",
+     "t": "Member States had to send their last payment requests by this date. This left the Commission three months to assess them before the end-2026 legal deadline."
+    },
+    {
+     "v": "31 Dec 2026",
+     "t": "All RRF payments must be made by this date. After it, money not earned is lost to the Member State."
+    },
+    {
+     "v": "€573 bn",
+     "t": "The RRF envelope was €573 billion in October 2025: €360 billion in grants and €213 billion in loans. Some €77 billion of loans were then decommitted by January 2026."
+    },
+    {
+     "v": "€10 bn",
+     "t": "Hungary submitted a single, final payment request for €10 billion, preliminarily approved only in part. Its funds had been blocked for years by rule-of-law conditions."
+    }
+   ],
+   "background": [
+    "The Recovery and Resilience Facility (RRF) is the core of NextGenerationEU (NGEU). Each Member State has a Recovery and Resilience Plan (RRP) with reforms and investments. Payments are tied not to costs but to milestones and targets. These are measurable steps, such as a law adopted or chargers installed.",
+    "The legal end date is 2026. In mid-2025 thousands of milestones were still pending. The Commission's Communication 'The road to 2026' asked countries to drop measures that could not be finished and offered ways to commit money quickly. Examples are financial instruments, national promotional banks or contributions to InvestEU.",
+    "The payment process has fixed steps. The Member State submits a request, the Commission makes a preliminary assessment, and the Economic and Financial Committee (EFC) gives its opinion. Then the Commission decides. If a milestone is not met, the payment is cut using a Commission methodology that values the missing step."
+   ],
+   "lettura": "The end-game shows whether a performance-based EU instrument can deliver on time. Its lessons shape the national plans proposed for 2028-2034.",
+   "verifica_add": "Statement that Hungary's funds were blocked by rule-of-law conditions is general knowledge, not from the card sources."
+  },
+  "reform-tsi": {
+   "target": [
+    {
+     "v": "€864 m",
+     "t": "The Technical Support Instrument has €864 million for 2021-2027. It pays for expertise, not investment, so a small budget goes a long way."
+    },
+    {
+     "v": "≈ 2,000",
+     "t": "About 2,000 reform projects have been supported since 2015, including under the instrument's predecessors."
+    },
+    {
+     "v": "27",
+     "t": "Every Member State has received support. Demand is voluntary: countries choose what to ask for."
+    },
+    {
+     "v": "31 Oct",
+     "t": "Member States must send their requests for the next year by 31 October. The Commission then selects projects for the following year's cycle."
+    }
+   ],
+   "background": [
+    "Reforms need administrative capacity: people who can design a pension reform, a tax administration overhaul or a new energy regulator. Many administrations lack such expertise. The Technical Support Instrument (TSI) provides it on demand.",
+    "Each year, a national coordinating authority gathers requests from ministries and agencies and sends them to the Commission. The Commission's reform service selects projects and organises support from its own experts, other Member States, international organisations or consultants. The money pays for this expertise, not for investments.",
+    "Since 2022, 'flagship' projects group several countries on shared EU priorities. One example is an Energy Regulation Academy with the European University Institute (EUI). The TSI also helped countries prepare and implement their recovery plans."
+   ],
+   "lettura": "The TSI is the EU's main tool to help Member States carry out reforms they choose. It complements funding instruments that require reforms, such as the RRF.",
+   "verifica_add": "Types of providers (Commission experts, other Member States, international organisations, consultants) described from general knowledge."
+  },
+  "reform-tsi-next": {
+   "target": [],
+   "background": [
+    "The 2028-2034 budget proposal folds many funds into National and Regional Partnership Plans (NRPPs). Like the Recovery and Resilience Facility (RRF), these plans would link money to reforms and investments. That requires administrations able to design and deliver reforms.",
+    "The NRPP proposal mentions technical assistance alongside an EU facility and Interreg, the cross-border cooperation programme. It is not yet clear whether this will continue the Technical Support Instrument (TSI) or how much money it will have."
+   ],
+   "lettura": "Reform support is a condition for performance-based plans to work. Its design decides whether lessons from the TSI and the RRF carry over.",
+   "verifica_add": ""
+  },
+  "ctx-ucc": {
+   "target": [
+    {
+     "v": "€150",
+     "t": "Under the current code, consignments worth up to €150 enter without customs duty. This relief is being phased out: a flat €3 duty from July 2026, normal duties once the data hub works."
+    }
+   ],
+   "background": [
+    "The Union Customs Code (UCC) is the EU's basic customs law, applied since 2016. It sets how goods are declared, valued, checked and released when they enter or leave the EU. National customs authorities apply it.",
+    "It assumed mostly business-to-business trade in large consignments. The rise of e-commerce exposed its limits, which led to the 2026 reform."
+   ],
+   "lettura": "It is the baseline the customs reform replaces. Knowing it explains why the reform centralises data and risk analysis.",
+   "verifica_add": ""
+  },
+  "ctx-cbam": {
+   "target": [
+    {
+     "v": "1 Jan 2026",
+     "t": "On this date CBAM moved from reporting only to the definitive phase, in which importers must pay for embedded emissions through CBAM certificates."
+    }
+   ],
+   "background": [
+    "The Carbon Border Adjustment Mechanism (CBAM) applies a carbon price to imports of cement, iron and steel, aluminium, fertilisers, electricity and hydrogen. The importer pays for emissions embedded in the goods. The price follows the EU Emissions Trading System (ETS), minus any carbon price already paid abroad.",
+    "Its purpose is to prevent 'carbon leakage': production moving to countries with laxer climate rules. It also allows the EU to phase out free ETS allowances, which until now protected these industries.",
+    "A transitional phase from 2023 to 2025 required only reporting of emissions. Payment obligations start with the definitive phase in 2026."
+   ],
+   "lettura": "CBAM is the first carbon border measure of its kind. It links climate, trade and EU revenue, and its design is watched worldwide.",
+   "verifica_add": "Start of the transitional phase (2023) described from general knowledge, not from the card sources."
+  },
+  "ctx-dac": {
+   "target": [
+    {
+     "v": "9",
+     "t": "The original 2011 directive was amended eight times, giving nine versions (DAC1 to DAC9). The 2026 recast merges them into one text."
+    }
+   ],
+   "background": [
+    "The Directive on Administrative Cooperation (DAC) obliges tax authorities to exchange information automatically. Without it, a country cannot easily see income its residents earn elsewhere in the EU.",
+    "Each amendment added a new data stream: financial accounts, tax rulings, multinationals' country-by-country reports, tax planning schemes, platform sellers, crypto-assets and minimum-tax returns. Together they form the EU's main tool against cross-border tax evasion."
+   ],
+   "lettura": "Information exchange is how the EU fights tax evasion without a common tax administration. The recast tests whether it can be simplified without losing effectiveness.",
+   "verifica_add": "Data card says 'amended nine times (DAC1-DAC9)'; DAC1 is the original 2011 directive, so it is eight amendments. To check."
+  },
+  "ctx-etd": {
+   "target": [],
+   "background": [
+    "The Energy Taxation Directive (ETD) of 2003 sets minimum excise duties on motor and heating fuels and electricity. Member States may tax more but not less.",
+    "Rates are set per unit of volume or quantity, not by energy content or carbon emissions. They are not indexed to inflation. Several exemptions, notably for aviation and shipping fuels, favour fossil fuels."
+   ],
+   "lettura": "This is the outdated framework the stalled revision tries to replace. It shows why energy taxes often send weak climate signals.",
+   "verifica_add": ""
+  },
+  "ctx-fdi": {
+   "target": [],
+   "background": [
+    "The 2019 regulation on screening foreign direct investment (FDI) created the first EU framework. It set a cooperation mechanism: Member States inform each other and the Commission, which can issue non-binding opinions.",
+    "It did not oblige Member States to screen investments, and final decisions stayed national. These gaps led to the 2026 revision, which makes screening compulsory."
+   ],
+   "lettura": "It is the baseline for the revised regulation. It shows how the EU moved from soft coordination to binding rules in economic security.",
+   "verifica_add": ""
+  },
+  "ctx-steel-safeguard": {
+   "target": [
+    {
+     "v": "25%",
+     "t": "Steel imports above the quota paid a 25% duty. The level discouraged surges while allowing traditional trade within the quotas."
+    },
+    {
+     "v": "30 Jun 2026",
+     "t": "The safeguard expired on this date. WTO rules limit safeguards in time, so it could not be extended again."
+    }
+   ],
+   "background": [
+    "A safeguard is a World Trade Organization (WTO) tool that lets a country temporarily limit imports when a surge seriously harms its industry. It must be temporary and gradually liberalised.",
+    "The EU imposed a steel safeguard after the US raised its own steel tariffs in 2018, fearing diverted steel would flood the EU market. Imports within country quotas entered duty-free; above them, a 25% duty applied. Its expiry led to the new permanent measure."
+   ],
+   "lettura": "It explains why the EU needed a new legal instrument for steel in 2026.",
+   "verifica_add": "Link between the 2018 US steel tariffs and the EU safeguard is general knowledge, not from the card sources."
+  },
+  "ctx-mff": {
+   "target": [
+    {
+     "v": "1.11%",
+     "t": "The 2021-2027 MFF equals about 1.11% of EU gross national income, as set in 2020. Parliament uses it to compare with the 1.26% proposed for 2028-2034."
+    }
+   ],
+   "background": [
+    "The current Multiannual Financial Framework (MFF) sets EU spending ceilings for 2021-2027. It was adopted in 2020 together with NextGenerationEU (NGEU), the recovery fund financed by EU borrowing.",
+    "It has been revised during the period, in 2024 and 2026, notably to support Ukraine and to use the budget headroom as a guarantee. The 2028-2034 MFF will replace it."
+   ],
+   "lettura": "It is the reference point for every comparison in the next MFF negotiation.",
+   "verifica_add": ""
+  },
+  "ctx-ord": {
+   "target": [],
+   "background": [
+    "The Own Resources Decision of 2020 defines how the EU budget is financed. Resources are customs duties, a levy based on value added tax (VAT), a levy on non-recycled plastic packaging waste and a contribution based on gross national income (GNI). The GNI contribution balances the budget.",
+    "It also raised the 'headroom', the maximum Member States can be called on to pay. That extra margin is what allowed the Commission to borrow for NextGenerationEU (NGEU)."
+   ],
+   "lettura": "It is the legal basis for EU revenue and for the EU's borrowing capacity. The 2028-2034 decision will replace it.",
+   "verifica_add": ""
+  },
+  "ctx-rrf": {
+   "target": [
+    {
+     "v": "€648 bn",
+     "t": "At end-2023, after the REPowerEU top-up, the RRF made available up to €648 billion in grants and loans. By October 2025 the envelope stood at €573 billion (see the RRF end-game card)."
+    },
+    {
+     "v": "37% / 20%",
+     "t": "At least 37% of each plan must support climate goals and at least 20% the digital transition. These floors make sure the recovery also serves long-term EU priorities."
+    }
+   ],
+   "background": [
+    "The Recovery and Resilience Facility (RRF) is the main instrument of NextGenerationEU, the EU's response to the COVID-19 crisis. The Commission borrows on markets and passes the money to Member States as grants and loans.",
+    "Each country drafted a Recovery and Resilience Plan (RRP) with reforms and investments, approved by the Council. Payments depend on meeting milestones and targets, not on costs incurred. This 'performance-based' design is new for the EU budget.",
+    "Plans also had to address country-specific recommendations from the European Semester and respect the 'do no significant harm' principle on the environment."
+   ],
+   "lettura": "The RRF tested a new way of funding: money for results, linked to reforms. It is the model for the national plans proposed for 2028-2034.",
+   "verifica_add": "REPowerEU as the reason for the end-2023 figure is general knowledge, not from the card sources."
+  },
+  "ctx-tsi": {
+   "target": [
+    {
+     "v": "€864 m",
+     "t": "Budget of the Technical Support Instrument for 2021-2027. It finances expertise for reforms, not investment."
+    }
+   ],
+   "background": [
+    "The Technical Support Instrument (TSI) Regulation sets up demand-driven technical support for Member States' reforms. It replaced the Structural Reform Support Programme (SRSP).",
+    "Support covers areas such as public administration, taxation, health, energy, digital and the green transition. The regulation also allows support for preparing and implementing recovery plans."
+   ],
+   "lettura": "It is the legal basis of the EU's reform support. It explains how the Commission's reform service works.",
+   "verifica_add": ""
+  }
+ },
+ "dg_head": {
+  "TAXUD": [
+   {
+    "v": "€3",
+    "t": "Since 1 July 2026, online purchases from outside the EU worth up to €150 pay a flat €3 customs duty per item category. It ends their former duty-free status."
+   },
+   {
+    "v": "417",
+    "t": "The December 2026 deal extends the carbon border levy (CBAM) to 417 products made of steel or aluminium. This stops importers dodging it by buying processed goods."
+   },
+   {
+    "v": "€7.9 bn",
+    "t": "The June 2026 tax package would save businesses €7.9 billion, by merging nine reporting directives and removing intra-EU withholding taxes."
+   }
+  ],
+  "TRADE": [
+   {
+    "v": ">700 m",
+    "t": "The EU-Mercosur deal creates a free trade area of over 700 million people, cutting tariffs on EU industrial exports."
+   },
+   {
+    "v": "15%",
+    "t": "Under the EU-US framework, most EU goods face at most 15% US tariffs, in return for EU tariff cuts on US industrial goods."
+   },
+   {
+    "v": "-47%",
+    "t": "The new steel measure cuts duty-free steel import quotas by 47%, to shield EU mills from global overcapacity."
+   }
+  ],
+  "SG": [
+   {
+    "v": "12",
+    "t": "Between February 2025 and June 2026, the Commission tabled 12 omnibus packages, each amending several laws at once to cut red tape."
+   },
+   {
+    "v": "€37.5 bn",
+    "t": "Simplification should save companies €37.5 billion a year in administrative costs by 2029."
+   },
+   {
+    "v": "31 Dec 2026",
+    "t": "All Recovery and Resilience Facility payments must be made by this date; funds not earned by then are lost."
+   }
+  ],
+  "BUDG": [
+   {
+    "v": "€1,763 bn",
+    "t": "The Commission proposes a 2028-2034 budget of €1,763 billion in 2025 prices, 1.26% of EU gross national income, including NGEU debt repayment."
+   },
+   {
+    "v": "€90 bn",
+    "t": "The EU borrows €90 billion to lend to Ukraine in 2026-2027, backed by the margin in the EU budget."
+   },
+   {
+    "v": "€199.7 bn",
+    "t": "The 2027 budget, the last of the current period, commits €199.7 billion of new spending."
+   }
+  ],
+  "REFORM": [
+   {
+    "v": "€864 m",
+    "t": "The Technical Support Instrument has €864 million for 2021-2027 to pay for expertise that helps countries design and carry out reforms."
+   },
+   {
+    "v": "≈ 2,000",
+    "t": "About 2,000 reform projects have been supported since 2015, across all Member States."
+   },
+   {
+    "v": "27/27",
+    "t": "All 27 Member States sent their final Recovery and Resilience Facility payment requests by the 30 September 2026 deadline."
+   }
+  ]
+ },
+ "acronyms": {
+  "AEO": "Authorised Economic Operator",
+  "AGRI": "Directorate-General for Agriculture and Rural Development",
+  "AI": "artificial intelligence",
+  "APP": "consent procedure (file code)",
+  "ASEAN": "Association of Southeast Asian Nations",
+  "ATAD": "Anti-Tax Avoidance Directive",
+  "BUDG": "Directorate-General for Budget",
+  "CAP": "Common Agricultural Policy",
+  "CBAM": "Carbon Border Adjustment Mechanism",
+  "CEF": "Connecting Europe Facility",
+  "CEPA": "Comprehensive Economic Partnership Agreement",
+  "CFC": "controlled foreign company",
+  "CJEU": "Court of Justice of the European Union",
+  "CLIMA": "Directorate-General for Climate Action",
+  "CNECT": "Directorate-General for Communications Networks, Content and Technology",
+  "CNS": "consultation procedure (file code)",
+  "COD": "ordinary legislative procedure (file code, formerly codecision)",
+  "COM": "Commission document (proposal or communication)",
+  "CORE": "Corporate Resource for Europe",
+  "COVID-19": "coronavirus disease 2019",
+  "CSDDD": "Corporate Sustainability Due Diligence Directive",
+  "CSRD": "Corporate Sustainability Reporting Directive",
+  "CWP": "Commission Work Programme",
+  "DAC": "Directive on Administrative Cooperation (in the field of taxation)",
+  "DEFIS": "Directorate-General for Defence Industry and Space",
+  "DG": "Directorate-General",
+  "EC": "European Community (in the directive number 2003/96/EC)",
+  "ECF": "European Competitiveness Fund",
+  "ECFIN": "Directorate-General for Economic and Financial Affairs",
+  "ECOFIN": "Economic and Financial Affairs Council",
+  "ECON": "Committee on Economic and Monetary Affairs (European Parliament)",
+  "EDF": "European Defence Fund",
+  "EDIP": "European Defence Industry Programme",
+  "EFC": "Economic and Financial Committee",
+  "EMCS": "Excise Movement and Control System",
+  "EMPA": "EU-Mercosur Partnership Agreement",
+  "ENER": "Directorate-General for Energy",
+  "EP": "European Parliament",
+  "EPP": "European People's Party",
+  "EPRS": "European Parliamentary Research Service",
+  "ETD": "Energy Taxation Directive",
+  "ETS": "Emissions Trading System",
+  "ETS1": "the existing EU Emissions Trading System (industry, power, aviation, maritime), as opposed to ETS2",
+  "EU": "European Union",
+  "EUCA": "European Union Customs Authority",
+  "EUI": "European University Institute",
+  "EVP": "Executive Vice-President",
+  "FDI": "foreign direct investment",
+  "FISMA": "Directorate-General for Financial Stability, Financial Services and Capital Markets Union",
+  "FP10": "Tenth Framework Programme for Research and Innovation",
+  "FTA": "free trade agreement",
+  "GATT": "General Agreement on Tariffs and Trade",
+  "GI": "geographical indication",
+  "GNI": "gross national income",
+  "GROW": "Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs",
+  "HR/VP": "High Representative of the Union for Foreign Affairs and Security Policy / Vice-President of the Commission",
+  "IMCO": "Committee on the Internal Market and Consumer Protection (European Parliament)",
+  "IMERA": "Internal Market Emergency and Resilience Act",
+  "INTA": "Committee on International Trade (European Parliament)",
+  "IOSS": "Import One-Stop Shop",
+  "IPA": "Investment Protection Agreement",
+  "IRIS²": "Infrastructure for Resilience, Interconnectivity and Security by Satellite",
+  "ISDS": "investor-state dispute settlement",
+  "IT": "information technology",
+  "ITA": "Interim Trade Agreement (EU-Mexico)",
+  "iTA": "interim Trade Agreement (EU-Mercosur)",
+  "JOIN": "Joint Communication of the Commission and the High Representative (document code)",
+  "JUST": "Directorate-General for Justice and Consumers",
+  "LNG": "liquefied natural gas",
+  "MFA": "macro-financial assistance",
+  "MFF": "Multiannual Financial Framework",
+  "MFN": "most-favoured nation",
+  "MGA": "Modernised Global Agreement",
+  "Mt": "million tonnes",
+  "NGEU": "NextGenerationEU",
+  "NRPP": "National and Regional Partnership Plans",
+  "NZIA": "Net-Zero Industry Act",
+  "OEIL": "Legislative Observatory of the European Parliament",
+  "OJ": "Official Journal of the European Union",
+  "OLP": "ordinary legislative procedure",
+  "Q1, Q2, Q3": "first, second, third quarter of the year",
+  "R&D": "research and development",
+  "REFORM": "Reform and Investment Task Force (Secretariat-General; formerly Directorate-General for Structural Reform Support)",
+  "REGIO": "Directorate-General for Regional and Urban Policy",
+  "RRF": "Recovery and Resilience Facility",
+  "RRP": "Recovery and Resilience Plan",
+  "RSB": "Regulatory Scrutiny Board",
+  "RTD": "Directorate-General for Research and Innovation",
+  "S&D": "Group of the Progressive Alliance of Socialists and Democrats",
+  "SG": "Secretariat-General",
+  "SME": "small and medium-sized enterprise",
+  "SRSP": "Structural Reform Support Programme",
+  "STEP": "Strategic Technologies for Europe Platform",
+  "TAXUD": "Directorate-General for Taxation and Customs Union",
+  "TEDOR": "Tobacco Excise Duty Own Resource",
+  "TEU": "Treaty on European Union",
+  "TFEU": "Treaty on the Functioning of the European Union",
+  "TIN": "Tax Identification Number",
+  "TRADE": "Directorate-General for Trade and Economic Security",
+  "TSI": "Technical Support Instrument",
+  "UCC": "Union Customs Code",
+  "US": "United States",
+  "VAT": "value added tax",
+  "WTO": "World Trade Organization"
+ }
+}

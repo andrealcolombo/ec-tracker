@@ -1,0 +1,1055 @@
+{
+  "cards": {
+    "ecfin-escape": {
+      "target": [
+        {
+          "v": "1.5% of GDP",
+          "t": "A Member State may exceed its agreed net expenditure path by its extra defence spending since 2021, but never by more than 1.5% of GDP. The cap allows fast rearmament while keeping the extra debt bounded."
+        },
+        {
+          "v": "4 years",
+          "t": "The flexibility covers 2025 to 2028. After that, countries must sustain higher defence spending by reprioritising within their budgets, not through extra deficit."
+        },
+        {
+          "v": "15",
+          "t": "On 8 July 2025 the ECOFIN Council activated the clause for the first 15 Member States that had asked. Activation is country by country, through a Council recommendation for each."
+        },
+        {
+          "v": "18",
+          "t": "By February 2026 the clause was active for 18 Member States. Each later activation needed its own request and Council decision, so the count grew in steps."
+        },
+        {
+          "v": "3% of GDP",
+          "t": "The 3% deficit limit still applies. Higher defence investment counts as a 'relevant factor', so a deficit above 3% caused by defence need not trigger a new excessive deficit procedure (EDP)."
+        }
+      ],
+      "background": [
+        "The Stability and Growth Pact (SGP) is the EU's set of fiscal rules. Since the 2024 reform, each Member State commits to a net expenditure path. This is a ceiling on the growth of government spending, excluding interest and adjusted for new tax measures.",
+        "The national escape clause lets the Council allow one country to deviate from its path. It applies when exceptional circumstances outside the government's control hit public finances. In March 2025 the Commission proposed using it in a coordinated way for defence, within ReArm Europe / Readiness 2030.",
+        "Overshoots of the path are normally booked in a 'control account'. A large accumulated overshoot can lead to an excessive deficit procedure (EDP). Under the clause, defence-related deviations are not booked as debits; they are tracked only as a memo item. Deviations unrelated to defence still count.",
+        "The clause gives fiscal room, not money. It complements Security Action for Europe (SAFE), which offers EU loans of up to €150 bn for defence procurement. Together they form the fiscal side of the EU's rearmament push."
+      ],
+      "lettura": "It is the first big test of the 2024 fiscal rules. It shows how the EU balances urgent security spending against debt sustainability without changing the Treaty.",
+      "verifica_add": "The '3% of GDP' entry simplifies the March 2025 Communication: defence investment is a relevant factor in the deficit-based EDP, but for countries with debt above 60% of GDP only if the excess over 3% is small and temporary; the Commission and Council 'may' decide not to conclude on an excessive deficit. Check the wording of the final Council texts."
+    },
+    "ecfin-semester": {
+      "target": [
+        {
+          "v": "8 / 2 / 6",
+          "t": "Each autumn the Commission checks every euro area draft budget against the country's agreed net expenditure path. Eight plans comply, two are at risk of non-compliance, and six risk a significant overshoot. The opinions are not binding but warn governments before parliaments vote."
+        },
+        {
+          "v": "2",
+          "t": "For Bulgaria and Hungary, the Commission proposes that the Council find 'no effective action' to correct the excessive deficit. That finding moves the procedure to its next, stricter step."
+        },
+        {
+          "v": "8",
+          "t": "Eight countries in an excessive deficit procedure are on track, so their procedure is 'held in abeyance': no new step is needed. Monitoring continues until the deficit is durably below 3% of GDP."
+        },
+        {
+          "v": "5",
+          "t": "Five countries get an in-depth review of macroeconomic imbalances in 2027, such as high debt or competitiveness losses. According to the press summary, four already had excessive imbalances; Bulgaria is new."
+        }
+      ],
+      "background": [
+        "The European Semester is the EU's annual cycle of economic and fiscal coordination. The autumn package opens each cycle; the spring package closes it with country-specific recommendations. It applies the economic governance framework reformed in 2024.",
+        "Fiscal surveillance has two arms. The preventive arm checks that each country stays on its net expenditure path. The corrective arm, the excessive deficit procedure (EDP), applies when the deficit exceeds 3% of GDP and sets a correction path with deadlines.",
+        "Euro area countries submit draft budgetary plans (DBPs) each October, and the Commission gives an opinion on each. A separate track, the Macroeconomic Imbalance Procedure (MIP), screens risks beyond public finances, such as credit booms or loss of competitiveness.",
+        "The package also includes a recommendation for the euro area as a whole. This year it stresses the single market, the Savings and Investments Union, and shifting spending to defence, energy and innovation."
+      ],
+      "lettura": "The Semester is where EU fiscal rules meet national budgets. Its verdicts shape budget debates at home and how markets judge each country's debt.",
+      "verifica_add": ""
+    },
+    "ecfin-ukraine-loan": {
+      "target": [
+        {
+          "v": "€90 bn",
+          "t": "The EU lends Ukraine €90 bn in total for 2026 and 2027. It covers a large part of Ukraine's budget and defence financing gap for those two years."
+        },
+        {
+          "v": "≈ €60 bn / ≈ €30 bn",
+          "t": "Roughly two thirds goes to defence, including Ukraine's defence industrial capacity. The remaining third supports the general budget, via the Ukraine Facility or macro-financial assistance (MFA). The split is approximate."
+        },
+        {
+          "v": "24",
+          "t": "The Czech Republic, Hungary and Slovakia do not take part. The loan uses enhanced cooperation, which lets a group of Member States act when not all agree."
+        },
+        {
+          "v": "€45 bn",
+          "t": "The Council's implementing decision made half the total, €45 bn, available in 2026. Disbursements follow Ukraine's own financing strategy and the loan conditions."
+        },
+        {
+          "v": "≈ €1 bn / ≈ €3 bn",
+          "t": "The EU borrows on markets and lends on. Since Ukraine repays only from reparations, the EU budget carries the interest: about €1 bn in 2027 and about €3 bn a year from 2028."
+        }
+      ],
+      "background": [
+        "The EU raises the money by issuing its own bonds on capital markets, then lends it to Ukraine. Investors are reassured by 'headroom' in the EU budget. Headroom is the gap between the maximum resources the EU may call from Member States and actual spending.",
+        "Ukraine repays the principal only if it receives war reparations from Russia. The EU keeps the option to use immobilised Russian assets for that. An earlier plan, a 'reparations loan' financed directly from those assets, did not get agreement.",
+        "Since not all Member States would join, the loan uses enhanced cooperation. Its legal basis is Article 212 of the Treaty on the Functioning of the European Union (TFEU), on cooperation with third countries. A linked change to the Multiannual Financial Framework (MFF) needed unanimity. It was blocked in February 2026 and adopted in April.",
+        "Payments carry conditions on rule of law and anti-corruption. Defence purchases from non-EU countries need a SAFE-type agreement or specific conditions, which favours European industry."
+      ],
+      "lettura": "It is the EU's main financial lifeline to Ukraine for 2026-2027. It also creates a lasting interest cost for the EU budget and a precedent for borrowing by a subset of Member States.",
+      "verifica_add": ""
+    },
+    "ecfin-digital-euro": {
+      "target": [
+        {
+          "v": "2029",
+          "t": "The European Central Bank (ECB) indicates 2029 as the earliest date the digital euro could operate. This assumes the regulation is adopted first; the ECB needs that legal basis."
+        },
+        {
+          "v": "≥ 5 years",
+          "t": "In the Council position, the fees merchants pay on digital euro payments are capped for at least five years. The cap protects merchants while a cost-based fee model is prepared."
+        },
+        {
+          "v": "every 2 years",
+          "t": "In the Council position, the ceiling on how much digital euro one person may hold is reviewed every two years. A tight limit stops people from moving bank deposits en masse into digital euro."
+        },
+        {
+          "v": "416-169-22",
+          "t": "Parliament adopted its negotiating mandate on 9 July 2026: 416 votes in favour, 169 against, 22 abstentions. The vote opened trilogues with the Council."
+        },
+        {
+          "v": "≥ 1",
+          "t": "Parliament wants at least one public distributor of the digital euro in each Member State. This would guarantee access even where commercial banks do not offer it."
+        }
+      ],
+      "background": [
+        "Today citizens can hold central bank money only as cash. Electronic payments use commercial bank money, often over card schemes based outside the EU. The digital euro would be a digital form of cash, issued by the European Central Bank (ECB).",
+        "Banks and payment providers would distribute it, offer wallets and process payments. Basic services would be free for consumers, and merchants would generally have to accept it. Offline payments, from device to device, would offer cash-like privacy.",
+        "The main risk is that people shift deposits from banks into the digital euro, which would cut banks' funding. Holding limits address this, so the digital euro serves for payments, not saving. Who sets that limit is still disputed.",
+        "A parallel regulation confirms that euro cash is legal tender and must be widely accepted. The aim is a digital euro that complements cash, not one that replaces it."
+      ],
+      "lettura": "It concerns Europe's monetary sovereignty and its reliance on foreign payment networks. It also tests the balance between ECB independence and control by the co-legislators.",
+      "verifica_add": ""
+    },
+    "ecfin-eubonds": {
+      "target": [
+        {
+          "v": "€180 bn",
+          "t": "The Commission plans to issue about €180 bn of EU-Bonds in 2026. One borrowing programme finances NextGenerationEU, SAFE and Ukraine support together."
+        },
+        {
+          "v": "€80 bn",
+          "t": "The funding plan for July-December 2026 announced €80 bn of issuance. Semi-annual plans give investors predictability, which helps keep EU borrowing costs down."
+        },
+        {
+          "v": "≈ €100 bn",
+          "t": "This is the annual target minus the second-half plan, so it is a derived estimate. It suggests more issuance in the first half of the year."
+        }
+      ],
+      "background": [
+        "Since NextGenerationEU (NGEU), the EU borrows on capital markets on a large scale. The Commission issues bonds and bills in the EU's name, backed by the EU budget. Investors treat them as high-quality assets, close to sovereign debt.",
+        "Under the unified funding approach, all bonds carry one 'EU-Bond' label. The money is pooled and then allocated to each programme: NGEU grants and loans, Security Action for Europe (SAFE) defence loans, and support to Ukraine. One large, liquid market lowers the rate the EU pays.",
+        "Bonds are sold through bank syndicates and auctions, following semi-annual funding plans. DG BUDG has run borrowing operations since 2021, while DG ECFIN handles lending to beneficiary countries.",
+        "The Commission Work Programme (CWP) 2027 announces no new borrowing instrument. The next Multiannual Financial Framework (MFF) relies on new own resources, partly to service existing debt."
+      ],
+      "lettura": "Common EU debt is now a permanent part of European finance. Its size and cost shape the next MFF negotiation and the euro's international role.",
+      "verifica_add": ""
+    },
+    "ecfin-goldplating": {
+      "target": [],
+      "background": [
+        "'Gold-plating' means that a Member State adds national requirements when it transposes EU law. Examples are extra reporting duties or stricter deadlines than the directive requires. Each addition may be legal, but together they fragment the single market and raise costs.",
+        "The Commission Work Programme (CWP) 2027 announces a review-and-repeal mechanism within the European Semester. The idea is to identify such national add-ons in the yearly cycle and push for their removal. Timing and lead DG are not yet confirmed.",
+        "It comes with a 'pact against gold-plating' with Member States. It extends the simplification agenda from EU law itself to the way countries implement it."
+      ],
+      "lettura": "Much of the burden firms feel comes from national add-ons, not from EU law itself. Using the Semester gives the Commission a yearly lever on them.",
+      "verifica_add": ""
+    },
+    "ctx-egov": {
+      "target": [
+        {
+          "v": "4 → 7 years",
+          "t": "Each country normally adjusts its public finances over four years. The period can stretch to seven if it commits to growth-friendly reforms and investments, making the yearly effort smaller."
+        },
+        {
+          "v": "3% of GDP",
+          "t": "The Treaty limit for the government deficit. Above it, the excessive deficit procedure can be opened."
+        },
+        {
+          "v": "net expenditure",
+          "t": "Surveillance relies on one indicator: government spending excluding interest and adjusted for new tax measures. Governments control it directly, unlike the structural balance, which depends on hard-to-measure estimates."
+        }
+      ],
+      "background": [
+        "Regulation (EU) 2024/1263 reformed the preventive arm of the Stability and Growth Pact (SGP). Each country submits a medium-term fiscal-structural plan. The plan sets a net expenditure path meant to put debt on a declining course.",
+        "The Commission first sends a 'reference trajectory' based on a debt sustainability analysis. The government then proposes its path, and the Council endorses it. Countries with higher debt and deficits must adjust more.",
+        "Escape clauses allow deviations. The general escape clause covers a severe downturn in the EU or the euro area. The national escape clause covers exceptional events outside one government's control, as used for defence in 2025."
+      ],
+      "lettura": "These rules frame every national budget in the EU. They replaced a system widely seen as too complex, with more weight on national ownership.",
+      "verifica_add": ""
+    },
+    "ctx-ukraine-facility": {
+      "target": [
+        {
+          "v": "≈ €50 bn",
+          "t": "Approximate total EU support to Ukraine for 2024-2027 under the Facility, in grants and loans tied to reforms. The figure is not confirmed by the sources found."
+        }
+      ],
+      "background": [
+        "The Ukraine Facility is the EU's multi-year instrument for Ukraine's recovery, reconstruction and modernisation. It works much like the Recovery and Resilience Facility (RRF): money flows when Ukraine meets reform and investment steps in its Ukraine Plan.",
+        "It also supports investment and the reforms needed for EU accession. In 2026 it was amended to channel the budget-support part of the €90 bn Ukraine Support Loan."
+      ],
+      "lettura": "It ties EU money to Ukraine's reforms on the road to membership. It now also serves as a channel for the 2026-2027 loan.",
+      "verifica_add": ""
+    },
+    "grow-compass": {
+      "target": [
+        {
+          "v": "3",
+          "t": "Three pillars structure the plan: closing the innovation gap, combining decarbonisation with competitiveness, and cutting excessive dependencies for security. They mirror the three priorities of the Draghi report."
+        },
+        {
+          "v": "5",
+          "t": "Five horizontal 'enablers' support all pillars: simplification, the single market, financing, skills, and better coordination of EU and national policy."
+        },
+        {
+          "v": "≥ 35%",
+          "t": "The Commission aims to cut administrative burden on small and medium-sized enterprises by at least 35%. SMEs get a higher target than all firms (25%) because fixed compliance costs weigh more on small businesses."
+        }
+      ],
+      "background": [
+        "The Competitiveness Compass is the Commission's economic roadmap for its 2024-2029 mandate. It turns the 2024 Draghi report on EU competitiveness into a list of flagship initiatives. Leaders asked for such a plan in the Budapest declaration of November 2024.",
+        "The Draghi report diagnosed slow productivity growth, weak innovation, high energy prices and strategic dependencies. The Compass answers with three pillars, each linked to concrete files. Examples are the Clean Industrial Deal, the Savings and Investments Union and the '28th regime' for companies.",
+        "Its main novelty is to make simplification a horizontal goal. 'Omnibus' packages amend several laws at once to reduce burdens on small and medium-sized enterprises (SMEs) and other firms. This marks a shift from adding rules to streamlining them."
+      ],
+      "lettura": "It is the political frame for most economic files of this Commission. Knowing it helps place any new initiative within the overall strategy.",
+      "verifica_add": ""
+    },
+    "grow-cid": {
+      "target": [
+        {
+          "v": "> €100 bn",
+          "t": "The Deal aims to mobilise over €100 bn for EU-made clean manufacturing, through an Industrial Decarbonisation Bank. Public money is meant to attract private investment, not to cover it all."
+        },
+        {
+          "v": "24%",
+          "t": "The aim is that 24% of materials used in the EU economy come from recycled sources by 2030. More circularity cuts raw-material imports and emissions."
+        },
+        {
+          "v": "up to €50 bn",
+          "t": "InvestEU, which uses an EU budget guarantee to cut lenders' risk, should mobilise up to €50 bn. The money targets clean tech, clean mobility and waste reduction."
+        },
+        {
+          "v": "500,000",
+          "t": "The Commission expects about 500,000 new jobs. This is an estimate of effects, not a binding target."
+        },
+        {
+          "v": "40%",
+          "t": "When a non-EU country holds over 40% of global capacity in a sector, its firms' investments in the EU can face conditions. The aim is that such investment brings know-how and local jobs, not just assembly."
+        }
+      ],
+      "background": [
+        "The Clean Industrial Deal (CID) is the Commission's plan to make decarbonisation a driver of industrial growth. Energy-intensive industries face high energy costs and strong subsidised competition abroad. The Deal tries to lower costs and create demand for clean EU products.",
+        "It works through instruments led by different DGs. The Affordable Energy Action Plan (ENER) targets energy prices. The Clean Industrial Deal State Aid Framework (CISAF, COMP) eases subsidy rules. The Industrial Accelerator Act (GROW) adds 'Made in EU' and low-carbon criteria.",
+        "These criteria create 'lead markets': public procurement and subsidies guarantee demand for clean products, such as low-carbon steel. With demand secured, firms can invest in costly new plants.",
+        "Circularity is a further strand, with a Circular Economy Act planned for 2026. Abroad, Clean Trade and Investment Partnerships seek secure supplies, starting with South Africa."
+      ],
+      "lettura": "It is the EU's main industrial-policy answer to subsidised competition from abroad. It moves EU climate policy from carbon pricing alone towards active support for industry.",
+      "verifica_add": "Which component the 500,000 jobs estimate refers to (whole Deal or circular-economy measures) is not stated on the card; check in the Communication."
+    },
+    "grow-iaa": {
+      "target": [
+        {
+          "v": "≥ 20% of GDP",
+          "t": "The Act aims to raise manufacturing to at least 20% of EU GDP by 2035, up from 14.3% in 2024. The goal means reversing a long decline."
+        },
+        {
+          "v": "€100 m / 40%",
+          "t": "Foreign direct investment (FDI) above €100 m faces conditions if it comes from a third country holding over 40% of global capacity in the sector. Ordinary investment is not affected."
+        },
+        {
+          "v": "< 49% · ≥ 1% · ≥ 50% · ≥ 30%",
+          "t": "Such investments must meet four conditions. Foreign ownership stays below 49%; at least 1% of revenue goes to research and development; at least half the workers and 30% of inputs are from the EU. The aim is real local value, not just assembly plants."
+        },
+        {
+          "v": "2029",
+          "t": "From 2029, public procurement must include minimum shares of low-carbon steel, concrete and aluminium. This secures demand for greener, often costlier materials."
+        },
+        {
+          "v": "12 months",
+          "t": "Each Member State must designate at least one industrial acceleration area within 12 months. Such areas are meant to host new industrial projects with simpler, faster permitting."
+        },
+        {
+          "v": "75% / €70 m",
+          "t": "In December 2026, MEPs negotiating the file reportedly agreed tighter figures. Vehicles would need 75% EU value added, and FDI conditions would start at €70 m. These come from press reports, not a formal vote."
+        }
+      ],
+      "background": [
+        "The Industrial Accelerator Act (IAA) is the legislative core of the Clean Industrial Deal. It attaches 'Made in EU' and low-carbon conditions to public money: subsidies, public procurement and car CO2 'super-credits'. Taxpayer money should then support EU production rather than imports.",
+        "'Made in EU' means final assembly in the EU plus a minimum share of EU content. The concern is 'overcapacity': third countries producing far beyond domestic demand and exporting cheaply, which undercuts EU plants.",
+        "The Act also sets conditions on large foreign direct investments (FDI) from such countries, to secure jobs and know-how. It simplifies permits through a single access point and one permit procedure. It amends existing laws, including the Net-Zero Industry Act (NZIA).",
+        "The most contested issue is the scope of the European preference: which trade partners count as 'EU' for content rules. Automotive content rules are the other fight. Three Parliament committees (INTA, ITRE, IMCO) lead jointly, with 5,150 amendments tabled."
+      ],
+      "lettura": "It breaks with the EU's traditional openness by introducing explicit European preference. Its design will affect trade partners, public budgets and the price of clean products.",
+      "verifica_add": ""
+    },
+    "grow-smstrat": {
+      "target": [
+        {
+          "v": "10",
+          "t": "The Strategy names the ten most harmful single market barriers, the 'Terrible Ten', and targets their removal. A short list makes progress visible and measurable."
+        },
+        {
+          "v": "25% / 35%",
+          "t": "By end-2029 the Commission aims to cut red tape by 25% for all firms and 35% for SMEs. The SME target is higher because fixed compliance costs weigh more on small firms."
+        },
+        {
+          "v": "end-2027",
+          "t": "In a joint declaration, the Presidents of Parliament, Council and Commission committed to achieve 'One Europe, One Market' by end-2027. It is a political deadline to adopt the key files."
+        },
+        {
+          "v": "450 million",
+          "t": "The single market serves about 450 million consumers. Its size is a major EU asset, but only if barriers do not split it into 27 markets."
+        }
+      ],
+      "background": [
+        "The single market lets goods, services, capital and people move freely. Trade in goods is largely integrated, but services remain fragmented by national rules on licences and procedures. The Strategy targets these remaining barriers, for example in construction, parcel delivery and regulated business services.",
+        "It combines barrier removal with simplification. It creates a 'small mid-cap' category, so growing firms keep some SME reliefs. It promotes digital submission of compliance documents to cut paperwork.",
+        "Governance changes too. Each Member State appoints a high-level single market 'Sherpa' to tackle barriers. The Commission Work Programme (CWP) 2027 adds a measure to prevent new barriers. It also tackles territorial supply constraints, where suppliers stop retailers from buying in another Member State.",
+        "In April 2026 the three Presidents signed the 'One Europe, One Market' roadmap. It sets shared deadlines for the key files, including the Industrial Accelerator Act."
+      ],
+      "lettura": "Deepening the single market is a growth lever that needs little public money. Most other competitiveness files depend on it.",
+      "verifica_add": ""
+    },
+    "grow-smc": {
+      "target": [
+        {
+          "v": "< 1,000",
+          "t": "A small mid-cap would have fewer than 1,000 employees. The Commission proposed 750; the co-legislators widened the category to cover more growing firms."
+        },
+        {
+          "v": "€200 m / €172 m",
+          "t": "The financial ceilings are €200 m in turnover and €172 m in total assets, up from €150 m and €129 m proposed. Like for SMEs, size is measured both by turnover and by balance sheet."
+        }
+      ],
+      "background": [
+        "EU law gives small and medium-sized enterprises (SMEs) lighter rules, lower fees and easier access to finance. Once a firm outgrows SME status, it faces the full set of obligations at once. This 'cliff edge' can discourage growth.",
+        "Omnibus IV creates an intermediate category, the small mid-cap (SMC), between SMEs and large companies. SMCs keep selected reliefs, for example under the Markets in Financial Instruments Directive (MiFID II) and the Prospectus Regulation, which governs documents for issuing securities.",
+        "As an omnibus, it amends several laws in one package. Co-legislators raised the thresholds above the Commission proposal, extending reliefs to more firms."
+      ],
+      "lettura": "Europe has many small firms but few that scale up. Smoothing the passage from SME to large firm targets that gap directly.",
+      "verifica_add": ""
+    },
+    "grow-resourceeu": {
+      "target": [
+        {
+          "v": "€3 bn",
+          "t": "The EU will mobilise €3 bn within 12 months for projects offering alternative supply sources. Quick money favours projects that can deliver soon."
+        },
+        {
+          "v": "up to 50%",
+          "t": "The Commission estimates the plan could cut dependencies by up to half by 2029. It is an estimate of potential, not a binding target."
+        },
+        {
+          "v": "15",
+          "t": "The EU already has 15 strategic raw-material partnerships with third countries. They secure supply through investment and trade cooperation with producer countries."
+        },
+        {
+          "v": "Q2 2026",
+          "t": "The Commission planned a proposal by Q2 2026 to restrict exports of permanent-magnet scrap. Keeping scrap in the EU feeds domestic recycling of rare earths."
+        }
+      ],
+      "background": [
+        "Critical raw materials, such as rare earths, are essential for electric cars, wind turbines, defence and chips. Their extraction and processing are concentrated in few countries. In 2025, Chinese export controls on rare earths exposed EU dependence.",
+        "The Critical Raw Materials Act (CRMA) of 2024 set long-term benchmarks. RESourceEU adds short-term tools, notably a European Critical Raw Materials Centre from 2026 for joint purchasing, stockpiling and investment.",
+        "Joint purchasing pools demand from EU firms to gain bargaining power. Stockpiling builds buffers against supply cuts. Strategic projects are treated as projects of Union interest in foreign direct investment (FDI) screening.",
+        "The plan also amends the CRMA for permanent magnets, with labelling and recycled-content rules. The Commission Work Programme (CWP) 2027 announces a European undertaking for critical raw materials."
+      ],
+      "lettura": "Without secure raw materials, the green and digital transitions depend on rivals' decisions. The plan moves the EU from setting targets to building supply chains.",
+      "verifica_add": ""
+    },
+    "grow-steel": {
+      "target": [
+        {
+          "v": "-47%",
+          "t": "The volume of steel that may enter the EU tariff-free is 47% lower than in 2024. Less duty-free room shields EU mills from global overcapacity."
+        },
+        {
+          "v": "18.3 Mt",
+          "t": "Tariff-free steel imports are capped at 18.3 million tonnes a year. Imports above the cap pay a duty."
+        },
+        {
+          "v": "50%",
+          "t": "Imports beyond the quota pay a 50% duty, double the previous 25%. This strongly discourages imports above the quota."
+        },
+        {
+          "v": "1 July 2026",
+          "t": "The new measure applied from 1 July 2026, the day after the safeguard expired. Safeguards under WTO rules are temporary, so the EU needed a lasting instrument."
+        },
+        {
+          "v": "606-16-39",
+          "t": "Parliament approved the measure on 19 May 2026: 606 in favour, 16 against, 39 abstentions. The large majority shows broad support for protecting steel."
+        }
+      ],
+      "background": [
+        "Global steel capacity exceeds demand, and surplus output is exported at low prices. This threatens EU mills, which must also invest heavily to decarbonise.",
+        "The EU protected the sector with a safeguard using tariff-rate quotas: set import volumes enter duty-free, and imports above them pay a duty. Under World Trade Organization (WTO) rules safeguards are temporary; this one expired on 30 June 2026.",
+        "The Steel and Metals Action Plan of March 2025 set the direction. It called for tighter import protection, a 'melt and pour' origin test and scrap measures. It also extends the Carbon Border Adjustment Mechanism (CBAM) to downstream products. 'Melt and pour' fixes origin where steel is first melted, which stops relabelling via third countries.",
+        "The new trade measure, led by DG TRADE, cuts quotas, doubles the out-of-quota duty to 50% and strengthens traceability of steel origin."
+      ],
+      "lettura": "Steel tests whether the EU can keep heavy industry while decarbonising. The measure moves EU trade policy towards more permanent defensive tools.",
+      "verifica_add": ""
+    },
+    "grow-auto": {
+      "target": [
+        {
+          "v": "-90%",
+          "t": "New-car fleets must emit 90% less CO2 in 2035 than in 2021, instead of 100% less. This leaves room for some plug-in hybrid and combustion cars after 2035."
+        },
+        {
+          "v": "3% / 7%",
+          "t": "Carmakers can cover the remaining gap with credits: up to 3% from renewable fuels and up to 7% from using EU low-carbon steel. Together they match the ten-point relaxation."
+        },
+        {
+          "v": "1.3",
+          "t": "Small zero-emission cars made in the EU count 1.3 times in fleet calculations until 2034. This 'super-credit' rewards affordable EU-built electric cars."
+        },
+        {
+          "v": "-40%",
+          "t": "Vans must cut CO2 by 40% by 2030 instead of 50%. Van makers get more time to sell electric models."
+        },
+        {
+          "v": "€1.8 bn",
+          "t": "The Battery Booster provides €1.8 bn to build an EU battery supply chain. Batteries are a key part of an electric car's value."
+        },
+        {
+          "v": "< 250 / €50 m",
+          "t": "Companies below these thresholds (250 staff / €50 m turnover) are exempt from corporate-fleet targets. The rules focus on large firms with big fleets."
+        }
+      ],
+      "background": [
+        "EU law sets CO2 targets for the average new car and van that each manufacturer sells. The 2023 rules required zero emissions for new cars from 2035, effectively ending new combustion-engine sales. Weak electric-car demand and Chinese competition then strained carmakers.",
+        "The December 2025 package relaxes the 2035 car target to -90%. Carmakers can close the gap with credits for renewable fuels and EU low-carbon steel. This links car rules to the lead market for clean steel.",
+        "A new Clean Corporate Vehicles Regulation targets company fleets. Large firms would have to electrify their fleets, which creates demand for electric vehicles.",
+        "The Battery Booster funds a European battery value chain. DG CLIMA leads the CO2 files; DG GROW covers the industrial side."
+      ],
+      "lettura": "The car industry is a pillar of EU manufacturing and jobs. The package trades some climate ambition for industrial breathing space, a choice contested on both sides.",
+      "verifica_add": ""
+    },
+    "grow-euinc": {
+      "target": [
+        {
+          "v": "≤ 48 h",
+          "t": "Founders could set up an 'EU Inc.' company online within 48 hours through an EU central interface. The Council text excludes weekends and holidays from the count."
+        },
+        {
+          "v": "≤ €100",
+          "t": "Fees for checks and registration are capped at €100. Low, predictable costs make starting a company accessible to any founder."
+        },
+        {
+          "v": "€0",
+          "t": "No minimum share capital is required. Founders need not lock up money just to create the company."
+        },
+        {
+          "v": "> 60",
+          "t": "Today there are more than 60 national company forms across 27 legal systems. Investors must learn each one, which raises the cost of cross-border funding."
+        },
+        {
+          "v": "< 750 staff / ≤ €150 m",
+          "t": "In the Council text, the tax rules on employee stock options apply only below these sizes. Stock options help start-ups attract staff when they cannot pay high salaries."
+        },
+        {
+          "v": "21 months",
+          "t": "The Council gives Member States 21 months to implement the rules; the Commission proposed 12. Countries need time to adapt registers and systems."
+        }
+      ],
+      "background": [
+        "The '28th regime' is an optional EU-wide legal framework alongside the 27 national systems. 'EU Inc.' is its company-law part: one company form valid in all Member States. Founders may choose it instead of a national form.",
+        "Rules on formation, shares and liquidation differ in every country. This makes cross-border investment and scaling costly, and some start-ups relocate to grow. EU Inc. offers one standard, fully digital form.",
+        "Formation is online, with no minimum capital, and shares transfer digitally. The proposal also included simplified liquidation, but the Council removed the insolvency chapter (Chapter X).",
+        "Open issues include notaries' role in checks, the legal basis (Article 114 of the Treaty on the Functioning of the European Union, TFEU) and employee participation. Participation follows the rules of the registered-office country; the Council adds an optional mechanism when thresholds are crossed elsewhere."
+      ],
+      "lettura": "It addresses a key reason why EU start-ups scale abroad. It also tests whether optional EU-level law can work better than harmonising 27 national laws.",
+      "verifica_add": ""
+    },
+    "grow-procurement": {
+      "target": [
+        {
+          "v": "3 → 1",
+          "t": "Three 2014 directives, on concessions, classical procurement and utilities, become one regulation. A regulation applies directly, so national transposition and its variations disappear."
+        },
+        {
+          "v": "6 → 3",
+          "t": "Procedures shrink from six to three: open, dynamic and innovation. Fewer options make tenders simpler for buyers and bidders."
+        },
+        {
+          "v": "≥ 30% / ≥ 50%",
+          "t": "Quality criteria must weigh at least 30% in the award decision, and at least 50% for labour-intensive contracts. This curbs awards based on lowest price alone."
+        },
+        {
+          "v": "50%",
+          "t": "Buyers may reject tenders with under half of their content from covered sources. These are the EU and partners under the WTO Government Procurement Agreement (GPA) or free trade agreements (FTAs). This applies European preference with reciprocity."
+        },
+        {
+          "v": "€650 m",
+          "t": "Digitalisation is expected to save about €650 m net a year. Savings come from reusing data under the once-only principle."
+        },
+        {
+          "v": "≈ 15% of GDP",
+          "t": "Public procurement amounts to about 15% of EU GDP. That makes it a strong lever for industrial and green policy."
+        }
+      ],
+      "background": [
+        "Public procurement is how public authorities buy goods, works and services. EU rules let firms from any Member State compete fairly for larger contracts. The current rules date from 2014 and come in three directives.",
+        "Lowest price dominates awards, procedures are complex, and EU markets are open to bidders from countries that do not open theirs. The Act responds with one directly applicable regulation.",
+        "Best price-quality ratio becomes the default, and mandatory exclusion grounds rise from 6 to 11. Minimum turnover requirements are capped at 50% of contract value to help small and medium-sized enterprises (SMEs). Under the once-only principle, firms submit data once, via national procurement data spaces.",
+        "The Act also sets a European preference framework. Application is unlikely before 2030, given a two-year gap after adoption."
+      ],
+      "lettura": "Procurement is one of the largest markets shaped directly by EU rules. Steering it towards quality and EU content is a major industrial-policy choice.",
+      "verifica_add": ""
+    },
+    "ctx-crma": {
+      "target": [
+        {
+          "v": "≈ 10% / 40% / 25%",
+          "t": "By 2030 the EU should extract about 10%, process 40% and recycle 25% of its yearly use of strategic raw materials. These are benchmarks, not binding obligations; figures to confirm."
+        },
+        {
+          "v": "≈ 65%",
+          "t": "No single third country should supply more than about 65% of EU use of any strategic raw material. This limits exposure to one supplier's decisions."
+        }
+      ],
+      "background": [
+        "The Critical Raw Materials Act (CRMA) is the EU's legal framework for secure supply of raw materials vital to green, digital and defence technologies. It lists 'critical' raw materials and a subset of 'strategic' ones.",
+        "It sets 2030 benchmarks for domestic extraction, processing, recycling and supplier diversification. Selected 'strategic projects' get faster permits and easier access to finance."
+      ],
+      "lettura": "It is the legal backbone for RESourceEU and for EU raw-material diplomacy.",
+      "verifica_add": ""
+    },
+    "ctx-procdir": {
+      "target": [
+        {
+          "v": "6",
+          "t": "Public buyers can choose among six procedures today, from open tenders to negotiated procedures. The new Act would cut them to three."
+        }
+      ],
+      "background": [
+        "Three 2014 directives govern EU public procurement: 2014/23 on concessions, 2014/24 on the general public sector, and 2014/25 on utilities such as water, energy and transport. Member States transposed them into national law.",
+        "They require transparency, equal treatment and competition for contracts above set values. National variations and complexity grew over time. The Public Procurement Act would replace all three."
+      ],
+      "lettura": "They are the baseline for measuring the changes of the new Act.",
+      "verifica_add": ""
+    },
+    "comp-cisaf": {
+      "target": [
+        {
+          "v": "31 Dec 2030",
+          "t": "The framework applies until end-2030. Investors get stable aid rules for the years needed to plan large clean-energy and industrial projects."
+        },
+        {
+          "v": "≤ 50%",
+          "t": "Member States may cut energy-intensive firms' electricity bills by up to half of the average wholesale price, and only on half of each firm's consumption. The firm still pays for most of its power, so it keeps an incentive to save energy and competition is not distorted too much."
+        },
+        {
+          "v": "€50/MWh",
+          "t": "Even with relief, the electricity price a firm pays cannot fall below €50/MWh. The floor keeps aided firms facing a real energy price."
+        },
+        {
+          "v": "≥ 50%",
+          "t": "Beneficiaries must reinvest at least half of the relief in flexibility or decarbonisation, for example storage or electrified processes. The aid thus buys future cost cuts, not only lower bills."
+        },
+        {
+          "v": "3 years",
+          "t": "Each firm can receive electricity price relief for at most three years. The aid is a bridge until cheaper clean supply arrives, not a permanent subsidy."
+        }
+      ],
+      "background": [
+        "EU law generally forbids State aid that distorts competition, but the Commission can approve aid serving common goals. It sets the conditions in 'frameworks' and guidelines. Member States notify their schemes, and DG COMP checks them against these rules.",
+        "The Clean Industrial Deal State Aid Framework (CISAF) applies from June 2025 to end-2030. It has five sections: clean energy rollout, electricity cost relief for energy-intensive users, industrial decarbonisation, clean-tech manufacturing capacity, and de-risking private investment.",
+        "It replaces the transition parts of the Temporary Crisis and Transition Framework (TCTF), adopted after Russia's invasion of Ukraine. The Climate, Energy and Environmental Aid Guidelines (CEEAG) and the General Block Exemption Regulation (GBER) remain available. Under the GBER, some aid needs no prior approval.",
+        "The risk is a subsidy race, since richer Member States can spend more. Critics also find the conditions restrictive, while many governments lack fiscal space."
+      ],
+      "lettura": "It decides how far national money can support the clean transition. It balances industrial support against fair competition in the single market.",
+      "verifica_add": ""
+    },
+    "comp-merger": {
+      "target": [
+        {
+          "v": "1 Jan 2027",
+          "t": "The guidelines apply to mergers notified from 1 January 2027. Earlier notifications follow the old guidance."
+        },
+        {
+          "v": "< 25%",
+          "t": "If merging competitors hold a combined market share below 25%, this may indicate no competition concern. Such 'safe harbours' let simple deals clear quickly."
+        },
+        {
+          "v": "25% / 40%",
+          "t": "In the draft, an 'innovation shield' safe harbour applied below market-share limits of 25% and 40%. It aimed to ease deals that support innovation; final values to be checked."
+        },
+        {
+          "v": "8",
+          "t": "The draft lists eight 'theories of harm', the ways a merger can hurt competition. They include entrenching a strong position, reducing innovation, removing a potential competitor, and harming workers."
+        },
+        {
+          "v": "2004 + 2008",
+          "t": "The text replaces the 2004 horizontal guidelines (mergers between competitors) and the 2008 non-horizontal guidelines (vertical and conglomerate mergers). One document now covers all types."
+        }
+      ],
+      "background": [
+        "The Commission reviews large mergers before they happen, under the EU Merger Regulation (EUMR). It blocks or conditions a deal that would significantly impede effective competition (the SIEC test). Guidelines explain how it applies this test.",
+        "After the Draghi report, critics argued that merger control prevented European firms from reaching global scale. The new guidelines keep the legal test unchanged. But they give more weight to scale, innovation and global competitiveness.",
+        "Efficiencies become a 'theory of benefit': firms can show gains, including dynamic ones like faster innovation. Resilience, such as supply security or defence readiness, and sustainability count as parameters of competition.",
+        "The guidelines also explain when Member States may intervene under Article 21 EUMR to protect legitimate interests, such as public security."
+      ],
+      "lettura": "It shifts how the EU weighs firm size against competition. Practice will show whether the EU now tolerates larger European firms.",
+      "verifica_add": ""
+    },
+    "comp-sgei": {
+      "target": [
+        {
+          "v": "€20 m",
+          "t": "Member States can pay up to €20 m a year per company for a public service without notifying the Commission, up from €15 m. More public-service contracts thus avoid lengthy State aid review."
+        },
+        {
+          "v": "500,000",
+          "t": "Compensation for airports with up to 500,000 passengers a year is exempt from notification, up from 200,000. Small airports often cannot cover costs but connect remote areas."
+        },
+        {
+          "v": "400,000",
+          "t": "For ports, the passenger ceiling for exemption rises from 300,000 to 400,000 a year."
+        },
+        {
+          "v": "> €1 m",
+          "t": "From 1 January 2028, compensation above €1 m must be registered centrally. This targeted transparency replaces the two-yearly full report."
+        }
+      ],
+      "background": [
+        "Services of general economic interest (SGEI) are services that markets do not provide adequately, so authorities entrust and pay a firm to provide them. Examples are social housing, local transport and care. The payment can be State aid.",
+        "The SGEI Decision exempts such compensation from prior notification if conditions are met. Authorities must define the public service clearly and avoid overcompensation. The revised Decision replaced the 2011 one from 1 January 2026.",
+        "The 2011 rules covered mainly social housing for disadvantaged groups. The new Decision covers housing for households that cannot access it because of market failures. Health, long-term care, childcare and similar social services remain uncapped."
+      ],
+      "lettura": "It lets governments fund affordable housing quickly, without long State aid review. It is the competition-law part of the European Affordable Housing Plan.",
+      "verifica_add": ""
+    },
+    "comp-dma": {
+      "target": [
+        {
+          "v": "€500 m",
+          "t": "Apple was fined €500 m in April 2025 for 'anti-steering': stopping app developers from telling users about cheaper offers outside the App Store."
+        },
+        {
+          "v": "€200 m",
+          "t": "Meta was fined €200 m for its 'pay or consent' model. Users had to pay or accept the combination of their personal data for ads, without a less data-intensive free option."
+        },
+        {
+          "v": "€890 m",
+          "t": "Google was fined €890 m in July 2026: €460 m for favouring its own services in Search, and €430 m for anti-steering in Google Play."
+        }
+      ],
+      "background": [
+        "The Digital Markets Act (DMA) imposes 'ex-ante' obligations on gatekeepers: large platforms controlling access between businesses and users. Ex-ante means the rules apply upfront, without proving harm case by case as in antitrust.",
+        "Gatekeepers had to comply from March 2024. The Commission then opened non-compliance cases against several of them. These decisions are the first DMA fines.",
+        "Recurring issues are anti-steering, combining personal data without valid consent, and self-preferencing, meaning ranking one's own services above rivals'. DG COMP and DG CNECT share enforcement."
+      ],
+      "lettura": "The fines show whether the EU's new digital rulebook has teeth. They also feed transatlantic tension, since all three companies are American.",
+      "verifica_add": ""
+    },
+    "comp-reg1": {
+      "target": [],
+      "background": [
+        "Regulation 1/2003 sets the procedures for enforcing EU antitrust rules. These are Article 101 of the Treaty on the Functioning of the European Union (TFEU) on anti-competitive agreements, and Article 102 TFEU on abuse of dominance. It shares enforcement between the Commission and national competition authorities.",
+        "It covers investigations, inspections, fines and commitments. An evaluation found procedures too slow for fast-moving markets. By the time a decision comes, a digital market may already have tipped to one player.",
+        "The revision would be a Council regulation under Article 103 TFEU. The Commission consulted in 2025; no proposal date is known yet."
+      ],
+      "lettura": "Faster procedures matter most where markets move quickly. The reform complements the DMA for digital markets.",
+      "verifica_add": ""
+    },
+    "ctx-dma": {
+      "target": [
+        {
+          "v": "≈ 10%",
+          "t": "Gatekeepers breaching the DMA can be fined up to about 10% of worldwide turnover, and 20% for repeat breaches. The high ceiling matches the size of these firms."
+        }
+      ],
+      "background": [
+        "The Digital Markets Act (DMA) designates very large platforms as 'gatekeepers'. They must follow a list of do's and don'ts, such as no self-preferencing and allowing interoperability. The obligations apply directly, without first proving an abuse."
+      ],
+      "lettura": "The DMA moves digital competition policy from slow case-by-case enforcement to upfront rules.",
+      "verifica_add": ""
+    },
+    "ctx-eumr": {
+      "target": [],
+      "background": [
+        "The EU Merger Regulation (EUMR) requires firms to notify the Commission of mergers above turnover thresholds, which give them an 'EU dimension'. The Commission is then the single reviewer, a 'one-stop shop'.",
+        "It applies the significant impediment to effective competition (SIEC) test. Most deals clear in a first phase; complex ones go to an in-depth second phase. The Commission can clear, clear with remedies, or prohibit."
+      ],
+      "lettura": "It is the legal basis that the new Merger Guidelines interpret.",
+      "verifica_add": ""
+    },
+    "fisma-siu": {
+      "target": [
+        {
+          "v": "≈ 70%",
+          "t": "About 70% of EU household savings sit in bank deposits. Deposits are safe but earn little and rarely fund equity for growing firms."
+        },
+        {
+          "v": "€10 tn",
+          "t": "EU households hold about €10 trillion in deposits. Moving even a small share into capital markets could fund much more investment."
+        }
+      ],
+      "background": [
+        "The Savings and Investments Union (SIU) relaunches the Capital Markets Union and adds banking integration. EU households save a lot, but much sits in low-yield deposits. EU firms, especially start-ups, struggle to raise equity at home.",
+        "The strategy works on both sides. For citizens, it offers more investment options and financial literacy. For businesses, it eases access to finance.",
+        "It also integrates market infrastructure and supervision, and deepens the banking union. Files so far include securitisation, pensions, the SFDR review and the market integration package.",
+        "The Commission Work Programme (CWP) 2027 announces proposals to complete the SIU, including on venture capital, and a mid-term evaluation."
+      ],
+      "lettura": "The EU needs large private investment for its green, digital and defence goals. The SIU aims to fund it from Europeans' own savings.",
+      "verifica_add": ""
+    },
+    "fisma-sec": {
+      "target": [
+        {
+          "v": "5% / 7%",
+          "t": "Banks holding the safest (senior) STS tranches would apply a minimum risk weight of 5% if the deal is 'resilient', 7% otherwise. Lower floors free capital for new lending."
+        },
+        {
+          "v": "≥ 35%",
+          "t": "Public reporting templates drop at least 35% of mandatory fields. Lighter reporting lowers the cost of issuing and investing."
+        },
+        {
+          "v": "15 days",
+          "t": "Investors buying on the secondary market get 15 days to complete their due-diligence records. They can buy quickly and document afterwards."
+        },
+        {
+          "v": "10% → 25%",
+          "t": "The UCITS limit for securitisation debt rises from 10% to 25%. Retail investment funds can then hold more of it, widening the investor base."
+        }
+      ],
+      "background": [
+        "Securitisation pools loans, such as mortgages or SME loans, and sells them to investors as securities. The bank frees capital and can lend again. After the 2008 crisis, the EU market stayed small.",
+        "EU rules created 'simple, transparent and standardised' (STS) securitisations with lighter capital treatment. Industry argued that due diligence, reporting and capital charges were still too heavy.",
+        "The reform cuts reporting, simplifies due diligence and lowers banks' capital charges via the Capital Requirements Regulation (CRR). The European Securities and Markets Authority (ESMA) would authorise third-party STS verifiers. Insurers may protect banks in synthetic significant risk transfer (SRT) deals, where credit risk moves but the loans stay on the bank's books.",
+        "It is the first legislative deliverable of the Savings and Investments Union. Some capital issues are deferred to the Q1 2027 banking package."
+      ],
+      "lettura": "A deeper securitisation market could expand lending to firms and households without public money. The challenge is to avoid recreating pre-2008 risks.",
+      "verifica_add": "Exact scope of the UCITS (Undertakings for Collective Investment in Transferable Securities) 10% to 25% limit (e.g. per issuer or overall) not checked."
+    },
+    "fisma-misp": {
+      "target": [
+        {
+          "v": "3",
+          "t": "The package contains three legislative proposals: a regulation, a directive, and a regulation replacing the Settlement Finality Directive. Together they amend many financial-market laws."
+        },
+        {
+          "v": "1 + 5",
+          "t": "In the Council text, ESMA gets an executive board of a chair and five independent members. A small independent board can decide on direct supervision faster than a board of national supervisors."
+        },
+        {
+          "v": "2 years",
+          "t": "The Council foresees two years for ESMA to take over direct supervision. ESMA needs time to build staff and systems."
+        }
+      ],
+      "background": [
+        "EU capital markets remain split along national lines. Each country has its own trading venues, central counterparties (CCPs) that stand between buyer and seller, and central securities depositories (CSDs) that settle trades. Supervisors are national too, which raises the cost of cross-border investment.",
+        "The package removes legal barriers to cross-border trading and post-trading. A pan-European market operator could run several platforms under one licence. A depositary passport would let funds use a depositary in another Member State. The distributed ledger technology (DLT) pilot regime is expanded.",
+        "The sensitive part is supervision. The European Securities and Markets Authority (ESMA) would directly supervise significant CCPs, CSDs and the largest trading venues. The Council limited ESMA's crypto role to the most significant crypto-asset service providers (CASPs).",
+        "Smaller financial centres feared losing supervisory power, and the Council scaled back centralisation."
+      ],
+      "lettura": "Integrated supervision is a long-missing piece of the capital markets union. The outcome shows how far Member States accept EU-level supervisors.",
+      "verifica_add": ""
+    },
+    "fisma-sfdr": {
+      "target": [
+        {
+          "v": "3",
+          "t": "Products with sustainability claims fit one of three categories: Sustainable, Transition, or ESG Basics. Clear categories replace the confusing use of Articles 8 and 9 as labels."
+        },
+        {
+          "v": "≥ 70%",
+          "t": "At least 70% of a categorised product's investments must match its category's strategy. A 'green' fund can then not hold mostly unrelated assets."
+        },
+        {
+          "v": "2 years",
+          "t": "The rules apply two years after publication. Asset managers need time to reclassify and rename funds."
+        },
+        {
+          "v": "0",
+          "t": "Entity-level reporting of principal adverse impacts (PAI), the negative effects of investments on environment and society, is abolished. This removes a heavy reporting burden on firms."
+        }
+      ],
+      "background": [
+        "The Sustainable Finance Disclosure Regulation (SFDR) of 2019 obliged asset managers to disclose how they handle sustainability. Article 8 covered funds 'promoting' environmental or social features; Article 9 funds with a sustainable objective. Meant as disclosures, they became de facto labels.",
+        "This created greenwashing concerns: funds sold as green without clear standards. Disclosures were also complex for investors.",
+        "SFDR 2.0 introduces three product categories. Environmental, social and governance (ESG) terms in names and marketing are reserved for categorised products, which must exclude certain harmful activities. Alternative investment funds (AIFs) sold only to professionals may opt out."
+      ],
+      "lettura": "It aims to make green investment claims credible and simple for savers. It also reflects the shift to simplification in sustainable finance.",
+      "verifica_add": ""
+    },
+    "fisma-pensions": {
+      "target": [
+        {
+          "v": "2",
+          "t": "The package has two legislative proposals: revisions of the IORP II Directive on occupational pension funds and of the PEPP Regulation on personal pensions. A non-binding recommendation covers the rest."
+        },
+        {
+          "v": "auto-enrolment",
+          "t": "The Commission recommends that workers be enrolled automatically in supplementary pensions, with the right to opt out. Inertia then works in favour of saving."
+        }
+      ],
+      "background": [
+        "Pensions in most Member States rest mainly on public pay-as-you-go systems, which ageing strains. Supplementary pensions, through employers or personal products, cover few workers in many countries.",
+        "The package has three parts. A recommendation promotes pension tracking systems, dashboards and auto-enrolment. The review of the Institutions for Occupational Retirement Provision Directive (IORP II) aims at lower costs and more equity investment. The Pan-European Personal Pension Product (PEPP) review removes features that blocked uptake.",
+        "It clarifies the 'prudent person principle': funds must invest prudently, but this does not exclude equities. More equity investment by pension funds would channel savings to EU firms.",
+        "The European Economic and Social Committee (EESC) and unions insist that auto-enrolment should come from social dialogue."
+      ],
+      "lettura": "Larger pension funds could raise retirement incomes and supply long-term capital for EU firms. They are a key piece of the Savings and Investments Union.",
+      "verifica_add": ""
+    },
+    "fisma-banking": {
+      "target": [
+        {
+          "v": "€1.2 tn",
+          "t": "The communication cites €1.2 trillion of annual investment needs that banks should help finance. Banks are the main source of corporate funding in the EU, so their capacity matters."
+        },
+        {
+          "v": "≈ 16%",
+          "t": "Only about 16% of euro area corporate lending crosses borders. A truly single banking market would show much more."
+        },
+        {
+          "v": "≈ €230 bn",
+          "t": "About €230 bn of liquid assets could be freed if groups could move liquidity freely between subsidiaries. Today national requirements trap it in each country."
+        },
+        {
+          "v": "-50%",
+          "t": "The Commission wants to halve reporting data points. Reporting costs banks about €11.2 bn a year."
+        },
+        {
+          "v": "> 4,500",
+          "t": "The EU has more than 4,500 banks. Many are small and local, and few operate at scale across borders."
+        }
+      ],
+      "background": [
+        "The banking union centralised euro area bank supervision at the European Central Bank (ECB) and resolution at the Single Resolution Board. Yet banking markets remain national. Host authorities ring-fence capital and liquidity in local subsidiaries, so cross-border groups cannot use them efficiently.",
+        "Host countries fear losing protection, and home countries fear bearing foreign losses. A European Deposit Insurance Scheme (EDIS) was proposed in 2015 but stalled. The communication announces a new deposit insurance proposal to replace it.",
+        "It also simplifies prudential rules. It would drop the Pillar 2 add-on to the leverage ratio and reduce capital buffers. It would bring the minimum requirement for own funds and eligible liabilities (MREL) closer to the global total loss-absorbing capacity (TLAC) standard. It discourages banks from concentrating holdings in one government's debt.",
+        "A legislative banking package is expected in Q1 2027."
+      ],
+      "lettura": "Integrated banking would improve credit allocation and shock absorption across the euro area. It reopens the long-stalled debate on completing the banking union.",
+      "verifica_add": ""
+    },
+    "fisma-omnibus1": {
+      "target": [
+        {
+          "v": ">1,000 + €450 m",
+          "t": "Only companies with over 1,000 employees and over €450 m net turnover must report under the CSRD. Most smaller firms leave its scope."
+        },
+        {
+          "v": ">5,000 + €1.5 bn",
+          "t": "CSDDD due-diligence duties apply only above 5,000 employees and €1.5 bn worldwide turnover. Only the largest groups must check human-rights and environmental risks in their supply chains."
+        },
+        {
+          "v": "26 Jul 2028 / 2029",
+          "t": "Member States must transpose the CSDDD by 26 July 2028, and companies apply it from 2029. Firms get time to prepare."
+        },
+        {
+          "v": "2028",
+          "t": "EU companies in scope publish their first CSRD reports in 2028, on financial year 2027 data."
+        }
+      ],
+      "background": [
+        "The Corporate Sustainability Reporting Directive (CSRD) requires companies to report on sustainability risks and impacts using common standards. The Corporate Sustainability Due Diligence Directive (CSDDD) requires large firms to identify and address human-rights and environmental harms in their value chains. Business argued the costs hurt competitiveness.",
+        "Omnibus I, adopted as Directive (EU) 2026/470, sharply narrows both. It raises size thresholds, removes the climate transition plan obligation from the CSDDD, and drops the EU-wide civil liability regime, leaving it to Member States. Non-EU groups are in scope based on EU turnover.",
+        "A 'stop-the-clock' directive in April 2025 first postponed deadlines while content was negotiated. DG FISMA leads on the CSRD and DG JUST on the CSDDD."
+      ],
+      "lettura": "It is the flagship of the simplification agenda. It shows how far the EU will scale back recent green laws for competitiveness.",
+      "verifica_add": ""
+    },
+    "ctx-csrd": {
+      "target": [
+        {
+          "v": "≈ 250",
+          "t": "Under the original CSRD, large companies from about 250 employees had to report. Omnibus I raised this to over 1,000."
+        },
+        {
+          "v": "≈ 1,000",
+          "t": "The original CSDDD applied from about 1,000 employees. Omnibus I raised it to over 5,000."
+        }
+      ],
+      "background": [
+        "The Corporate Sustainability Reporting Directive (CSRD) extended and replaced earlier non-financial reporting rules with detailed common standards. The Corporate Sustainability Due Diligence Directive (CSDDD) followed in 2024.",
+        "Omnibus I cut both back in 2026, with fewer firms in scope and later deadlines."
+      ],
+      "lettura": "They are the baseline for measuring how far Omnibus I went.",
+      "verifica_add": ""
+    },
+    "ctx-sfdr": {
+      "target": [],
+      "background": [
+        "The Sustainable Finance Disclosure Regulation (SFDR) requires financial market participants, such as asset managers, to disclose how they treat sustainability. It applies since March 2021.",
+        "Article 8 covers products promoting environmental or social characteristics; Article 9 covers products with a sustainable investment objective. The market used them as 'light green' and 'dark green' labels, which raised greenwashing concerns."
+      ],
+      "lettura": "Its flaws explain why SFDR 2.0 moves to explicit product categories.",
+      "verifica_add": ""
+    }
+  },
+  "dg_head": {
+    "ECFIN": [
+      {
+        "v": "18",
+        "t": "By February 2026, 18 Member States had the national escape clause active. They may raise defence spending above their agreed expenditure path, by up to 1.5% of GDP."
+      },
+      {
+        "v": "€90 bn",
+        "t": "The EU lends Ukraine €90 bn for 2026-2027, financed by EU borrowing. Ukraine repays the principal only if it receives war reparations."
+      },
+      {
+        "v": "€180 bn",
+        "t": "The Commission plans to issue €180 bn of EU-Bonds in 2026. The money funds NextGenerationEU, SAFE defence loans and Ukraine support."
+      }
+    ],
+    "GROW": [
+      {
+        "v": "20% of GDP",
+        "t": "The Industrial Accelerator Act aims to lift manufacturing to 20% of EU GDP by 2035, from 14.3% in 2024. Its main tool is 'Made in EU' conditions on public money."
+      },
+      {
+        "v": "35%",
+        "t": "The Commission aims to cut administrative burden on SMEs by 35% by 2029 (25% for all firms). Omnibus simplification packages are the main tool."
+      },
+      {
+        "v": "€3 bn",
+        "t": "RESourceEU mobilises €3 bn within 12 months for projects that diversify critical raw material supply. It responds to Chinese export controls on rare earths."
+      }
+    ],
+    "COMP": [
+      {
+        "v": "€890 m",
+        "t": "In July 2026 the Commission fined Google €890 m under the Digital Markets Act. The fine covers self-preferencing in Search and anti-steering in Google Play."
+      },
+      {
+        "v": "2030",
+        "t": "The CISAF State aid framework allows national aid for clean energy and industrial decarbonisation until end-2030. Investors get a stable planning horizon."
+      },
+      {
+        "v": "1 Jan 2027",
+        "t": "New Merger Guidelines apply to deals notified from 1 January 2027. They weigh scale, innovation and resilience more, with the legal test unchanged."
+      }
+    ],
+    "FISMA": [
+      {
+        "v": "€10 tn",
+        "t": "EU households hold about €10 trillion in bank deposits. The Savings and Investments Union wants part of it to fund EU firms through capital markets."
+      },
+      {
+        "v": "70%",
+        "t": "Under SFDR 2.0, at least 70% of a fund's investments must match its sustainability category. This curbs greenwashing in fund names."
+      },
+      {
+        "v": "Q1 2027",
+        "t": "A legislative banking package is due in Q1 2027. It should ease cross-border banking and simplify prudential rules."
+      }
+    ]
+  },
+  "acronyms": {
+    "AIF": "Alternative Investment Fund",
+    "AT": "Austria",
+    "BE": "Belgium",
+    "BG": "Bulgaria",
+    "BUDG": "Directorate-General for Budget",
+    "CASP": "Crypto-Asset Service Provider",
+    "CBAM": "Carbon Border Adjustment Mechanism",
+    "CCF": "Credit Conversion Factor",
+    "CCP": "Central Counterparty",
+    "CEEAG": "Guidelines on State aid for climate, environmental protection and energy (Climate, Energy and Environmental Aid Guidelines)",
+    "CID": "Clean Industrial Deal",
+    "CISAF": "Clean Industrial Deal State Aid Framework",
+    "CLIMA": "Directorate-General for Climate Action",
+    "CNECT": "Directorate-General for Communications Networks, Content and Technology",
+    "CO2": "Carbon dioxide",
+    "COM": "Commission document (proposal or communication) reference",
+    "COMP": "Directorate-General for Competition",
+    "Coreper": "Committee of Permanent Representatives",
+    "CRMA": "Critical Raw Materials Act",
+    "CRR": "Capital Requirements Regulation",
+    "CSD": "Central Securities Depository",
+    "CSDDD": "Corporate Sustainability Due Diligence Directive",
+    "CSRD": "Corporate Sustainability Reporting Directive",
+    "CWP": "Commission Work Programme",
+    "CZ": "Czechia",
+    "DBP": "Draft Budgetary Plan",
+    "DEFIS": "Directorate-General for Defence Industry and Space",
+    "DG": "Directorate-General",
+    "DLT": "Distributed Ledger Technology",
+    "DMA": "Digital Markets Act",
+    "EC": "European Community (in pre-2009 act numbering, e.g. Regulation (EC) 139/2004)",
+    "ECB": "European Central Bank",
+    "ECFIN": "Directorate-General for Economic and Financial Affairs",
+    "ECOFIN": "Economic and Financial Affairs Council",
+    "ECON": "European Parliament Committee on Economic and Monetary Affairs",
+    "EDIS": "European Deposit Insurance Scheme",
+    "EDP": "Excessive Deficit Procedure",
+    "EESC": "European Economic and Social Committee",
+    "ENER": "Directorate-General for Energy",
+    "ENEST": "Directorate-General for Enlargement and the Eastern Neighbourhood",
+    "EP": "European Parliament",
+    "EPRS": "European Parliamentary Research Service",
+    "ESG": "Environmental, Social and Governance",
+    "ESMA": "European Securities and Markets Authority",
+    "EU": "European Union",
+    "EUMR": "EU Merger Regulation",
+    "EV": "Electric Vehicle",
+    "EVP": "Executive Vice-President",
+    "FDI": "Foreign Direct Investment",
+    "FI": "Finland",
+    "FISMA": "Directorate-General for Financial Stability, Financial Services and Capital Markets Union",
+    "FR": "France",
+    "FTA": "Free Trade Agreement",
+    "FY": "Financial Year",
+    "GBER": "General Block Exemption Regulation",
+    "GDP": "Gross Domestic Product",
+    "GPA": "Government Procurement Agreement (WTO)",
+    "GROW": "Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs",
+    "H1 / H2": "First / second half of the year",
+    "HU": "Hungary",
+    "IAA": "Industrial Accelerator Act",
+    "IMCO": "European Parliament Committee on the Internal Market and Consumer Protection",
+    "INTA": "European Parliament Committee on International Trade",
+    "IORP": "Institutions for Occupational Retirement Provision",
+    "IT": "Italy",
+    "ITRE": "European Parliament Committee on Industry, Research and Energy",
+    "JURI": "European Parliament Committee on Legal Affairs",
+    "JUST": "Directorate-General for Justice and Consumers",
+    "MEP": "Member of the European Parliament",
+    "MFA": "Macro-Financial Assistance",
+    "MFF": "Multiannual Financial Framework",
+    "MiFID II": "Markets in Financial Instruments Directive II",
+    "MIP": "Macroeconomic Imbalance Procedure",
+    "MOVE": "Directorate-General for Mobility and Transport",
+    "MREL": "Minimum Requirement for own funds and Eligible Liabilities",
+    "Mt": "Million tonnes",
+    "MWh": "Megawatt-hour",
+    "NGEU": "NextGenerationEU",
+    "NZIA": "Net-Zero Industry Act",
+    "OJ": "Official Journal of the European Union",
+    "OLP": "Ordinary Legislative Procedure",
+    "PAI": "Principal Adverse Impacts",
+    "PEPP": "Pan-European Personal Pension Product",
+    "PL": "Poland",
+    "Q1/Q2": "First / second quarter",
+    "R&D": "Research and Development",
+    "RO": "Romania",
+    "RRF": "Recovery and Resilience Facility",
+    "SAFE": "Security Action for Europe",
+    "SFDR": "Sustainable Finance Disclosure Regulation",
+    "SG": "Secretariat-General",
+    "SGEI": "Services of General Economic Interest",
+    "SGP": "Stability and Growth Pact",
+    "SIEC": "Significant Impediment to Effective Competition",
+    "SIU": "Savings and Investments Union",
+    "SK": "Slovakia",
+    "SMC": "Small Mid-Cap company",
+    "SME": "Small and Medium-sized Enterprise",
+    "SRT": "Significant Risk Transfer",
+    "ST": "Council document reference (standard document)",
+    "STS": "Simple, Transparent and Standardised (securitisation)",
+    "TCTF": "Temporary Crisis and Transition Framework",
+    "TFEU": "Treaty on the Functioning of the European Union",
+    "TLAC": "Total Loss-Absorbing Capacity",
+    "TRADE": "Directorate-General for Trade",
+    "UCITS": "Undertakings for Collective Investment in Transferable Securities",
+    "WTO": "World Trade Organization"
+  }
+}
