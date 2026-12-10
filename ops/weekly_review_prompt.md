@@ -4,6 +4,15 @@ The daily GitHub Action does the mechanical work for free: it records new Europe
 steps on tracked procedures and collects Council and Commission news as candidates.
 The weekly review adds the judgement: substance, targets, status, new initiatives.
 
+## Token budget (read first)
+- `data/data.json` is large (~1.3 MB). NEVER read or print it whole. Work on it only with short
+  Python snippets that load it, print or change single cards by id, and save it.
+- If `data/candidates.md` lists 0 open items, stop at once: no commit, report "nothing to review".
+- At most 15 candidates opened per run (matched items first); leave the rest for next week.
+- At most 3 new cards per run. For existing cards, change only the fields the news affects;
+  rewrite `background` only if the substance changed.
+- One WebFetch per candidate, a second only if the first is unclear. No broad web searches.
+
 ## Steps
 1. Read `data/candidates.md` (open candidates) and `data/candidates.json`.
 2. For each candidate that matters, open its link (WebFetch) and, if needed, one or two
