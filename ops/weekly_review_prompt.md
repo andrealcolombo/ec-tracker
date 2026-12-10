@@ -1,0 +1,28 @@
+# Weekly review (run by Claude, inside Andrea's subscription)
+
+The daily GitHub Action does the mechanical work for free: it records new European Parliament
+steps on tracked procedures and collects Council and Commission news as candidates.
+The weekly review adds the judgement: substance, targets, status, new initiatives.
+
+## Steps
+1. Read `data/candidates.md` (open candidates) and `data/candidates.json`.
+2. For each candidate that matters, open its link (WebFetch) and, if needed, one or two
+   confirming sources (Council register, OEIL, EUR-Lex, DG website, press-release PDF).
+   Ignore noise (sanctions listings, media advisories, items outside the tracker's scope).
+3. Update `data/data.json`:
+   - existing cards: status (`stato`), next step (`prossimo`), events, targets, content, sources;
+     set `aggiornato` to today on every card changed materially;
+   - new initiatives of the mandate: complete cards (same fields as existing ones, ASCII id with
+     DG prefix), with `aggiornato` and `nuovo` set to today;
+   - append one `novita` entry per change: {data, id, tipo "new"/"upd", testo, fonte {label, url}};
+   - ENER cards also keep `lettura`, `background`, `concetti` (ids from `primer`).
+   - set `meta.aggiornato`, increment `meta.versione`, add a `meta.changelog` entry.
+4. Mark every reviewed candidate in `data/candidates.json` with `"reviewed": "<today>"`;
+   delete reviewed candidates older than 60 days. Re-run `python scripts/digest.py`.
+5. Validate (`python -c "import json;json.load(open('data/data.json'))"`, `python scripts/build.py`),
+   commit and push to `main`. The push triggers the site rebuild.
+
+## Rules
+Truth first: never invent COM/procedure/regulation numbers, dates, names, figures or URLs; use
+only URLs actually seen; doubts go in `verifica`; approximate figures start with "≈".
+Short sentences, own paraphrase, page text in English.
