@@ -1,0 +1,272 @@
+[
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Weekly schedule of President António Costa",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/",
+  "note": "Weekly schedule of President António Costa, 14-20 December 2026."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Forward look:  14 - 27 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+  "note": "Overview of the main subjects to be discussed at meetings of the Council of the EU over the next two weeks and upcoming media events."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-agriculture-and-fisheries-council-of-14-and-15-december-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-procurement",
+  "match": 0.5,
+  "title": "Media advisory - Agriculture and Fisheries Council of 14 and 15 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-agriculture-and-fisheries-council-of-14-and-15-december-2026/",
+  "note": "Main agenda items, approximate timing, public sessions and press opportunities."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-foreign-affairs-council-of-14-december-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-procurement",
+  "match": 0.5,
+  "title": "Media advisory - Foreign Affairs Council of 14 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-foreign-affairs-council-of-14-december-2026/",
+  "note": "Main agenda items, approximate timing, public sessions and press opportunities."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "mena-pact-med",
+  "match": 0.5,
+  "title": "Stability and growth pact: Council adopts decisions regarding Bulgaria and Hungary under the excessive deficit procedure",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/",
+  "note": "The Council adopted decisions establishing that Bulgaria and Hungary have not taken effective action to address their excessive deficits."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "ecfin-ukraine-loan",
+  "match": 0.67,
+  "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+  "note": "The Council approved a payment of just under €3 billion to Kyiv under the Ukraine Facility, following the successful completion of several target steps under the Ukraine Plan."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/",
+  "note": "The Council has agreed to strengthen and simplify EU rules on tax cooperation and the exchange of information between member states, whilst preserving the objective of preventing tax fraud, evasion and avoidance."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Taxation: Council agrees new rules for tobacco and nicotine products",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+  "note": "The Council agreed on new taxation rules for tobacco and nicotine products. The reform will make taxation rates more consistent across the EU and supports the goal of a tobacco-free generation by 2040."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-smc",
+  "match": 0.67,
+  "title": "Simplification: Council greenlights new laws to support growing businesses and fast-track digitalisation",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+  "note": "Simplification: Council gives final green light on new laws regarding small mid-cap companies, as well as digitalisation and common specifications."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "sante-cma",
+  "match": 1.0,
+  "title": "Critical medicines act: Council adopts new rules to tackle shortages",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+  "note": "The EU Council has adopted the critical medicines act, a new regulation that seeks to strengthen the EU’s resilience in addressing ongoing challenges to security of supply of critical medicines in Europe."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-procurement",
+  "match": 0.5,
+  "title": "European Business Wallets: Council and Parliament strike deal on digital tools to simplify interactions with public authorities",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+  "note": "Council and Parliament today provisionally agreed on European Business Wallets, simplifying how businesses deal with public authorities and one another."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "fusion-strategy",
+  "match": 0.67,
+  "title": "Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/",
+  "note": "Remarks by Eurogroup President Kyriakos Pierrakakis on the geopolitical and economic outlook, fiscal discipline and draft budgetary plans for 2027, as well as energy security and artificial intelligence."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-procurement",
+  "match": 0.5,
+  "title": "Media advisory - Environment Council of 11 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/",
+  "note": "Main agenda items, approximate timing, public sessions and press opportunities."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-procurement",
+  "match": 0.5,
+  "title": "Eurogroup statement on the draft budgetary plans for 2027",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+  "note": "The Eurogroup issued a statement on the draft budgetary plans for 2027. The statement reiterated that economic activity in 2026 exceeded expectations, supported by sustained consumption, public investment, exports and strong labour markets. It also highlighted that prudent fiscal policies are necess"
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "env-cea",
+  "match": 0.5,
+  "title": "Macroeconomic dialogue with the social partners on 10 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
+  "note": "The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Europe’s Economy to Demographic Change: Lab"
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/press-briefing-foreign-affairs-council-of-14-december-2026/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Press briefing - Foreign Affairs Council of 14 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/press-briefing-foreign-affairs-council-of-14-december-2026/",
+  "note": "Press briefing ahead of the upcoming Foreign Affairs Council will take place on Friday, 11 December 2026 at 16.15."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "17-18 December European Council: Statement by the spokesperson for the President of the European Council",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+  "note": "Statement by the spokesperson for the President of the European Council."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "electrification-ap",
+  "match": 1.0,
+  "title": "Affordable electricity: Council agrees position on network charges",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/",
+  "note": "The Council agreed its negotiating position on the proposed regulation on network charges, intended to reduce system costs and foster electrification and digitalisation."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-compass",
+  "match": 0.5,
+  "title": "Organic farming: Council adopts updated rules to simplify requirements and support EU producers",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
+  "note": "The Council adopts updated rules for the production, labelling, certification and trade of organic products. The aim is to support the competitiveness of the EU’s organic sector while maintaining high standards and consumer trust."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+  "date": "2026-12-11",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.4,
+  "title": "Methane regulation: Council greenlights updated import rules to safeguard security of supply",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+  "note": "Methane regulation: Councils greenlights updated import rules to safeguard security of supply."
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
+  "date": "2026-12-11",
+  "source": "Commission news",
+  "card": "empl-qj-act",
+  "match": 0.5,
+  "title": "Europeans now protected by better air quality standards",
+  "url": "https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en",
+  "date": "2026-12-11",
+  "source": "Commission news",
+  "card": "citizens-energy-package",
+  "match": 0.5,
+  "title": "Future-proofing Europe’s energy system",
+  "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/gig-economy-rights-platform-workers-reinforced-2026-12-02_en",
+  "date": "2026-12-11",
+  "source": "Commission news",
+  "card": "env-cea",
+  "match": 0.5,
+  "title": "Gig economy: rights of platform workers reinforced",
+  "url": "https://commission.europa.eu/news-and-media/news/gig-economy-rights-platform-workers-reinforced-2026-12-02_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+  "date": "2026-12-11",
+  "source": "Commission news",
+  "card": "",
+  "match": 0.14,
+  "title": "AI Act ban on nudification apps starts applying",
+  "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
+  "date": "2026-12-11",
+  "source": "Commission news",
+  "card": "empl-qj-act",
+  "match": 0.5,
+  "title": "Europeans now protected by better air quality standards",
+  "url": "https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
+  "note": ""
+ }
+]
