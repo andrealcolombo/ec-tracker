@@ -2984,6 +2984,11 @@
      "data": "2026-11-18",
      "fase": "accordo",
      "testo": "Provisional agreement in trilogues."
+    },
+    {
+     "data": "2026-12-14",
+     "fase": "accordo",
+     "testo": "European Parliament record: Committee approve provisional agreement."
     }
    ],
    "prossimo": {
@@ -3044,7 +3049,7 @@
     "congestion",
     "flexibility"
    ],
-   "aggiornato": "2026-12-10",
+   "aggiornato": "2026-12-14",
    "tema": "energy-system"
   },
   {
@@ -8191,6 +8196,11 @@
      "data": "2026-12-08",
      "fase": "pe",
      "testo": "Rapporteurs and shadows agree a compromise for the mandate."
+    },
+    {
+     "data": "2026-12-14",
+     "fase": "pe",
+     "testo": "European Parliament record: Committee adopting report."
     }
    ],
    "prossimo": {
@@ -8272,7 +8282,8 @@
     "The most contested issue is the scope of the European preference: which trade partners count as 'EU' for content rules. Automotive content rules are the other fight. Three Parliament committees (INTA, ITRE, IMCO) lead jointly, with 5,150 amendments tabled."
    ],
    "lettura": "It breaks with the EU's traditional openness by introducing explicit European preference. Its design will affect trade partners, public budgets and the price of clean products.",
-   "tema": "clean-industry"
+   "tema": "clean-industry",
+   "aggiornato": "2026-12-14"
   },
   {
    "dgAlso": [],
@@ -29103,6 +29114,26 @@
    "fonte": {
     "label": "Commission – IP/26/2599",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599"
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "id": "grids-permitting",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Committee approve provisional agreement (2026-12-14).",
+   "fonte": {
+    "label": "OEIL 2025/0400(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0400(COD)"
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "id": "grow-iaa",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Committee adopting report (2026-12-14).",
+   "fonte": {
+    "label": "OEIL 2026/0068(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)"
    }
   }
  ],

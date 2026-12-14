@@ -268,5 +268,122 @@
   "title": "Europeans now protected by better air quality standards",
   "url": "https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en",
   "note": ""
+ },
+ {
+  "key": "ep:eli/dl/event/2025-0400-DEC-VOAGT-2026-12-14",
+  "date": "2026-12-14",
+  "source": "European Parliament Open Data",
+  "card": "grids-permitting",
+  "title": "2025/0400(COD): Committee approve provisional agreement on 2026-12-14",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0400(COD)",
+  "note": "Event added to the timeline automatically. Check whether status, next step or content must change."
+ },
+ {
+  "key": "ep:eli/dl/event/2026-0068-DEC-ADCP-2026-12-14",
+  "date": "2026-12-14",
+  "source": "European Parliament Open Data",
+  "card": "grow-iaa",
+  "title": "2026/0068(COD): Committee adopting report on 2026-12-14",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+  "note": "Event added to the timeline automatically. Check whether status, next step or content must change."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-smstrat",
+  "match": 0.6,
+  "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+  "note": "European Council President António Costa invited leaders to the meeting of 16 December 2026 in Brussels, during which they will discuss Ukraine and review progress of the “One Europe, One Market” agenda."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/media-advisory-general-affairs-council-and-accession-conferences-with-albania-and-montenegro-of-15-december-2026/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "grow-procurement",
+  "match": 0.5,
+  "title": "Media advisory - General Affairs Council and accession conferences with Albania and Montenegro of 15 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/media-advisory-general-affairs-council-and-accession-conferences-with-albania-and-montenegro-of-15-december-2026/",
+  "note": "Main agenda items, approximate timing, public sessions and press opportunities."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.38,
+  "title": "Cyber-attacks: Council lists three Iranian individuals and one entity over recent hacks against France and the EU",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+  "note": "The Council imposed restrictive measures on three individuals and one entity responsible for recent significant cyber-attacks carried out against France’s  food supply chain."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/human-rights-and-democracy-council-endorses-eu-action-plan-for-2028-2034/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/human-rights-and-democracy-council-endorses-eu-action-plan-for-2028-2034/",
+  "note": "The Council endorsement of EU action plan on human rights and democracy for the years 2028-2034, stressing importance of protecting and respecting human rights and international law."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.17,
+  "title": "Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
+  "note": "Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.2,
+  "title": "Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference (FIMI)",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+  "note": "The Council imposed restrictive measures on eight individuals and three entities responsible for Russian hybrid activities, including foreign information manipulation and interference."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+  "note": "The Council established a new sanctions framework targeting individuals and entities involved in criminal actions originating outside the EU which pose a serious threat to the values and security of the EU and its member states."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/",
+  "note": "In the margins of the G20 Summit in Miami, European Council President António Costa and European Commission President Ursula von der Leyen met President of the People's Republic of China Xi Jinping."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/",
+  "date": "2026-12-14",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.2,
+  "title": "Democratic Republic of the Congo: Council updates and renews the EU autonomous restrictive measures regime",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/",
+  "note": "The Council has updated and renewed the EU autonomous restrictive measures regime in view of the situation in the Democratic Republic of the Congo (DRC) for a further year."
  }
 ]
