@@ -14628,6 +14628,11 @@
      "data": "2026-11-04",
      "fase": "pe",
      "testo": "ENVI committee adopts its report."
+    },
+    {
+     "data": "2026-12-15",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote results."
     }
    ],
    "prossimo": {
@@ -14702,7 +14707,8 @@
     "It also proposes super-credits for small, affordable EU-made electric cars. A super-credit counts a car as more than one vehicle in the fleet average. Parliament's committees want a looser text; Germany and France back 90% without compensation."
    ],
    "lettura": "This file is the main test of the EU's choice to end new combustion-engine car sales in 2035. It sits where climate policy meets industrial policy for a key EU manufacturing sector.",
-   "tema": "climate-transport"
+   "tema": "climate-transport",
+   "aggiornato": "2026-12-16"
   },
   {
    "id": "clima-hdv",
@@ -16416,6 +16422,11 @@
      "data": "2026-11-04",
      "fase": "pe",
      "testo": "≈ TRAN-ENVI committee position: non-binding 'aspirational' targets."
+    },
+    {
+     "data": "2026-12-15",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote results."
     }
    ],
    "prossimo": {
@@ -16480,7 +16491,7 @@
     "olp",
     "cwp"
    ],
-   "aggiornato": "2026-12-09",
+   "aggiornato": "2026-12-16",
    "background": [
     "Company cars matter more than their numbers suggest. They make up a high share of new registrations and are replaced quickly. They then feed the second-hand market, where many households buy their cars.",
     "The proposal sets national targets for the share of zero- and low-emission vehicles in new cars and vans registered by large companies. Member States choose the tools, for example company-car taxation or purchase incentives. Targets differ by country, reflecting each economy's ability to absorb higher upfront costs.",
@@ -17385,6 +17396,11 @@
      "data": "2025-07-16",
      "fase": "proposta",
      "testo": "Proposal in the MFF 2028-2034 package."
+    },
+    {
+     "data": "2026-12-14",
+     "fase": "pe",
+     "testo": "European Parliament record: Committee adopting report."
     }
    ],
    "prossimo": {
@@ -17445,7 +17461,8 @@
     "Fishing organisations and Parliament's fisheries committee (PECH) fear less visible and less secure funding. Inside a large national plan, fisheries could lose out to bigger priorities."
    ],
    "lettura": "The file is part of the wider move to single national plans in the next EU budget. For fisheries, the question is whether a small sector keeps secure funding.",
-   "tema": "partnership-plans"
+   "tema": "partnership-plans",
+   "aggiornato": "2026-12-16"
   },
   {
    "id": "mare-fishing-opps",
@@ -29134,6 +29151,36 @@
    "fonte": {
     "label": "OEIL 2026/0068(COD)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "clima-cars",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote results (2026-12-15).",
+   "fonte": {
+    "label": "OEIL 2025/0420(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "move-corporate-fleets",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote results (2026-12-15).",
+   "fonte": {
+    "label": "OEIL 2025/0421(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "mare-fisheries-funding",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Committee adopting report (2026-12-14).",
+   "fonte": {
+    "label": "OEIL 2025/0235(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0235(COD)"
    }
   }
  ],

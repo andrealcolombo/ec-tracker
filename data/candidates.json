@@ -385,5 +385,151 @@
   "title": "Democratic Republic of the Congo: Council updates and renews the EU autonomous restrictive measures regime",
   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/",
   "note": "The Council has updated and renewed the EU autonomous restrictive measures regime in view of the situation in the Democratic Republic of the Congo (DRC) for a further year."
+ },
+ {
+  "key": "ep:eli/dl/event/MTG-PL-2026-12-15-VOT-ITM-993498",
+  "date": "2026-12-16",
+  "source": "European Parliament Open Data",
+  "card": "clima-cars",
+  "title": "2025/0420(COD): Plenary vote results on 2026-12-15",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)",
+  "note": "Event added to the timeline automatically. Check whether status, next step or content must change."
+ },
+ {
+  "key": "ep:eli/dl/event/MTG-PL-2026-12-15-VOT-ITM-993503",
+  "date": "2026-12-16",
+  "source": "European Parliament Open Data",
+  "card": "move-corporate-fleets",
+  "title": "2025/0421(COD): Plenary vote results on 2026-12-15",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)",
+  "note": "Event added to the timeline automatically. Check whether status, next step or content must change."
+ },
+ {
+  "key": "ep:eli/dl/event/2025-0235-DEC-ADCP-2026-12-14",
+  "date": "2026-12-16",
+  "source": "European Parliament Open Data",
+  "card": "mare-fisheries-funding",
+  "title": "2025/0235(COD): Committee adopting report on 2026-12-14",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0235(COD)",
+  "note": "Event added to the timeline automatically. Check whether status, next step or content must change."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+  "note": "G20 leaders met in Miami, United States, on 14-15 December 2026 and endorsed a declaration."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/remarks-by-president-antonio-costa-at-g20-session-ii-energy-abundance/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "citizens-energy-package",
+  "match": 0.5,
+  "title": "Remarks by President António Costa at G20 Session II: \"Energy Abundance\"",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/remarks-by-president-antonio-costa-at-g20-session-ii-energy-abundance/",
+  "note": "European Council President, António Costa, delivered his remarks at the Session II of the G20 summit in Miami on energy abundance, on 15 December 2026."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/media-advisory-eu-india-leaders-meeting-and-european-council-meeting-of-16-december-2026/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/media-advisory-eu-india-leaders-meeting-and-european-council-meeting-of-16-december-2026/",
+  "note": "Approximate timing and press opportunities."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Council reaffirms importance of EU’s maritime security strategy",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy/",
+  "note": "The Council approved today conclusions on the implementation of the EU maritime security strategy."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad to support their security needs",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/",
+  "note": "The Council has established a European Union Security and Defence Initiative in support of Sahel countries (EUSDI Sahel) in Mauritania and Chad to strengthen their security and defence capacities, helping them build their capacities to address terrorism, organised crime and irregular migration."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "enest-montenegro",
+  "match": 0.6,
+  "title": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/",
+  "note": "The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14)."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/european-peace-facility-council-adopts-assistance-measures-for-bosnia-and-herzegovina-ghana-and-montenegro-worth-95-million/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "European Peace Facility: Council adopts assistance measures for Bosnia and Herzegovina, Ghana and Montenegro worth €95 million",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/european-peace-facility-council-adopts-assistance-measures-for-bosnia-and-herzegovina-ghana-and-montenegro-worth-95-million/",
+  "note": "The Council adopted today assistance measures to support the armed forces of Montenegro, Ghana and Bosnia and Herzegovina worth €95 million in total under the European Peace Facility"
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "enest-enl-package",
+  "match": 0.5,
+  "title": "Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/",
+  "note": "The EU and Albania provisionally closed accession negotiations on intellectual property law (chapter 7), and fisheries and aquaculture (chapter 13)."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/remarks-by-president-costa-at-the-beginning-of-the-meeting-with-prime-minister-of-canada-mark-carney-and-president-of-the-european-commission-ursula-von-der-leyen/",
+  "date": "2026-12-16",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Remarks by President Costa at the beginning of the meeting with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/remarks-by-president-costa-at-the-beginning-of-the-meeting-with-prime-minister-of-canada-mark-carney-and-president-of-the-european-commission-ursula-von-der-leyen/",
+  "note": "In the sidelines of the G20 Summit of 14-15 December 2026 in Miami, the President of the European Council, António Costa, met with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen. The President delivered remarks at the beginning of the meeting."
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en",
+  "date": "2026-12-16",
+  "source": "Commission news",
+  "card": "env-cea",
+  "match": 1.0,
+  "title": "A stronger circular economy for a more resource-independent Europe",
+  "url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
+  "date": "2026-12-16",
+  "source": "Commission news",
+  "card": "",
+  "match": 0.25,
+  "title": "Higher animal welfare standards in the EU",
+  "url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
+  "note": ""
  }
 ]

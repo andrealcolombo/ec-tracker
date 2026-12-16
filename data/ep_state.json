@@ -842,7 +842,8 @@
    "eli/dl/event/ENVI-AM-789911-DEPOT-2026-06-18",
    "eli/dl/event/ENVI-AM-789912-DEPOT-2026-06-18",
    "eli/dl/event/ENVI-AM-789913-DEPOT-2026-07-10",
-   "eli/dl/event/ENVI-PR-787667-DEPOT-2026-04-17"
+   "eli/dl/event/ENVI-PR-787667-DEPOT-2026-04-17",
+   "eli/dl/event/MTG-PL-2026-12-15-VOT-ITM-993498"
   ],
   "current_stage": "http://publications.europa.eu/resource/authority/procedure-phase/RDG1"
  },
@@ -941,7 +942,8 @@
    "eli/dl/event/CJ46-AM-789892-DEPOT-2026-06-19",
    "eli/dl/event/CJ46-AM-789893-DEPOT-2026-06-18",
    "eli/dl/event/CJ46-AM-790087-DEPOT-2026-06-19",
-   "eli/dl/event/CJ46-PR-787931-DEPOT-2026-05-11"
+   "eli/dl/event/CJ46-PR-787931-DEPOT-2026-05-11",
+   "eli/dl/event/MTG-PL-2026-12-15-VOT-ITM-993503"
   ],
   "current_stage": "http://publications.europa.eu/resource/authority/procedure-phase/RDG1"
  },
@@ -1013,6 +1015,7 @@
   "card": "mare-fisheries-funding",
   "seen": [
    "eli/dl/event/2025-0235-ANPRO-2025-10-23",
+   "eli/dl/event/2025-0235-DEC-ADCP-2026-12-14",
    "eli/dl/event/2025-0235-DEC-ADCP-BUDG-2026-07-15",
    "eli/dl/event/2025-0235-DEC-ADCP-ENVI-2026-07-06",
    "eli/dl/event/PECH-AM-789128-DEPOT-2026-06-10",
@@ -1129,6 +1132,7 @@
    "eli/dl/event/2025-0404-DEC-ADCP-IMCO-2026-11-10",
    "eli/dl/event/2025-0404-DEPOT-2026-12-04",
    "eli/dl/event/A-10-2026-0326-AM-001-001-DEPOT-2026-12-14",
+   "eli/dl/event/A-10-2026-0326-AM-001-001-DEPOT-2026-12-15",
    "eli/dl/event/A-10-2026-0326-AM-002-003-DEPOT-2026-12-09",
    "eli/dl/event/A-10-2026-0326-AM-004-005-DEPOT-2026-12-09",
    "eli/dl/event/A-10-2026-0326-AM-006-007-DEPOT-2026-12-09",
