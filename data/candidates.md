@@ -1,6 +1,9 @@
 # Open candidates for the weekly review
 
-50 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
+62 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
+
+## Targeted amendment of the Organic Regulation (`agri-organic`)
+- 2026-12-16 · European Parliament Open Data · [2025/0417(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Citizens Energy Package (`citizens-energy-package`)
 - 2026-12-11 · Commission news · [Future-proofing Europe’s energy system](https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en)
@@ -8,12 +11,19 @@
 
 ## CO2 standards for cars and vans: 2025-2027 flexibility and 2035 review (`clima-cars`)
 - 2026-12-16 · European Parliament Open Data · [2025/0420(COD): Plenary vote results on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-16 · European Parliament Open Data · [2025/0420(COD): Plenary vote on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+
+## ETS Market Stability Reserve: ending or limiting the invalidation of allowances (`clima-msr`)
+- 2026-12-16 · European Parliament Open Data · [2026/0085(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Ukraine Support Loan for 2026 and 2027 (`ecfin-ukraine-loan`)
 - 2026-12-11 · Council press release · [Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/) — The Council approved a payment of just under €3 billion to Kyiv under the Ukraine Facility, following the successful completion of several target steps under the Ukraine Plan.
 
 ## Electrification Action Plan (`electrification-ap`)
 - 2026-12-11 · Council press release · [Affordable electricity: Council agrees position on network charges](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/) — The Council agreed its negotiating position on the proposed regulation on network charges, intended to reduce system costs and foster electrification and digitalisation.
+
+## Fair Labour Mobility package (`empl-flm`)
+- 2026-12-16 · Council press release · [Fair labour mobility: Council agrees position on strengthening the European Labour Authority](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/) — EU ambassadors have agreed on the Council’s negotiating position for a proposed law to revise the European Labour Authority’s (ELA) mandate.
 
 ## Quality Jobs Act (`empl-qj-act`)
 - 2026-12-11 · Commission news · [Europeans now protected by better air quality standards](https://commission.europa.eu/news-and-media/news/europeans-now-protected-better-air-quality-standards-2026-12-11_en)
@@ -59,14 +69,26 @@
 ## Fisheries and oceans support after 2027 in the National and Regional Partnership Fund (`mare-fisheries-funding`)
 - 2026-12-16 · European Parliament Open Data · [2025/0235(COD): Committee adopting report on 2026-12-14](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0235(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
+## EU support package for Lebanon 2024-2027 (`mena-lebanon`)
+- 2026-12-16 · Council press release · [EUSM Lebanon: Council appoints the Heads of civilian and military pillars of newly established EU support mission](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eusm-lebanon-council-appoints-the-heads-of-civilian-and-military-pillars-of-newly-established-eu-support-mission/) — The Council has appointed Mr. Robert Boer and Brigadier General David Colussi as Heads of the civilian and military pillar of the EU Support Mission in Lebanon, respectively.
+
 ## Pact for the Mediterranean (`mena-pact-med`)
 - 2026-12-11 · Council press release · [Stability and growth pact: Council adopts decisions regarding Bulgaria and Hungary under the excessive deficit procedure](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/) — The Council adopted decisions establishing that Bulgaria and Hungary have not taken effective action to address their excessive deficits.
+- 2026-12-16 · Council press release · [Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/) — The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas.
+
+## Methane Regulation: postponement of certain obligations (`methane-postpone`)
+- 2026-12-16 · European Parliament Open Data · [2026/0325(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0325(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Clean corporate vehicles regulation (`move-corporate-fleets`)
 - 2026-12-16 · European Parliament Open Data · [2025/0421(COD): Plenary vote results on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-16 · European Parliament Open Data · [2025/0421(COD): Plenary vote on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Critical Medicines Act (`sante-cma`)
 - 2026-12-11 · Council press release · [Critical medicines act: Council adopts new rules to tackle shortages](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/) — The EU Council has adopted the critical medicines act, a new regulation that seeks to strengthen the EU’s resilience in addressing ongoing challenges to security of supply of critical medicines in Europe.
+- 2026-12-16 · European Parliament Open Data · [2025/0102(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0102(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+
+## Targeted revision of the medical devices and in vitro diagnostics regulations (`sante-mdr`)
+- 2026-12-16 · European Parliament Open Data · [2025/0404(COD): Plenary vote results on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## No matching card
 - 2026-12-11 · Council press release · [Weekly schedule of President António Costa](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/) — Weekly schedule of President António Costa, 14-20 December 2026.
@@ -91,3 +113,5 @@
 - 2026-12-16 · Council press release · [European Peace Facility: Council adopts assistance measures for Bosnia and Herzegovina, Ghana and Montenegro worth €95 million](https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/european-peace-facility-council-adopts-assistance-measures-for-bosnia-and-herzegovina-ghana-and-montenegro-worth-95-million/) — The Council adopted today assistance measures to support the armed forces of Montenegro, Ghana and Bosnia and Herzegovina worth €95 million in total under the European Peace Facility
 - 2026-12-16 · Council press release · [Remarks by President Costa at the beginning of the meeting with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/remarks-by-president-costa-at-the-beginning-of-the-meeting-with-prime-minister-of-canada-mark-carney-and-president-of-the-european-commission-ursula-von-der-leyen/) — In the sidelines of the G20 Summit of 14-15 December 2026 in Miami, the President of the European Council, António Costa, met with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen. The President delivered remarks at the beginning of the meeting.
 - 2026-12-16 · Commission news · [Higher animal welfare standards in the EU](https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en)
+- 2026-12-16 · Council press release · [Press remarks by President António Costa ahead of the EU-India Leaders’ meeting](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/) — President of the European Council, António Costa, addressed the press ahead of the EU-India Leaders’ meeting in Brussels, on 16 December 2026.
+- 2026-12-16 · Council press release · [Council and Parliament agree on updated rules for weights and dimensions of heavy-duty vehicles](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/) — Council and the Parliament reach a provisional agreement on updated rules on weights and dimensions of certain heavy-duty vehicles on EU roads.

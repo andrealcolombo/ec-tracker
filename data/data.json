@@ -3765,6 +3765,11 @@
      "data": "2026-11-26",
      "fase": "pe",
      "testo": "Parliament approves the agreement in plenary (341-224-31)."
+    },
+    {
+     "data": "2026-12-16",
+     "fase": "adozione",
+     "testo": "European Parliament record: Signature."
     }
    ],
    "prossimo": {
@@ -3838,7 +3843,7 @@
     "methane-mrv",
     "gas-ttf"
    ],
-   "aggiornato": "2026-12-10",
+   "aggiornato": "2026-12-16",
    "tema": "energy-security"
   },
   {
@@ -5672,6 +5677,11 @@
      "data": "2026-10-20",
      "fase": "accordo",
      "testo": "Provisional agreement (Irish Presidency)."
+    },
+    {
+     "data": "2026-12-16",
+     "fase": "adozione",
+     "testo": "European Parliament record: Signature."
     }
    ],
    "prossimo": {
@@ -5725,7 +5735,8 @@
     "It also lightens rules for smaller operators and groups of operators, in line with the simplification agenda."
    ],
    "lettura": "It keeps organic trade with partners such as the United States and Canada flowing after a disruptive court ruling. It also shows how a judgment can force targeted legislation.",
-   "tema": "farm-sectors"
+   "tema": "farm-sectors",
+   "aggiornato": "2026-12-16"
   },
   {
    "dgAlso": [],
@@ -14369,6 +14380,11 @@
      "data": "2026-10-20",
      "fase": "accordo",
      "testo": "Provisional agreement with Parliament (announced 21/10)."
+    },
+    {
+     "data": "2026-12-16",
+     "fase": "adozione",
+     "testo": "European Parliament record: Signature."
     }
    ],
    "prossimo": {
@@ -14421,7 +14437,8 @@
     "In 2026 the Commission proposed to stop invalidation above 400 million and keep those allowances as a buffer. The aim was to have supply ready if the market became tight in the mid-2030s. Council and Parliament kept invalidation but raised the ceiling to 700 million."
    ],
    "lettura": "The file shows that the EU will adjust carbon-market supply under pressure from energy prices. A small technical change has a direct effect on the carbon price.",
-   "tema": "climate-transport"
+   "tema": "climate-transport",
+   "aggiornato": "2026-12-16"
   },
   {
    "id": "clima-ets2",
@@ -14633,6 +14650,11 @@
      "data": "2026-12-15",
      "fase": "pe",
      "testo": "European Parliament record: Plenary vote results."
+    },
+    {
+     "data": "2026-12-15",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote."
     }
    ],
    "prossimo": {
@@ -16427,6 +16449,11 @@
      "data": "2026-12-15",
      "fase": "pe",
      "testo": "European Parliament record: Plenary vote results."
+    },
+    {
+     "data": "2026-12-15",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote."
     }
    ],
    "prossimo": {
@@ -17881,6 +17908,11 @@
      "data": "2026-11-25",
      "fase": "pe",
      "testo": "Parliament final approval in plenary."
+    },
+    {
+     "data": "2026-12-16",
+     "fase": "adozione",
+     "testo": "European Parliament record: Signature."
     }
    ],
    "prossimo": {
@@ -17938,7 +17970,7 @@
     }
    ],
    "verifica": "Council formal adoption date and OJ reference not yet found (as of 9 December 2026). Coreper endorsement date (30/06/2026) not re-checked. CWP heading not verified, so pmap = analogy.",
-   "aggiornato": "2026-12-09",
+   "aggiornato": "2026-12-16",
    "background": [
     "Critical medicines are drugs whose shortage would seriously harm patients, such as common antibiotics. Many are old, off-patent products sold at low prices. Production of their active ingredients moved to low-cost countries. Margins are too thin to pay for a second supplier in Europe.",
     "The Critical Medicines Act uses three levers. First, 'strategic projects' that build or expand EU production get simpler procedures and easier access to EU and national funds. Second, public buyers must weigh security of supply, not just price. For example, a tender can reward a supplier with a second plant or production in the EU.",
@@ -18211,6 +18243,11 @@
      "data": "2025-12-16",
      "fase": "proposta",
      "testo": "Commission proposal."
+    },
+    {
+     "data": "2026-12-16",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote results."
     }
    ],
    "prossimo": {
@@ -18258,7 +18295,8 @@
     "The revision keeps the safety model but makes it proportionate. Fewer safety summaries are required, periodic safety update reports (PSURs) become less frequent, and audits can be remote. The Commission gains power to coordinate notified bodies and set fees, with discounts for small and medium-sized enterprises (SMEs)."
    ],
    "lettura": "Devices range from plasters to pacemakers and lab tests, so bottlenecks hit patients directly. The file is a test of the mandate's simplification drive: cutting costs without undoing the safety gains of 2017.",
-   "tema": "compass-single-market"
+   "tema": "compass-single-market",
+   "aggiornato": "2026-12-16"
   },
   {
    "id": "sante-food-omnibus",
@@ -29181,6 +29219,76 @@
    "fonte": {
     "label": "OEIL 2025/0235(COD)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0235(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "methane-postpone",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Signature (2026-12-16).",
+   "fonte": {
+    "label": "OEIL 2026/0325(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0325(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "agri-organic",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Signature (2026-12-16).",
+   "fonte": {
+    "label": "OEIL 2025/0417(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "clima-msr",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Signature (2026-12-16).",
+   "fonte": {
+    "label": "OEIL 2026/0085(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "clima-cars",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote (2026-12-15).",
+   "fonte": {
+    "label": "OEIL 2025/0420(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "move-corporate-fleets",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote (2026-12-15).",
+   "fonte": {
+    "label": "OEIL 2025/0421(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "sante-cma",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Signature (2026-12-16).",
+   "fonte": {
+    "label": "OEIL 2025/0102(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0102(COD)"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "id": "sante-mdr",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote results (2026-12-16).",
+   "fonte": {
+    "label": "OEIL 2025/0404(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)"
    }
   }
  ],

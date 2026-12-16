@@ -103,6 +103,7 @@
    "eli/dl/event/2026-0325-DEC-REFBAK-2026-10-22",
    "eli/dl/event/2026-0325-DEC-VOAGT-2026-11-23",
    "eli/dl/event/2026-0325-MEET-TRI1-2026-11-18",
+   "eli/dl/event/2026-0325-SIGN-2026-12-16",
    "eli/dl/event/MTG-PL-2026-10-20-PVCRE-ITM-6-1",
    "eli/dl/event/MTG-PL-2026-10-22-PVCRE-ITM-7-1",
    "eli/dl/event/MTG-PL-2026-11-26-PVCRE-ITM-8-4"
@@ -218,6 +219,7 @@
    "eli/dl/event/2025-0417-DEC-VOAGT-2026-11-04",
    "eli/dl/event/2025-0417-DEPOT-2026-07-29",
    "eli/dl/event/2025-0417-MEET-TRI1-2026-10-20",
+   "eli/dl/event/2025-0417-SIGN-2026-12-16",
    "eli/dl/event/A-10-2026-0209-AM-001-050-DEPOT-2026-11-18",
    "eli/dl/event/A-10-2026-0209-AM-051-051-DEPOT-2026-11-18",
    "eli/dl/event/A-10-2026-0209-AM-052-052-DEPOT-2026-11-18",
@@ -764,6 +766,7 @@
    "eli/dl/event/2026-0085-DEC-REFBAK-2026-09-15",
    "eli/dl/event/2026-0085-DEC-VOAGT-2026-11-04",
    "eli/dl/event/2026-0085-DEPOT-2026-09-10",
+   "eli/dl/event/2026-0085-SIGN-2026-12-16",
    "eli/dl/event/A-10-2026-0230-AM-001-006-DEPOT-2026-09-15",
    "eli/dl/event/A-10-2026-0230-AM-007-007-DEPOT-2026-09-11",
    "eli/dl/event/A-10-2026-0230-AM-008-008-DEPOT-2026-09-11",
@@ -816,6 +819,8 @@
    "eli/dl/event/2025-0420-DEC-ADCP-2026-11-04",
    "eli/dl/event/2025-0420-DEC-ADCP-ITRE-2026-10-22",
    "eli/dl/event/2025-0420-DEC-ADCP-TRAN-2026-10-22",
+   "eli/dl/event/2025-0420-DEC-DCPL-2026-12-15",
+   "eli/dl/event/2025-0420-DEC-REFBAK-2026-12-15",
    "eli/dl/event/2025-0420-DEPOT-2026-11-23",
    "eli/dl/event/A-10-2026-0315-AM-001-063-DEPOT-2026-12-11",
    "eli/dl/event/A-10-2026-0315-AM-001-063-DEPOT-2026-12-14",
@@ -843,6 +848,7 @@
    "eli/dl/event/ENVI-AM-789912-DEPOT-2026-06-18",
    "eli/dl/event/ENVI-AM-789913-DEPOT-2026-07-10",
    "eli/dl/event/ENVI-PR-787667-DEPOT-2026-04-17",
+   "eli/dl/event/MTG-PL-2026-12-15-PVCRE-ITM-9-9",
    "eli/dl/event/MTG-PL-2026-12-15-VOT-ITM-993498"
   ],
   "current_stage": "http://publications.europa.eu/resource/authority/procedure-phase/RDG1"
@@ -923,6 +929,8 @@
   "seen": [
    "eli/dl/event/2025-0421-ANPRO-2026-02-09",
    "eli/dl/event/2025-0421-DEC-ADCP-2026-11-04",
+   "eli/dl/event/2025-0421-DEC-DCPL-2026-12-15",
+   "eli/dl/event/2025-0421-DEC-REFBAK-2026-12-15",
    "eli/dl/event/2025-0421-DEPOT-2026-11-23",
    "eli/dl/event/A-10-2026-0316-AM-001-053-DEPOT-2026-12-11",
    "eli/dl/event/A-10-2026-0316-AM-001-053-DEPOT-2026-12-14",
@@ -943,6 +951,7 @@
    "eli/dl/event/CJ46-AM-789893-DEPOT-2026-06-18",
    "eli/dl/event/CJ46-AM-790087-DEPOT-2026-06-19",
    "eli/dl/event/CJ46-PR-787931-DEPOT-2026-05-11",
+   "eli/dl/event/MTG-PL-2026-12-15-PVCRE-ITM-9-10",
    "eli/dl/event/MTG-PL-2026-12-15-VOT-ITM-993503"
   ],
   "current_stage": "http://publications.europa.eu/resource/authority/procedure-phase/RDG1"
@@ -1041,6 +1050,7 @@
    "eli/dl/event/2025-0102-MEET-TRI1-2026-02-02",
    "eli/dl/event/2025-0102-MEET-TRI1-2026-03-16",
    "eli/dl/event/2025-0102-MEET-TRI1-2026-05-11",
+   "eli/dl/event/2025-0102-SIGN-2026-12-16",
    "eli/dl/event/A-10-2025-0272-AM-001-242-DEPOT-2026-01-19",
    "eli/dl/event/A-10-2025-0272-AM-243-252-DEPOT-2026-01-13",
    "eli/dl/event/A-10-2025-0272-AM-253-255-DEPOT-2026-01-14",
@@ -1133,9 +1143,12 @@
    "eli/dl/event/2025-0404-DEPOT-2026-12-04",
    "eli/dl/event/A-10-2026-0326-AM-001-001-DEPOT-2026-12-14",
    "eli/dl/event/A-10-2026-0326-AM-001-001-DEPOT-2026-12-15",
+   "eli/dl/event/A-10-2026-0326-AM-001-001-DEPOT-2026-12-16",
    "eli/dl/event/A-10-2026-0326-AM-002-003-DEPOT-2026-12-09",
    "eli/dl/event/A-10-2026-0326-AM-004-005-DEPOT-2026-12-09",
    "eli/dl/event/A-10-2026-0326-AM-006-007-DEPOT-2026-12-09",
+   "eli/dl/event/MTG-PL-2026-12-15-PVCRE-ITM-19",
+   "eli/dl/event/MTG-PL-2026-12-16-VOT-ITM-993506",
    "eli/dl/event/SANT-AM-791887-DEPOT-2026-07-28",
    "eli/dl/event/SANT-AM-791890-DEPOT-2026-07-28",
    "eli/dl/event/SANT-AM-791891-DEPOT-2026-07-28",
