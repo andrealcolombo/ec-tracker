@@ -1,6 +1,6 @@
 # Open candidates for the weekly review
 
-62 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
+70 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
 
 ## Targeted amendment of the Organic Regulation (`agri-organic`)
 - 2026-12-16 · European Parliament Open Data · [2025/0417(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
@@ -31,6 +31,7 @@
 
 ## Enlargement packages 2025 and 2026 (`enest-enl-package`)
 - 2026-12-16 · Council press release · [Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture](https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/) — The EU and Albania provisionally closed accession negotiations on intellectual property law (chapter 7), and fisheries and aquaculture (chapter 13).
+- 2026-12-17 · Council press release · [European Council conclusions, 16 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/) — On 16 December, the European Council adopted conclusions on Ukraine, the Republic of Moldova and enlargement.
 
 ## Montenegro: end-game of accession negotiations (`enest-montenegro`)
 - 2026-12-16 · Council press release · [Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy](https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/) — The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14).
@@ -39,6 +40,7 @@
 - 2026-12-11 · Council press release · [Macroeconomic dialogue with the social partners on 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/) — The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Europe’s Economy to Demographic Change: Lab
 - 2026-12-11 · Commission news · [Gig economy: rights of platform workers reinforced](https://commission.europa.eu/news-and-media/news/gig-economy-rights-platform-workers-reinforced-2026-12-02_en)
 - 2026-12-16 · Commission news · [A stronger circular economy for a more resource-independent Europe](https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en)
+- 2026-12-17 · Council press release · [22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU](https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/) — The Council adopted the 22nd package of economic and individual restrictive measures, tightening the pressure on Russia by targeting key sectors of its economy and further undermining its ability to wage its war of aggression against Ukraine; increasing Russia’s international isolation; and stepping
 
 ## EU strategy for fusion energy (`fusion-strategy`)
 - 2026-12-11 · Council press release · [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) — Remarks by Eurogroup President Kyriakos Pierrakakis on the geopolitical and economic outlook, fiscal discipline and draft budgetary plans for 2027, as well as energy security and artificial intelligence.
@@ -65,6 +67,7 @@
 
 ## Single Market Strategy and the 'One Europe, One Market' roadmap (`grow-smstrat`)
 - 2026-12-14 · Council press release · [European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/) — European Council President António Costa invited leaders to the meeting of 16 December 2026 in Brussels, during which they will discuss Ukraine and review progress of the “One Europe, One Market” agenda.
+- 2026-12-17 · Council press release · [Remarks by President António Costa at the press conference following the European Council meeting of 16 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/) — During the press conference held after at the end of the European Council meeting of 16 December 2026, President António Costa presented the main results of the discussions on Ukraine and the progress review of the “One Europe, One Market” agenda.
 
 ## Fisheries and oceans support after 2027 in the National and Regional Partnership Fund (`mare-fisheries-funding`)
 - 2026-12-16 · European Parliament Open Data · [2025/0235(COD): Committee adopting report on 2026-12-14](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0235(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
@@ -83,12 +86,19 @@
 - 2026-12-16 · European Parliament Open Data · [2025/0421(COD): Plenary vote results on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 - 2026-12-16 · European Parliament Open Data · [2025/0421(COD): Plenary vote on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
+## ERDF, Interreg and Cohesion Fund regulation 2028-2034 (`regio-erdf-2028`)
+- 2026-12-17 · European Parliament Open Data · [2025/0238(COD): Committee adopting report on 2026-12-17](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0238(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+
 ## Critical Medicines Act (`sante-cma`)
 - 2026-12-11 · Council press release · [Critical medicines act: Council adopts new rules to tackle shortages](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/) — The EU Council has adopted the critical medicines act, a new regulation that seeks to strengthen the EU’s resilience in addressing ongoing challenges to security of supply of critical medicines in Europe.
 - 2026-12-16 · European Parliament Open Data · [2025/0102(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0102(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Targeted revision of the medical devices and in vitro diagnostics regulations (`sante-mdr`)
 - 2026-12-16 · European Parliament Open Data · [2025/0404(COD): Plenary vote results on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-17 · European Parliament Open Data · [2025/0404(COD): Plenary vote on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+
+## Joint Communication 'Strengthening EU economic security' (`trade-ecosec`)
+- 2026-12-17 · Council press release · [EU priorities for 2027: competitiveness, resilience and affordability](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eu-priorities-for-2027-competitiveness-resilience-and-affordability/) — The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social model by end of 2027.
 
 ## No matching card
 - 2026-12-11 · Council press release · [Weekly schedule of President António Costa](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/) — Weekly schedule of President António Costa, 14-20 December 2026.
@@ -115,3 +125,5 @@
 - 2026-12-16 · Commission news · [Higher animal welfare standards in the EU](https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en)
 - 2026-12-16 · Council press release · [Press remarks by President António Costa ahead of the EU-India Leaders’ meeting](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/) — President of the European Council, António Costa, addressed the press ahead of the EU-India Leaders’ meeting in Brussels, on 16 December 2026.
 - 2026-12-16 · Council press release · [Council and Parliament agree on updated rules for weights and dimensions of heavy-duty vehicles](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/) — Council and the Parliament reach a provisional agreement on updated rules on weights and dimensions of certain heavy-duty vehicles on EU roads.
+- 2026-12-17 · Council press release · [Pablo Hernández de Cos appointed President of the European Central Bank](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/) — The European Council appointed Pablo Hernández de Cos as the next President of the ECB. Laurence Boone and Markus Brunnermeier were appointed members of the ECB’s executive board.
+- 2026-12-17 · Council press release · [Joint press release following the EU-India Leaders' meeting](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/) — The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.

@@ -6672,6 +6672,11 @@
      "data": "2026-06-24",
      "fase": "consiglio",
      "testo": "Partial general approach approved by Coreper (Part 2), then adopted by the Council."
+    },
+    {
+     "data": "2026-12-17",
+     "fase": "pe",
+     "testo": "European Parliament record: Committee adopting report."
     }
    ],
    "prossimo": {
@@ -6720,7 +6725,8 @@
     "In the 2028-2034 proposal, the money sits inside the single national plans. This regulation keeps the fund-specific rules: what each fund can finance and how territorial cooperation works."
    ],
    "lettura": "It decides whether regional policy keeps its own identity and rules inside the new single-fund architecture.",
-   "tema": "partnership-plans"
+   "tema": "partnership-plans",
+   "aggiornato": "2026-12-17"
   },
   {
    "dgAlso": [],
@@ -18248,6 +18254,11 @@
      "data": "2026-12-16",
      "fase": "pe",
      "testo": "European Parliament record: Plenary vote results."
+    },
+    {
+     "data": "2026-12-16",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote."
     }
    ],
    "prossimo": {
@@ -18296,7 +18307,7 @@
    ],
    "lettura": "Devices range from plasters to pacemakers and lab tests, so bottlenecks hit patients directly. The file is a test of the mandate's simplification drive: cutting costs without undoing the safety gains of 2017.",
    "tema": "compass-single-market",
-   "aggiornato": "2026-12-16"
+   "aggiornato": "2026-12-17"
   },
   {
    "id": "sante-food-omnibus",
@@ -29286,6 +29297,26 @@
    "id": "sante-mdr",
    "tipo": "upd",
    "testo": "New step recorded by the European Parliament: Plenary vote results (2026-12-16).",
+   "fonte": {
+    "label": "OEIL 2025/0404(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "id": "regio-erdf-2028",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Committee adopting report (2026-12-17).",
+   "fonte": {
+    "label": "OEIL 2025/0238(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0238(COD)"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "id": "sante-mdr",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote (2026-12-16).",
    "fonte": {
     "label": "OEIL 2025/0404(COD)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)"
