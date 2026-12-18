@@ -424,6 +424,7 @@
    "eli/dl/event/2026-0068-ANPRO-2026-04-30",
    "eli/dl/event/2026-0068-DEC-ADCP-2026-12-14",
    "eli/dl/event/2026-0068-DEC-ADCP-ENVI-2026-10-05",
+   "eli/dl/event/2026-0068-DEC-PLEIN1-2026-12-17",
    "eli/dl/event/2026-0068-DEPOT-2026-12-14",
    "eli/dl/event/CJ80-AM-796435-DEPOT-2026-10-19",
    "eli/dl/event/CJ80-AM-796436-DEPOT-2026-10-19",
@@ -446,7 +447,9 @@
    "eli/dl/event/CJ80-AM-796453-DEPOT-2026-10-19",
    "eli/dl/event/CJ80-AM-796454-DEPOT-2026-10-19",
    "eli/dl/event/CJ80-AM-796455-DEPOT-2026-10-19",
-   "eli/dl/event/CJ80-PR-792067-DEPOT-2026-09-11"
+   "eli/dl/event/CJ80-PR-792067-DEPOT-2026-09-11",
+   "eli/dl/event/MTG-PL-2026-12-17-PVCRE-ITM-8-1",
+   "eli/dl/event/MTG-PL-2026-12-17-VOT-ITM-993571"
   ],
   "current_stage": "http://publications.europa.eu/resource/authority/procedure-phase/RDG1"
  },

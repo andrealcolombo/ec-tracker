@@ -8218,6 +8218,16 @@
      "data": "2026-12-14",
      "fase": "pe",
      "testo": "European Parliament record: Committee adopting report."
+    },
+    {
+     "data": "2026-12-17",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote results."
+    },
+    {
+     "data": "2026-12-17",
+     "fase": "pe",
+     "testo": "European Parliament record: Plenary vote."
     }
    ],
    "prossimo": {
@@ -8300,7 +8310,7 @@
    ],
    "lettura": "It breaks with the EU's traditional openness by introducing explicit European preference. Its design will affect trade partners, public budgets and the price of clean products.",
    "tema": "clean-industry",
-   "aggiornato": "2026-12-14"
+   "aggiornato": "2026-12-18"
   },
   {
    "dgAlso": [],
@@ -29320,6 +29330,26 @@
    "fonte": {
     "label": "OEIL 2025/0404(COD)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)"
+   }
+  },
+  {
+   "data": "2026-12-18",
+   "id": "grow-iaa",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote results (2026-12-17).",
+   "fonte": {
+    "label": "OEIL 2026/0068(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)"
+   }
+  },
+  {
+   "data": "2026-12-18",
+   "id": "grow-iaa",
+   "tipo": "upd",
+   "testo": "New step recorded by the European Parliament: Plenary vote (2026-12-17).",
+   "fonte": {
+    "label": "OEIL 2026/0068(COD)",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)"
    }
   }
  ],

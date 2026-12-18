@@ -1,6 +1,6 @@
 # Open candidates for the weekly review
 
-70 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
+76 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
 
 ## Targeted amendment of the Organic Regulation (`agri-organic`)
 - 2026-12-16 · European Parliament Open Data · [2025/0417(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
@@ -32,9 +32,14 @@
 ## Enlargement packages 2025 and 2026 (`enest-enl-package`)
 - 2026-12-16 · Council press release · [Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture](https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/) — The EU and Albania provisionally closed accession negotiations on intellectual property law (chapter 7), and fisheries and aquaculture (chapter 13).
 - 2026-12-17 · Council press release · [European Council conclusions, 16 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/) — On 16 December, the European Council adopted conclusions on Ukraine, the Republic of Moldova and enlargement.
+- 2026-12-18 · Council press release · [Enlargement: EU and Moldova open negotiations on two remaining clusters](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/) — The EU and Moldova opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5).
+- 2026-12-18 · Council press release · [Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/) — The EU and Ukraine opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5).
 
 ## Montenegro: end-game of accession negotiations (`enest-montenegro`)
 - 2026-12-16 · Council press release · [Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy](https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/) — The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14).
+
+## Ukraine and Moldova: opening of accession negotiation clusters (`enest-ukr-mda-accession`)
+- 2026-12-18 · Council press release · [Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/) — Approximate timings and press opportunities.
 
 ## Circular Economy Act (`env-cea`)
 - 2026-12-11 · Council press release · [Macroeconomic dialogue with the social partners on 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/) — The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Europe’s Economy to Demographic Change: Lab
@@ -53,6 +58,8 @@
 
 ## Industrial Accelerator Act (`grow-iaa`)
 - 2026-12-14 · European Parliament Open Data · [2026/0068(COD): Committee adopting report on 2026-12-14](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-18 · European Parliament Open Data · [2026/0068(COD): Plenary vote results on 2026-12-17](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-18 · European Parliament Open Data · [2026/0068(COD): Plenary vote on 2026-12-17](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## EU Public Procurement Act (`grow-procurement`)
 - 2026-12-11 · Council press release · [Media advisory - Agriculture and Fisheries Council of 14 and 15 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-agriculture-and-fisheries-council-of-14-and-15-december-2026/) — Main agenda items, approximate timing, public sessions and press opportunities.
@@ -127,3 +134,4 @@
 - 2026-12-16 · Council press release · [Council and Parliament agree on updated rules for weights and dimensions of heavy-duty vehicles](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/) — Council and the Parliament reach a provisional agreement on updated rules on weights and dimensions of certain heavy-duty vehicles on EU roads.
 - 2026-12-17 · Council press release · [Pablo Hernández de Cos appointed President of the European Central Bank](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/) — The European Council appointed Pablo Hernández de Cos as the next President of the ECB. Laurence Boone and Markus Brunnermeier were appointed members of the ECB’s executive board.
 - 2026-12-17 · Council press release · [Joint press release following the EU-India Leaders' meeting](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/) — The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.
+- 2026-12-18 · Council press release · [Simplification: Council greenlights law to cut red tape for small packaging producers](https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/) — Council adopts a new regulation suspending extended producer responsibility for small packaging producers.
