@@ -1,6 +1,6 @@
 # Open candidates for the weekly review
 
-76 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
+80 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
 
 ## Targeted amendment of the Organic Regulation (`agri-organic`)
 - 2026-12-16 · European Parliament Open Data · [2025/0417(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
@@ -15,6 +15,9 @@
 
 ## ETS Market Stability Reserve: ending or limiting the invalidation of allowances (`clima-msr`)
 - 2026-12-16 · European Parliament Open Data · [2026/0085(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+
+## Digital Networks Act (`cnect-dna`)
+- 2026-12-19 · Council press release · [Enlargement: EU and Albania provisionally close negotiations on trans-European networks](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/) — The EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21).
 
 ## Ukraine Support Loan for 2026 and 2027 (`ecfin-ukraine-loan`)
 - 2026-12-11 · Council press release · [Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/) — The Council approved a payment of just under €3 billion to Kyiv under the Ukraine Facility, following the successful completion of several target steps under the Ukraine Plan.
@@ -135,3 +138,6 @@
 - 2026-12-17 · Council press release · [Pablo Hernández de Cos appointed President of the European Central Bank](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/) — The European Council appointed Pablo Hernández de Cos as the next President of the ECB. Laurence Boone and Markus Brunnermeier were appointed members of the ECB’s executive board.
 - 2026-12-17 · Council press release · [Joint press release following the EU-India Leaders' meeting](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/) — The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.
 - 2026-12-18 · Council press release · [Simplification: Council greenlights law to cut red tape for small packaging producers](https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/) — Council adopts a new regulation suspending extended producer responsibility for small packaging producers.
+- 2026-12-19 · Council press release · [Council approves EU-UK fishing deal for 2027](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/council-approves-eu-uk-fishing-deal-for-2027/) — Council approves EU-UK agreement on fishing opportunities for jointly managed stocks for 2027.
+- 2026-12-19 · Council press release · [Guatemala: Council upholds restrictive measures for another year](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/) — The Council prolonged EU restrictive measures in view of the situation in Guatemala until 13 January 2028.
+- 2026-12-19 · Council press release · [European Peace Facility: Council adopts €20 million package to support the Army of the Republic of North Macedonia](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/) — Today the Council adopted the fourth bilateral assistance measure under the European Peace Facility (EPF) to strengthen the operational readiness of the army of the Republic of North Macedonia.
