@@ -1,6 +1,6 @@
 # Open candidates for the weekly review
 
-80 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
+83 items not yet reviewed. Matched items first, then unmatched ones (possible new initiatives or noise).
 
 ## Targeted amendment of the Organic Regulation (`agri-organic`)
 - 2026-12-16 · European Parliament Open Data · [2025/0417(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
@@ -15,6 +15,7 @@
 
 ## ETS Market Stability Reserve: ending or limiting the invalidation of allowances (`clima-msr`)
 - 2026-12-16 · European Parliament Open Data · [2026/0085(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-22 · European Parliament Open Data · [2026/0085(COD): Publication official journal on 2026-12-21](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Digital Networks Act (`cnect-dna`)
 - 2026-12-19 · Council press release · [Enlargement: EU and Albania provisionally close negotiations on trans-European networks](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/) — The EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21).
@@ -91,6 +92,7 @@
 
 ## Methane Regulation: postponement of certain obligations (`methane-postpone`)
 - 2026-12-16 · European Parliament Open Data · [2026/0325(COD): Signature on 2026-12-16](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0325(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
+- 2026-12-22 · European Parliament Open Data · [2026/0325(COD): Publication official journal on 2026-12-18](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0325(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
 
 ## Clean corporate vehicles regulation (`move-corporate-fleets`)
 - 2026-12-16 · European Parliament Open Data · [2025/0421(COD): Plenary vote results on 2026-12-15](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0421(COD)) — Event added to the timeline automatically. Check whether status, next step or content must change.
@@ -141,3 +143,4 @@
 - 2026-12-19 · Council press release · [Council approves EU-UK fishing deal for 2027](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/council-approves-eu-uk-fishing-deal-for-2027/) — Council approves EU-UK agreement on fishing opportunities for jointly managed stocks for 2027.
 - 2026-12-19 · Council press release · [Guatemala: Council upholds restrictive measures for another year](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/) — The Council prolonged EU restrictive measures in view of the situation in Guatemala until 13 January 2028.
 - 2026-12-19 · Council press release · [European Peace Facility: Council adopts €20 million package to support the Army of the Republic of North Macedonia](https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/) — Today the Council adopted the fourth bilateral assistance measure under the European Peace Facility (EPF) to strengthen the operational readiness of the army of the Republic of North Macedonia.
+- 2026-12-22 · Council press release · [Statement by President Costa on the adoption by the US Congress of the MATCH Act](https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/) — President of the European Council, António Costa, issued a statement following the adoption by the US Congress of the MATCH Act, on 21 December 2026.
