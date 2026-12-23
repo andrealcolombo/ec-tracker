@@ -868,5 +868,49 @@
   "title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
   "note": "President of the European Council, António Costa, issued a statement following the adoption by the US Congress of the MATCH Act, on 21 December 2026."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
+  "date": "2026-12-23",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
+  "note": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2774 of 14 December 2026 amending Decision (CFSP) 2014/2643 concerning restrictive measures in view of Russia’s destabilising activities."
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
+  "date": "2026-12-23",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.25,
+  "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
+  "note": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2747 of 14 December 2026 amending Decision (CFSP) 2019/797 concerning restrictive measures against cyber-attacks threatening the Union or its Member Stat"
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
+  "date": "2026-12-23",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.33,
+  "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
+  "note": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2729 of 10 December 2026 implementing Decision 2010/788/CFSP concerning restrictive measures in view of the situation in the Democratic Republic of the C"
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
+  "date": "2026-12-23",
+  "published": "",
+  "source": "Council press release",
+  "card": "echo-hum-2026",
+  "match": 0.67,
+  "title": "Yemen: EU 27 statement on the humanitarian situation",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
+  "note": "The EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access. The EU condemns the siege and demands its immediate lift, unimpeded aid delivery, release of 70 detained aid workers, and compliance with internati"
  }
 ]
