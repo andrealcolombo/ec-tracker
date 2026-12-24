@@ -912,5 +912,46 @@
   "title": "Yemen: EU 27 statement on the humanitarian situation",
   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
   "note": "The EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access. The EU condemns the siege and demands its immediate lift, unimpeded aid delivery, release of 70 detained aid workers, and compliance with internati"
+ },
+ {
+  "key": "council:https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+  "date": "2026-12-24",
+  "published": "",
+  "source": "Council press release",
+  "card": "",
+  "match": 0.17,
+  "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+  "note": "Statement by the President of the European Council, the President of the European Commission, the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland and the Prime Minister of the United "
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en",
+  "date": "2026-12-24",
+  "source": "Commission news",
+  "card": "",
+  "match": 0.2,
+  "title": "Making your online experience fairer",
+  "url": "https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/eu-check-reveals-misleading-sales-practices-online-2026-03-26_en",
+  "date": "2026-12-24",
+  "source": "Commission news",
+  "card": "",
+  "match": 0.2,
+  "title": "EU check reveals misleading sales practices online",
+  "url": "https://commission.europa.eu/news-and-media/news/eu-check-reveals-misleading-sales-practices-online-2026-03-26_en",
+  "note": ""
+ },
+ {
+  "key": "comm:https://commission.europa.eu/news-and-media/news/2030-consumer-agenda-strengthening-consumer-protection-competitiveness-and-sustainable-growth-2025-11-19_en",
+  "date": "2026-12-24",
+  "source": "Commission news",
+  "card": "just-consumer-agenda",
+  "match": 1.0,
+  "title": "The 2030 consumer agenda: Strengthening consumer protection, competitiveness and sustainable growth",
+  "url": "https://commission.europa.eu/news-and-media/news/2030-consumer-agenda-strengthening-consumer-protection-competitiveness-and-sustainable-growth-2025-11-19_en",
+  "note": ""
  }
 ]
